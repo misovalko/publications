@@ -1,12 +1,12 @@
 # Master Publications List
 
-*Last updated: 2026-03-29 16:00:41*
+*Last updated: 2026-10-03 16:37:37*
 
 ## Summary
 
-- **Total Publications**: 175
-- **With PDF**: 130
-- **Without PDF**: 45
+- **Total Publications**: 184
+- **With PDF**: 149
+- **Without PDF**: 35
 
 ## Platform Status
 
@@ -24,195 +24,268 @@
 
 | Year | Title | Authors | Venue | DOI | arXiv | PDF | Website | Scholar | HAL | ORCID | Academia |
 |------|-------|---------|-------|-----|-------|-----|---------|--------|-----|--------|----------|
-| 2026 | Language Generation with Replay: A Learning-Theoretic Vie... | Racca, Giorgio, **Valko, Michal**, Sanyal, Amartya... |  |  | [arXiv:2603.11784](https://arxiv.org/abs/2603.11784) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2026 | Accelerating Nash learning from human feedback via Mirror... | Daniil Tiapkin, Daniele Calandriello, Denis Belome... | arXiv preprint arXiv:2505.1973 |  | [arXiv:2505.19731](https://arxiv.org/abs/2505.19731) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2026 | An analysis of mirror-descent soft actor-critic | Denis Zorba, **Michal Valko**... | 2026 |  | [arXiv:2609.35466](https://arxiv.org/abs/2609.35466) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2026 | DiG-bench: Discovery in Games | Ruairidh M. Battleday, Kai Sandbrink, Jimi Cullen-... | 2026 |  | [arXiv:2608.12593](https://arxiv.org/abs/2608.12593) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2026 | Language generation with replay: A learning-theoretic vie... | Giorgio Racca, **Michal Valko**, Amartya Sanyal... | International Conference on Ma |  | [arXiv:2603.11784](https://arxiv.org/abs/2603.11784) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2026 | Optimal last-iterate convergence in matrix games with ban... | C\^ome Fiegel, Pierre M\'enard, Tadashi Kozuno, **... | arXiv preprint arXiv:2604.1524 |  | [arXiv:2604.15242](https://arxiv.org/abs/2604.15242) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2026 | Proximal Point Nash Learning from Human Feedback | Daniil Tiapkin, Daniele Calandriello, Denis Belome... | Conference on Learning Theory |  | [arXiv:2505.19731](https://arxiv.org/abs/2505.19731) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2025 | A new bound on the cumulant generating function of Dirich... | Pierre Perrault, Denis Belomestny, Pierre Ménard, ... | ICML 2025 |  | [arXiv:2405.08448](https://arxiv.org/abs/2405.08448) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2025 | Accelerating Nash learning from human feedback via Mirror... | Daniil Tiapkin, Daniele Calandriello, Denis Belome... | arXiv preprint arXiv:2505.1973 |  | [arXiv:2505.19731](https://arxiv.org/abs/2505.19731) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2025 | RL-finetuning LLMs from on- and off-policy data with a si... | Yunhao Tang, Taco Cohen, David W. Zhang, **Michal ... |  |  | [arXiv:2503.19612](https://arxiv.org/abs/2503.19612) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2025 | The Harder Path: Last iterate convergence for uncoupled L... | C{\^o}me Fiegel, Pierre M{\'e}nard, Tadashi Kozuno... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2025 | The Harder Path: Last iterate convergence for uncoupled l... | Côme Fiegel, Pierre Ménard, Tadashi Kozuno, **Mich... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2024 | A general theoretical paradigm to understand learning fro... | Mohammad Gheshlaghi Azar, Mark Rowland, Bilal Piot... | AISTATS 2024 |  | [arXiv:2310.12036](https://arxiv.org/abs/2310.12036) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2024 | Decoding-time realignment of language models | Tianlin Liu, Shangmin Guo, Leonardo Bianco, Daniel... | International Conference on Ma |  | [arXiv:2402.02992](https://arxiv.org/abs/2402.02992) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2024 | Demonstration-regularized RL | Daniil Tiapkin, Denis Belomestny, Daniele Calandri... | International Conference on Le |  | [arXiv:2310.17303](https://arxiv.org/abs/2310.17303) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2024 | Generalized preference optimization: A unified approach t... | Yunhao Tang, Zhaohan Daniel Guo, Zeyu Zheng, Danie... | International Conference on Ma |  | [arXiv:2402.05749](https://arxiv.org/abs/2402.05749) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2024 | Human alignment of large language models through online p... | Daniele Calandriello, Daniel Guo, Remi Munos, Mark... | International Conference on Ma |  | [arXiv:2403.08635](https://arxiv.org/abs/2403.08635) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2024 | Local and adaptive mirror descents in extensive-form games | C{\^o}me Fiegel, Pierre M{\'e}nard, Tadashi Kozuno... | Neural Information Processing  |  | [arXiv:2309.00656](https://arxiv.org/abs/2309.00656) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2024 | Metacognitive capabilities of LLMs: An exploration in mat... | Aniket Didolkar, Anirudh Goyal, Nan Rosemary Ke, S... | International Conference on Ma |  | [arXiv:2405.12205](https://arxiv.org/abs/2405.12205) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2024 | Nash learning from human feedback | R{\'e}mi Munos*, **Michal Valko**, Daniele Calandr... | International Conference on Ma |  | [arXiv:2312.00886](https://arxiv.org/abs/2312.00886) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2024 | Optimal design for reward modeling in RLHF | Antoine Scheid, {\'E}tienne Boursier, Alain Durmus... |  |  | [arXiv:2410.17055](https://arxiv.org/abs/2410.17055) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2024 | Preference optimization with multi-sample comparisons | Chaoqi Wang, Zhuokai Zhao, Chen Zhu, Karthik Abina... |  |  | [arXiv:2410.12138](https://arxiv.org/abs/2410.12138) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2024 | rlberry - A Reinforcement Learning Library for Research a... | Domingues, Omar Darwiche, Flet-Berliac, Yannis, Le... |  | [DOI](https://doi.org/10.5281/zenodo.11060585) |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2024 | Human alignment of large language models through online p... | Daniele Calandriello, Daniel Guo, Rémi Munos, Mark... | International Conference on Ma |  | [arXiv:2403.08635](https://arxiv.org/abs/2403.08635) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2024 | Local and adaptive mirror descents in extensive-form games | Côme Fiegel, Pierre Ménard, Tadashi Kozuno, Rémi M... | Neural Information Processing  |  | [arXiv:2309.00656](https://arxiv.org/abs/2309.00656) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2024 | Metacognitive capabilities of LLMs: An exploration in mat... | Aniket Didolkar, Anirudh Goyal, Nan Rosemary Ke, S... | Neural Information Processing  |  | [arXiv:2405.12205](https://arxiv.org/abs/2405.12205) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2024 | Nash learning from human feedback | Rémi Munos*, **Michal Valko**, Daniele Calandriell... | International Conference on Ma |  | [arXiv:2312.00886](https://arxiv.org/abs/2312.00886) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2024 | Optimal design for reward modeling in RLHF | Antoine Scheid, Étienne Boursier, Alain Durmus, Mi... |  |  | [arXiv:2410.17055](https://arxiv.org/abs/2410.17055) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2024 | Preference optimization with multi-sample comparisons | Chaoqi Wang, Zhuokai Zhao, Chen Zhu, Karthik Abina... | International Conference on Le |  | [arXiv:2410.12138](https://arxiv.org/abs/2410.12138) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2024 | rlberry: A Reinforcement Learning Library for Research an... | Omar Darwiche Domingues, Yannis Flet-Berliac, Edou... |  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2024 | The Llama 3 herd of models | Llama Team, Aaron Grattafiori, Abhimanyu Dubey, et... | NeurIPS 2024 |  | [arXiv:2407.21783](https://arxiv.org/abs/2407.21783) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2024 | Understanding the performance gap between online and offl... | Yunhao Tang, Daniel Zhaohan Guo, Zeyu Zheng, Danie... |  |  | [arXiv:2405.08448](https://arxiv.org/abs/2405.08448) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2024 | Unlocking the power of representations in long-term novel... | Alaa Saade, Steven Kapturowski, Daniele Calandriel... | International Conference on Le |  | [arXiv:2305.01521](https://arxiv.org/abs/2305.01521) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2023 | Adapting to game trees in zero-sum imperfect information ... | C{\^o}me Fiegel, Pierre M{\'e}nard, Tadashi Kozuno... | International Conference on Ma |  | [arXiv:2212.12567](https://arxiv.org/abs/2212.12567) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2023 | Curiosity in hindsight: Intrinsic exploration in stochast... | Daniel Jarrett, Corentin Tallec, Florent Altch{\'e... | International Conference on Ma |  | [arXiv:2211.10515](https://arxiv.org/abs/2211.10515) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2023 | Adapting to game trees in zero-sum imperfect information ... | Côme Fiegel, Pierre Ménard, Tadashi Kozuno, Rémi M... | International Conference on Ma |  | [arXiv:2212.12567](https://arxiv.org/abs/2212.12567) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2023 | Curiosity in hindsight: Intrinsic exploration in stochast... | Daniel Jarrett, Corentin Tallec, Florent Altché, T... | International Conference on Ma |  | [arXiv:2211.10515](https://arxiv.org/abs/2211.10515) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2023 | DoMo-AC: Doubly multi-step off-policy actor-critic algorithm | Yunhao Tang, Tadashi Kozuno, Mark Rowland, Anna Ha... | International Conference on Ma |  | [arXiv:2305.18501](https://arxiv.org/abs/2305.18501) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2023 | Fast rates for maximum entropy exploration | Daniil Tiapkin, Denis Belomestny, Daniele Calandri... | International Conference on Ma |  | [arXiv:2303.08059](https://arxiv.org/abs/2303.08059) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2023 | Half-Hop: A graph upsampling approach for slowing down me... | Mehdi Azabou, Venkataramana Ganesh, Shantanu Thako... | International Conference on Ma |  | [arXiv:2308.09198](https://arxiv.org/abs/2308.09198) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2023 | Middle-mile logistics through the lens of goal-conditione... | Onno Eberhard, Thibaut Cuvelier, **Michal Valko**,... | Neural Information Processing  |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2023 | Model-free posterior sampling via learning rate randomiza... | Daniil Tiapkin, Denis Belomestny, Daniele Calandri... | Neural Information Processing  |  | [arXiv:2310.18186](https://arxiv.org/abs/2310.18186) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2023 | Quantile credit assignment | Thomas Mesnard, Wenqi Chen, Alaa Saade, Yunhao Tan... | International Conference on Ma |  | [arXiv:2302.14041](https://arxiv.org/abs/2302.14041) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2023 | Quantile credit assignment | Thomas Mesnard, Wenqi Chen, Alaa Saade, Yunhao Tan... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2023 | Regularization and variance-weighted regression achieves ... | Toshinori Kitamura, Tadashi Kozuno, Yunhao Tang, N... | International Conference on Ma |  | [arXiv:2305.13185](https://arxiv.org/abs/2305.13185) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2023 | Sharp deviations bounds for Dirichlet weighted sums with ... | Denis Belomestny, Pierre M{\'e}nard, Alexey Naumov... |  |  | [arXiv:2304.03056](https://arxiv.org/abs/2304.03056) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2023 | Sharp deviations bounds for Dirichlet weighted sums with ... | Denis Belomestny, Pierre Ménard, Alexey Naumov, Da... |  |  | [arXiv:2304.03056](https://arxiv.org/abs/2304.03056) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2023 | Understanding self-predictive learning for reinforcement ... | Yunhao Tang, Zhaohan Daniel Guo, Pierre Harvey Ric... | ICML 2023 |  | [arXiv:2212.03319](https://arxiv.org/abs/2212.03319) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2023 | VA-learning as a more efficient alternative to Q-learning | Yunhao Tang, R{\'e}mi Munos, Mark Rowland, **Micha... | International Conference on Ma |  | [arXiv:2305.18161](https://arxiv.org/abs/2305.18161) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2023 | VA-learning as a more efficient alternative to Q-learning | Yunhao Tang, Rémi Munos, Mark Rowland, **Michal Va... | International Conference on Ma |  | [arXiv:2305.18161](https://arxiv.org/abs/2305.18161) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2022 | Adaptive multi-goal exploration | Jean Tarbouriech, Omar Darwiche Domingues, Pierre ... | International Conference on Ar |  | [arXiv:2111.12045](https://arxiv.org/abs/2111.12045) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2022 | BYOL-Explore: Exploration by bootstrapped prediction | Zhaohan Daniel Guo, Shantanu Thakoor, Miruna Pîsla... | NeurIPS 2022 |  | [arXiv:2206.08332](https://arxiv.org/abs/2206.08332) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2022 | From Dirichlet to Rubin: Optimistic exploration in RL wit... | Daniil Tiapkin, Denis Belomestny, Éric Moulines, A... | ICML 2022 |  | [arXiv:2205.07704](https://arxiv.org/abs/2205.07704) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2022 | KL-entropy-regularized RL with a generative model is mini... | Tadashi Kozuno, Wenhao Yang, Nino Vieillard, Toshi... |  |  | [arXiv:2205.14211](https://arxiv.org/abs/2205.14211) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2022 | Large-scale representation learning on graphs via bootstr... | Shantanu Thakoor, Corentin Tallec, Mohammad Gheshl... | International Conference on Le |  | [arXiv:2102.06514](https://arxiv.org/abs/2102.06514) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2022 | Marginalized Operators for Off-policy Reinforcement Learning | Yunhao Tang, Mark Rowland, R{\'e}mi Munos, **Micha... | International Conference on Ar |  | [arXiv:2203.16177](https://arxiv.org/abs/2203.16177) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2022 | Marginalized operators for off-policy reinforcement learning | Yunhao Tang, Mark Rowland, Rémi Munos, **Michal Va... | International Conference on Ar |  | [arXiv:2203.16177](https://arxiv.org/abs/2203.16177) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2022 | Optimistic posterior sampling for reinforcement learning ... | Daniil Tiapkin, Denis Belomestny, Daniele Calandri... | Neural Information Processing  |  | [arXiv:2209.14414](https://arxiv.org/abs/2209.14414) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2022 | Retrieval-augmented reinforcement learning | Anirudh Goyal, Abram L Friesen, Theophane Weber, A... | ICML 2022 |  | [arXiv:2202.08417](https://arxiv.org/abs/2202.08417) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2022 | Scaling Gaussian process optimization by evaluating a few... | Daniele Calandriello, Luigi Carratino, Alessandro ... | International Conference on Ma |  | [arXiv:2201.12909](https://arxiv.org/abs/2201.12909) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | A kernel-based approach to non-stationary reinforcement l... | OD Domingues, P Ménard, M Pirotta, E Kaufmann, **M... | international conference on ar |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Broaden your views for self-supervised video learning | Adri{\'a} Recasens, Pauline Luc, Jean-Baptiste Ala... |  |  | [arXiv:2103.16559](https://arxiv.org/abs/2103.16559) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Density-based bonuses on learned representations for rewa... | Omar Darwiche Domingues, Corentin Tallec, R{\'e}mi... | International Conference on Ma |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | A kernel-based approach to non-stationary reinforcement l... | Omar Darwiche Domingues, Pierre Ménard, Matteo Pir... | International Conference on Ar |  | [arXiv:2007.05078](https://arxiv.org/abs/2007.05078) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | A provably efficient sample collection strategy for reinf... | Jean Tarbouriech, Matteo Pirotta, **Michal Valko**... | Neural Information Processing  |  | [arXiv:2007.06437](https://arxiv.org/abs/2007.06437) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Adaptive reward-free exploration | Émilie Kaufmann, Pierre Ménard, Omar Darwiche Domi... | Algorithmic Learning Theory |  | [arXiv:2006.06294](https://arxiv.org/abs/2006.06294) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Broaden your views for self-supervised video learning | Adrià Recasens, Pauline Luc, Jean-Baptiste Alayrac... | International Conference on Co |  | [arXiv:2103.16559](https://arxiv.org/abs/2103.16559) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Density-based bonuses on learned representations for rewa... | Omar Darwiche Domingues, Corentin Tallec, Rémi Mun... | International Conference on Ma |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2021 | Drop, Swap, and Generate: A self-supervised approach for ... | Ran Liu, Mehdi Azabou, Max Dabagia, Chi-Heng Lin, ... | Neural Information Processing  |  | [arXiv:2111.02338](https://arxiv.org/abs/2111.02338) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2021 | Episodic reinforcement learning in finite MDPs: Minimax l... | Domingues, Omar Darwiche, M{\'{e}}nard, Pierre, Ka... |  |  | [arXiv:2010.03531](https://arxiv.org/abs/2010.03531) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Fast active learning for pure exploration in reinforcemen... | M{\'{e}}nard, Pierre, Domingues, Omar Darwiche, Jo... |  |  | [arXiv:2007.13442](https://arxiv.org/abs/2007.13442) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Fast active learning for pure exploration in reinforcemen... | Pierre Ménard, Omar Darwiche Domingues, Émilie Kau... | International Conference on Ma |  | [arXiv:2007.13442](https://arxiv.org/abs/2007.13442) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Fast sampling from β-ensembles | Guillaume Gautier, Rémi Bardenet, **Michal Valko**... | Statistics and Computing |  | [arXiv:2003.02344](https://arxiv.org/abs/2003.02344) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2021 | Game Plan: What AI can do for Football, and What Football... | Karl Tuyls, Shayegan Omidshafiei, Paul Muller, Zhe... | JAIR |  | [arXiv:2011.09192](https://arxiv.org/abs/2011.09192) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2021 | Geometric entropic exploration, | Zhaohan Daniel Guo, Mohammad Gheshlaghi Azar, Alaa... |  |  | [arXiv:2101.02055](https://arxiv.org/abs/2101.02055) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Kernel-based reinforcement Learning: A finite-time analysis | OD Domingues, P Menard, M Pirotta, E Kaufmann, **M... | international conference on ma |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Mine Your Own vieW: Self-supervised learning through acro... | Azabou, Mehdi, Azar, Mohammad Gheshlaghi, Liu, Ran... |  |  | [arXiv:2102.10106](https://arxiv.org/abs/2102.10106) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Model-free learning for two-player zero-sum partially obs... | Tadashi Kozuno*, Pierre M{\'e}nard*, R{\'e}mi Muno... | Neural Information Processing  |  | [arXiv:2106.06279](https://arxiv.org/abs/2106.06279) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Kernel-based reinforcement Learning: A finite-time analysis | Omar Darwiche Domingues, Pierre Ménard, Matteo Pir... | International Conference on Ma |  | [arXiv:2004.05599](https://arxiv.org/abs/2004.05599) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Mine Your Own vieW: Self-supervised learning through acro... | Mehdi Azabou, Mohammad Gheshlaghi Azar, Ran Liu, C... | Neural Information Processing  |  | [arXiv:2102.10106](https://arxiv.org/abs/2102.10106) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Model-free learning for two-player zero-sum partially obs... | Tadashi Kozuno*, Pierre Ménard*, Rémi Munos, **Mic... | Neural Information Processing  |  | [arXiv:2106.06279](https://arxiv.org/abs/2106.06279) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2021 | On the approximation relationship between optimizing rati... | Pierre Perrault, Jennifer Healey, Zheng Wen, **Mic... |  |  | [arXiv:2101.01631](https://arxiv.org/abs/2101.01631) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Online A-optimal design and active linear regression | Xavier Fontaine, Pierre Perrault, **Michal Valko**... | ICML 2021 |  | [arXiv:1906.08509](https://arxiv.org/abs/1906.08509) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Online A-optimal design and active linear regression | Xavier Fontaine, Pierre Perrault, **Michal Valko**... | International Conference on Ma |  | [arXiv:1906.08509](https://arxiv.org/abs/1906.08509) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2021 | Revisiting Peng's Q($\lambda$) for modern reinforcement l... | Kozuno, Tadashi, Tang, Yunhao, Rowland, Mark, Muno... |  |  | [arXiv:2103.00107](https://arxiv.org/abs/2103.00107) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Revisiting Peng's Q(λ) for modern reinforcement learning | Tadashi Kozuno, Yunhao Tang, Mark Rowland, Rémi Mu... | International Conference on Ma |  | [arXiv:2103.00107](https://arxiv.org/abs/2103.00107) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2021 | Sample complexity bounds for stochastic shortest path wit... | Jean Tarbouriech, Matteo Pirotta, **Michal Valko**... | Algorithmic Learning Theory |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Stochastic shortest path: minimax, parameter-free and tow... | Jean Tarbouriech, Runlong Zhou, Simon S. Du, Matte... | International Conference on Ma |  | [arXiv:2104.11186](https://arxiv.org/abs/2104.11186) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Taylor expansion of discount factors | Yunhao Tang, Mark Rowland, R{\'e}mi Munos, **Micha... | International Conference on Ma |  | [arXiv:2106.06170](https://arxiv.org/abs/2106.06170) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | UCB Momentum Q-learning: Correcting the bias without forg... | Pierre M{\'e}nard, Omar Darwiche Domingues, Xuedon... | International Conference on Ma |  | [arXiv:2103.01312](https://arxiv.org/abs/2103.01312) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2021 | Unifying gradient estimators for meta-reinforcement learn... | Yunhao Tang*, Tadashi Kozuno>, Mark Rowland, R{\'e... | Neural Information Processing  |  | [arXiv:2106.13125](https://arxiv.org/abs/2106.13125) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | A provably efficient sample collection strategy for reinf... | Tarbouriech, Jean, Pirotta, Matteo, **Valko, Micha... |  |  | [arXiv:2007.06437](https://arxiv.org/abs/2007.06437) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | A single algorithm for both restless and rested rotting b... | Seznec, Julien, M{\'{e}}nard, Pierre, Lazaric, Ale... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Adaptive reward-free exploration | Kaufmann, Emilie, M{\'{e}}nard, Pierre, Domingues,... |  |  | [arXiv:2006.06294](https://arxiv.org/abs/2006.06294) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Bootstrap your own latent: A new approach to self-supervi... | Grill, Jean-Bastien, Strub, Florian, Altch{\'{e}},... | Neural Information Processing  |  | [arXiv:2006.07733](https://arxiv.org/abs/2006.07733) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Budgeted online influence maximization | Perrault, Pierre, Wen, Zheng, Healey, Jennifer, **... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Stochastic shortest path: minimax, parameter-free and tow... | Jean Tarbouriech, Runlong Zhou, Simon S. Du, Matte... | Neural Information Processing  |  | [arXiv:2104.11186](https://arxiv.org/abs/2104.11186) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Taylor expansion of discount factors | Yunhao Tang, Mark Rowland, Rémi Munos, **Michal Va... | International Conference on Ma |  | [arXiv:2106.06170](https://arxiv.org/abs/2106.06170) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | UCB momentum Q-learning: Correcting the bias without forg... | Pierre Ménard, Omar Darwiche Domingues, Xuedong Sh... | International Conference on Ma |  | [arXiv:2103.01312](https://arxiv.org/abs/2103.01312) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2021 | Unifying gradient estimators for meta-reinforcement learn... | Yunhao Tang*, Tadashi Kozuno*, Mark Rowland, Rémi ... | Neural Information Processing  |  | [arXiv:2106.13125](https://arxiv.org/abs/2106.13125) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | A single algorithm for both restless and rested rotting b... | Julien Seznec, Pierre Ménard, Alessandro Lazaric, ... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Adaptive multi-fidelity optimization with fast learning r... | Côme Fiegel, Victor Gabillon, **Michal Valko**... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Bootstrap Your Own Latent: A new approach to self-supervi... | Jean-Bastien Grill, Florian Strub, Florent Altché,... | Neural Information Processing  |  | [arXiv:2006.07733](https://arxiv.org/abs/2006.07733) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Budgeted online influence maximization | Pierre Perrault, Zheng Wen, Jennifer Healey, **Mic... | International Conference on Ma |  | [arXiv:2604.19672](https://arxiv.org/abs/2604.19672) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2020 | BYOL works even without batch statistics | Pierre H. Richemond, Jean-Bastien Grill, Florent A... | NeurIPS 2020 |  | [arXiv:2010.10241](https://arxiv.org/abs/2010.10241) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2020 | Covariance-adapting algorithm for semi-bandits with appli... | P Perrault, V Perchet, **M Valko**... | conference on learning theory |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Covariance-adapting algorithm for semi-bandits with appli... | Perrault, Pierre, Perchet, Vianney, **Valko, Micha... | Conference on Learning Theory |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Derivative-free {\& order-robust optimisation | Gabillon, Victor, Tutunov, Rasul, Ammar, Haitham B... | International Conference on Ar |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Covariance-adapting algorithm for semi-bandits with appli... | Pierre Perrault, Vianney Perchet, **Michal Valko**... | Conference on Learning Theory |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Derivative-free \& order-robust optimisation | Victor Gabillon, Rasul Tutunov, Haitham Bou Ammar,... | International Conference on Ar |  | [arXiv:1910.04034](https://arxiv.org/abs/1910.04034) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2020 | Fast sampling from {\$\backslashbeta\$-ensembles | C, Guillaume, Bardenet, R{\'{e}}mi, **Valko, Micha... |  |  | [arXiv:2003.02344](https://arxiv.org/abs/2003.02344) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Fixed-confidence guarantees for Bayesian best-arm identif... | Shang, Xuedong, de Heide, Rianne, Kaufmann, Emilie... | International Conference on Ar |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Gamification of pure exploration for linear bandits | Degenne, R{\'{e}}my, M{\'{e}}nard, Pierre, Shang, ... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Improved sample complexity for incremental autonomous exp... | Tarbouriech, Jean, Pirotta, Matteo, **Valko, Micha... | Neural Information Processing  |  | [arXiv:2012.14755](https://arxiv.org/abs/2012.14755) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Improved sleeping bandits with stochastic action sets and... | Saha, Aadirupa, Gaillard, Pierre, **Valko, Michal*... |  |  | [arXiv:2004.06248](https://arxiv.org/abs/2004.06248) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Monte-Carlo tree search as regularized policy optimization | Grill, Jean-Bastien, Altch{\'{e}}, Florent, Tang, ... | International Conference on Ma |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Near-linear time Gaussian process optimization with adapt... | Calandriello, Daniele, Carratino, Luigi, Lazaric, ... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | No-regret exploration in goal-oriented reinforcement lear... | Tarbouriech, Jean, Garcelon, Evrard, **Valko, Mich... |  |  | [arXiv:1912.03517](https://arxiv.org/abs/1912.03517) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Fixed-confidence guarantees for Bayesian best-arm identif... | Xuedong Shang, Rianne de Heide, Émilie Kaufmann, P... | International Conference on Ar |  | [arXiv:1910.10945](https://arxiv.org/abs/1910.10945) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Gamification of pure exploration for linear bandits | Rémy Degenne, Pierre Ménard, Xuedong Shang, **Mich... | International Conference on Ma |  | [arXiv:2007.00953](https://arxiv.org/abs/2007.00953) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Improved sample complexity for incremental autonomous exp... | Jean Tarbouriech, Matteo Pirotta, **Michal Valko**... | Neural Information Processing  |  | [arXiv:2012.14755](https://arxiv.org/abs/2012.14755) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Improved sleeping bandits with stochastic action sets and... | Aadirupa Saha, Pierre Gaillard, **Michal Valko**... | International Conference on Ma |  | [arXiv:2004.06248](https://arxiv.org/abs/2004.06248) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Monte-Carlo tree search as regularized policy optimization | Jean-Bastien Grill, Florent Altché, Yunhao Tang, T... | International Conference on Ma |  | [arXiv:2007.12509](https://arxiv.org/abs/2007.12509) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Near-linear time Gaussian process optimization with adapt... | Daniele Calandriello, Luigi Carratino, Alessandro ... | International Conference on Ma |  | [arXiv:2002.09954](https://arxiv.org/abs/2002.09954) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | No-regret exploration in goal-oriented reinforcement lear... | Jean Tarbouriech, Evrard Garcelon, **Michal Valko*... | International Conference on Ma |  | [arXiv:1912.03517](https://arxiv.org/abs/1912.03517) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2020 | On the sample complexity of stochastic shortest path with... | J Tarbouriech, M Pirotta, **M Valko**, A Lazaric... | https://jtarbouriech.github.io |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Planning in markov decision processes with gap-dependent ... | Jonsson, Anders, Kaufmann, Emilie, M{\'{e}}nard, P... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Planning in Markov decision processes with gap-dependent ... | Anders Jonsson, Émilie Kaufmann, Pierre Ménard, Om... | Neural Information Processing  |  | [arXiv:2006.05879](https://arxiv.org/abs/2006.05879) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2020 | Regret bounds for kernel-based reinforcement learning | Domingues, Omar Darwiche, M{\'{e}}nard, Pierre, Pi... |  |  | [arXiv:2004.05599](https://arxiv.org/abs/2004.05599) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2020 | Reward-free exploration beyond finite-horizon | Jean Tarbouriech, Matteo Pirotta, **Michal Valko**... | International Conference on Ma |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2020 | Sampling from a -DPP without looking at all items | D Calandriello, M Dereziński, **M Valko**... | neural information processing  |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Sampling from a {\$k\$-DPP without looking at all items | Calandriello, Daniele, Derezi{\'{n}}ski, Micha{\l}... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Spectral bandits | Koc{\'{a}}k, Tom{\'{a}}{\v{s}}, Munos, R{\'{e}}mi,... | Journal of Machine Learning Re |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Statistical efficiency of Thompson sampling for combinato... | Perrault, Pierre, Boursier, Etienne, Perchet, Vian... | Neural Information Processing  |  | [arXiv:2006.06613](https://arxiv.org/abs/2006.06613) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Stochastic bandits with arm-dependent delays | Manegueu, Anne Gael, Vernade, Claire, Carpentier, ... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2020 | Taylor expansion policy optimization | Tang, Yunghao, **Valko, Michal**, Munos, R{\'{e}}m... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Sampling from a k-DPP without looking at all items | Daniele Calandriello*, Michał Dereziński*, **Micha... | Neural Information Processing  |  | [arXiv:2006.16947](https://arxiv.org/abs/2006.16947) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Spectral bandits | Tomáš Kocák, Rémi Munos, Branislav Kveton, Shipra ... | Journal of Machine Learning Re |  | [arXiv:2604.25272](https://arxiv.org/abs/2604.25272) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Statistical efficiency of Thompson sampling for combinato... | Pierre Perrault, Étienne Boursier, Vianney Perchet... | Neural Information Processing  |  | [arXiv:2006.06613](https://arxiv.org/abs/2006.06613) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Stochastic bandits with arm-dependent delays | Anne Manegueu, Claire Vernade, Alexandra Carpentie... | International Conference on Ma |  | [arXiv:2006.10459](https://arxiv.org/abs/2006.10459) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2020 | Taylor expansion policy optimization | Yunhao Tang, **Michal Valko**, Rémi Munos... | International Conference on Ma |  | [arXiv:2003.06259](https://arxiv.org/abs/2003.06259) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2019 | A simple dynamic bandit algorithm for hyper-parameter tuning | Shang, Xuedong, Kaufmann, Emilie, **Valko, Michal*... | Workshop on Automated Machine  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | A simple parameter-free and adaptive approach to optimiza... | Bartlett, Peter L, Gabillon, Victor, **Valko, Mich... | Algorithmic Learning Theory |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Active multiple matrix completion with adaptive confidenc... | Locatelli, Andrea, Carpentier, Alexandra, **Valko,... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | A simple dynamic bandit-based algorithm for hyper-paramet... | Xuedong Shang, Émilie Kaufmann, **Michal Valko**... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | A simple parameter-free and adaptive approach to optimiza... | Peter L. Bartlett, Victor Gabillon, **Michal Valko... | Algorithmic Learning Theory |  | [arXiv:1810.00997](https://arxiv.org/abs/1810.00997) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Active multiple matrix completion with adaptive confidenc... | Andrea Locatelli, Alexandra Carpentier, **Michal V... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2019 | DPPy: DPP sampling with Python | G Gautier, G Polito, R Bardenet, **M Valko**... | journal of machine learning re |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | DPPy: Sampling determinantal point processes with Python | Gautier, Guillaume, Bardenet, R{\'{e}}mi, **Valko,... | Journal of Machine Learning Re |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Exact sampling of determinantal point processes with subl... | Michał Dereziński, Daniele Calandriello, **Michal ... | NeurIPS 2019 |  | [arXiv:1905.13476](https://arxiv.org/abs/1905.13476) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Exploiting structure of uncertainty for efficient matroid... | Perrault, Pierre, Perchet, Vianney, **Valko, Micha... | International Conference on Ma |  | [arXiv:1902.03794](https://arxiv.org/abs/1902.03794) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Finding the bandit in a graph: Sequential search-and-stop | Perrault, Pierre, Perchet, Vianney, **Valko, Micha... |  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Gaussian process optimization with adaptive sketching: Sc... | Calandriello, Daniele, Carratino, Luigi, Lazaric, ... |  |  | [arXiv:1903.05594](https://arxiv.org/abs/1903.05594) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | DPPy: Sampling determinantal point processes with Python | Guillaume Gautier, Guillermo Polito, Rémi Bardenet... | Journal of Machine Learning Re |  | [arXiv:1809.07258](https://arxiv.org/abs/1809.07258) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Exact sampling of determinantal point processes with subl... | Michał Dereziński*, Daniele Calandriello*, **Micha... | Neural Information Processing  |  | [arXiv:1905.13476](https://arxiv.org/abs/1905.13476) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Exploiting structure of uncertainty for efficient matroid... | Pierre Perrault, Vianney Perchet, **Michal Valko**... | International Conference on Ma |  | [arXiv:1902.03794](https://arxiv.org/abs/1902.03794) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Finding the bandit in a graph: Sequential search-and-stop | Pierre Perrault, Vianney Perchet, **Michal Valko**... | International Conference on Ar |  | [arXiv:1806.02282](https://arxiv.org/abs/1806.02282) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Gaussian process optimization with adaptive sketching: Sc... | Daniele Calandriello, Luigi Carratino, Alessandro ... | Conference on Learning Theory |  | [arXiv:1903.05594](https://arxiv.org/abs/1903.05594) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2019 | General parallel optimization without a metric | X Shang, E Kaufmann, **M Valko**... | algorithmic learning theory |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | General parallel optimization without metric | Shang, Xuedong, Kaufmann, Emilie, **Valko, Michal*... | Algorithmic Learning Theory |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | General parallel optimization without metric | Xuedong Shang, Émilie Kaufmann, **Michal Valko**... | Algorithmic Learning Theory |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2019 | Les processus ponctuels d{\'{e}terminantaux en apprentiss... | Gautier, Guillaume, Bardenet, R{\'{e}}mi, **Valko,... | Symposium of the Signal and Im |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Les processus ponctuels déterminantaux en apprentissage a... | G Gautier, R Bardenet, **M Valko**... | gretsi |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Multiagent evaluation under incomplete information | Rowland, Mark, Omidshafiei, Shayegan, Tuyls, Karl,... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | On two ways to use determinantal point processes for Mont... | Gautier, Guillaume, Bardenet, R{\'{e}}mi, **Valko,... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Optimizing human learning workshop eliciting adaptive seq... | Popineau, Fabrice, **Valko, Michal**, Vie, Jill-Jê... | CEUR Workshop Proceedings |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Planning in entropy-regularized Markov decision processes... | Grill, Jean-Bastien, Domingues, Omar Darwiche, M{\... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Rotting bandits are not harder than stochastic ones | Seznec, Julien, Locatelli, Andrea, Carpentier, Ale... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Les processus ponctuels déterminantaux en apprentissage a... | Guillaume Gautier, Rémi Bardenet, **Michal Valko**... | Gretsi 2019 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Multiagent evaluation under incomplete information | Mark Rowland, Shayegan Omidshafiei, Karl Tuyls, Ju... | Neural Information Processing  |  | [arXiv:1909.09849](https://arxiv.org/abs/1909.09849) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | On two ways to use determinantal point processes for Mont... | Guillaume Gautier, Rémi Bardenet, **Michal Valko**... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Optimizing human learning workshop eliciting adaptive seq... | Fabrice Popineau, **Michal Valko**, Jill-Jênn Vie... | CEUR 2019 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Planning in entropy-regularized Markov decision processes... | Jean-Bastien Grill*, Omar Darwiche Domingues*, Pie... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Rotting bandits are not harder than stochastic ones | Julien Seznec, Andrea Locatelli, Alexandra Carpent... | International Conference on Ar |  | [arXiv:1811.11043](https://arxiv.org/abs/1811.11043) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2019 | Scale-free adaptive planning for deterministic dynamics \... | Peter Bartlett, Victor Gabillon, Jennifer Healey, ... | International Conference on Ma |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2019 | Scale-free adaptive planning for deterministic dynamics a... | Bartlett, Peter L, Gabillon, Victor, Healey, Jenni... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2019 | Scale-free adaptive planning for deterministic dynamics {... | Bartlett, Peter L, Gabillon, Victor, Healey, Jenni... | International Conference on Ma |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2018 | Adaptive black-box optimization got easier: HCT needs onl... | Shang, Xuedong, Kaufmann, Emilie, **Valko, Michal*... | European Workshop on Reinforce |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2018 | Adaptive black-box optimization got easier: HCT needs onl... | Xuedong Shang, Émilie Kaufmann, **Michal Valko**... | European Workshop on Reinforce |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2018 | Adaptive black-box optimization got easier: HCT only need... | X Shang, E Kaufmann, **M Valko**... | european workshop on reinforce |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2018 | Best of both worlds: Stochastic {\& adversarial best-arm ... | Abbasi-Yadkori, Yasin, Bartlett, Peter, Gabillon, ... | Conference on Learning Theory |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2018 | Compressing the input for CNNs with the first-order scatt... | Oyallon, Edouard, Belilovsky, Eugene, Zagoruyko, S... | European Conference on Compute |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2018 | Best of both worlds: Stochastic \& adversarial best-arm i... | Yasin Abbasi-Yadkori, Peter L. Bartlett, Victor Ga... | Conference on Learning Theory |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2018 | Compressing the input for CNNs with the first-order scatt... | Édouard Oyallon, Eugene Belilovsky, Sergey Zagoruy... | European Conference on Compute |  | [arXiv:1809.10200](https://arxiv.org/abs/1809.10200) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2018 | DPPy: Sampling DPPs with python | Gautier, G., Polito, G., Bardenet, R., **Valko, M.... | arXiv |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2018 | Improved large-scale graph learning through ridge spectra... | Calandriello, Daniele, Koutis, Ioannis, Lazaric, A... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2018 | Optimistic optimization of a Brownian | Grill, Jean-Bastien, **Valko, Michal**, Munos, R{\... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2018 | Improved large-scale graph learning through ridge spectra... | Daniele Calandriello, Ioannis Koutis, Alessandro L... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2018 | Optimistic optimization of a Brownian | Jean-Bastien Grill, **Michal Valko**, Rémi Munos... | Neural Information Processing  |  | [arXiv:1901.04884](https://arxiv.org/abs/1901.04884) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2018 | Rotting bandits are no harder than stochastic ones | Seznec, Julien, Locatelli, Andrea, Carpentier, Ale... |  |  | [arXiv:1811.11043](https://arxiv.org/abs/1811.11043) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2017 | Distributed adaptive sampling for kernel matrix approxima... | Calandriello, Daniele, Lazaric, Alessandro, **Valk... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2017 | Efficient second-order online kernel learning with adapti... | Calandriello, Daniele, Lazaric, Alessandro, **Valk... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2017 | Online influence maximization under independent cascade m... | Wen, Zheng, Kveton, Branislav, **Valko, Michal**, ... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2017 | Distributed adaptive sampling for kernel matrix approxima... | Daniele Calandriello, Alessandro Lazaric, **Michal... | International Conference on Ar |  | [arXiv:1803.10172](https://arxiv.org/abs/1803.10172) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2017 | Efficient second-order online kernel learning with adapti... | Daniele Calandriello, Alessandro Lazaric, **Michal... | Neural Information Processing  |  | [arXiv:1706.04892](https://arxiv.org/abs/1706.04892) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2017 | Online influence maximization under independent cascade m... | Zheng Wen, Branislav Kveton, **Michal Valko**, Sha... | Neural Information Processing  |  | [arXiv:1605.06593](https://arxiv.org/abs/1605.06593) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2017 | Second-order kernel online convex optimization with adapt... | Daniele Calandriello, Alessandro Lazaric, **Michal... | ICML 2017 |  | [arXiv:1706.04892](https://arxiv.org/abs/1706.04892) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2017 | Trading off rewards and errors in multi-armed bandits | Erraqabi, Akram, Lazaric, Alessandro, **Valko, Mic... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2017 | Zonotope hit-and-run for efficient sampling from projecti... | Gautier, Guillaume, Bardenet, R{\'{e}}mi, **Valko,... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Analysis of Kelner and Levin graph sparsification algorit... | Calandriello, Daniele, Lazaric, Alessandro, **Valk... |  |  | [arXiv:1609.03769](https://arxiv.org/abs/1609.03769) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2017 | Trading off rewards and errors in multi-armed bandits | Akram Erraqabi, Alessandro Lazaric, **Michal Valko... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2017 | Zonotope hit-and-run for efficient sampling from projecti... | Guillaume Gautier, Rémi Bardenet, **Michal Valko**... | International Conference on Ma |  | [arXiv:1705.10498](https://arxiv.org/abs/1705.10498) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Analysis of Kelner and Levin graph sparsification algorit... | Daniele Calandriello, Alessandro Lazaric, **Michal... |  |  | [arXiv:1609.03769](https://arxiv.org/abs/1609.03769) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2016 | Analysis of Nystr{\"{o}m method with sequential ridge lev... | Calandriello, Daniele, Lazaric, Alessandro, **Valk... | Uncertainty in Artificial Inte |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2016 | Analysis of Nyström method with sequential ridge leverage... | D Calandriello, A Lazaric, **M Valko**... | uncertainty in artificial inte |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Bandits on graphs and structures | **Valko**, Michal... |  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Bayesian policy gradient and actor-critic algorithms | Ghavamzadeh, Mohammad, Engel, Yaakov, **Valko, Mic... | Journal of Machine Learning Re |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Blazing the trails before beating the path: Sample-effici... | Grill, Jean-Bastien, **Valko, Michal**, Munos, R{\... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Analysis of Nyström method with sequential ridge leverage... | Daniele Calandriello, Alessandro Lazaric, **Michal... | Uncertainty in Artificial Inte |  | [arXiv:2604.20077](https://arxiv.org/abs/2604.20077) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Bandits on graphs and structures | **Michal Valko**... |  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Bayesian policy gradient and actor-critic algorithms | Mohammad Ghavamzadeh, Yaakov Engel, **Michal Valko... | Journal of Machine Learning Re |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Blazing the trails before beating the path: Sample-effici... | Jean-Bastien Grill, **Michal Valko**, Rémi Munos... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2016 | Influence maximization with semi-bandit feedback | Wen, Zheng, Kveton, Branislav, **Valko, Michal**... |  |  | [arXiv:1605.06593](https://arxiv.org/abs/1605.06593) | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Learning to act greedily: Polymatroid semi-bandits | Kveton, Branislav, Wen, Zheng, Ashkan, Azin, **Val... | Journal of Machine Learning Re |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Online learning with Erdős-R{\'{e}nyi side-observation gr... | Koc{\'{a}}k, Tom{\'{a}}{\v{s}}, Neu, Gergely, **Va... | Uncertainty in Artificial Inte |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Online learning with Erdős-Rényi side-observation graphs | T Kocák, G Neu, **M Valko**... | uncertainty in artificial inte |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Online learning with noisy side observations | Tomáš Kocák, Gergely Neu, **Michal Valko**... | AISTATS 2016 |  | [arXiv:1505.04627](https://arxiv.org/abs/1505.04627) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Pack only the essentials: Adaptive dictionary learning fo... | Calandriello, Daniele, Lazaric, Alessandro, **Valk... | Adaptive and Scalable Nonparam |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Pliable rejection sampling | Erraqabi, Akram, **Valko, Michal**, Carpentier, Al... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2016 | Revealing graph bandits for maximizing local influence | Carpentier, Alexandra, **Valko, Michal**... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Learning to Act Greedily: Polymatroid Semi-Bandits | Branislav Kveton, Zheng Wen, Azin Ashkan, **Michal... | Journal of Machine Learning Re |  | [arXiv:1405.7752](https://arxiv.org/abs/1405.7752) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Online learning with ErdĹs-R{\'{e}nyi side-observation g... | Koc{\'{a}}k, Tom{\'{a}}{\v{s}}, Neu, Gergely, **Va... | Uncertainty in Artificial Inte |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Online learning with Erdős-Rényi side-observation graphs | Tomáš Kocák, Gergely Neu, **Michal Valko**... | Uncertainty in Artificial Inte |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Online learning with noisy side observations | Tomáš Kocák, Gergely Neu, **Michal Valko**... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Pack only the essentials: Adaptive dictionary learning fo... | Daniele Calandriello, Alessandro Lazaric, **Michal... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Pliable rejection sampling | Akram Erraqabi, **Michal Valko**, Alexandra Carpen... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Revealing graph bandits for maximizing local influence | Alexandra Carpentier, **Michal Valko**... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2016 | Rewards and errors in multi-arm bandits for interactive e... | Erraqabi, Akram, Lazaric, Alessandro, **Valko, Mic... | Challenges in Machine Learning |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2015 | Black-box optimization of noisy functions with unknown sm... | Grill, Jean-Bastien, **Valko, Michal**, Munos, R{\... | Neural Information Processing  |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2015 | Cheap Bandits | Hanawal, Manjesh, Saligrama, Venkatesh, **Valko, M... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2015 | Large-scale semi-supervised learning with online spectral... | Calandriello, Daniele, Lazaric, Alessandro, **Valk... | Resource-Efficient Machine Lea |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2015 | Maximum Entropy Semi-Supervised Inverse Reinforcement Lea... | Audiffren, Julien, **Valko, Michal**, Lazaric, Ale... | International Joint Conference |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2016 | Rewards and Errors in Multi-armed Bandit for Interactive ... | Akram Erraqabi, Alessandro Lazaric, **Michal Valko... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2015 | Black-box optimization of noisy functions with unknown sm... | Jean-Bastien Grill, **Michal Valko**, Rémi Munos... | Neural Information Processing  |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2015 | Cheap Bandits | Manjesh Hanawal, Venkatesh Saligrama, **Michal Val... | International Conference on Ma |  | [arXiv:1506.04782](https://arxiv.org/abs/1506.04782) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2015 | Large-scale semi-supervised learning with online spectral... | Daniele Calandriello, Alessandro Lazaric, **Michal... | International Conference on Ma |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2015 | Maximum Entropy Semi-Supervised Inverse Reinforcement Lea... | Julien Audiffren, **Michal Valko**, Alessandro Laz... | International Joint Conference |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2015 | MESSI: Maximum Entropy Semi-Supervised Inverse Reinforcem... | Audiffren, Julien, **Valko, Michal**, Lazaric, Ale... | arXiv preprint arXiv:1503.0052 |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2015 | Simple regret for infinitely many armed bandits | Carpentier, Alexandra, **Valko, Michal**... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2014 | Bandits attack function optimization | Preux, Philippe, Munos, R\'{e}mi, **Valko, Michal*... | IEEE Congress on Evolutionary  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2014 | Efficient Learning by Implicit Exploration in Bandit Prob... | Tomáš Kocák, Gergely Neu, **Michal Valko**, Rémi M... | NeurIPS 2014 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2014 | Extreme bandits | Carpentier, Alexandra, **Valko, Michal**... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2014 | Online combinatorial optimization with stochastic decisio... | Neu, Gergely, **Valko, Michal**... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2014 | Spectral Bandits for Smooth Graph Functions | **Valko, Michal**, Munos, R\'{e}mi, Kveton, Branis... | 31th International Conference  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2014 | Spectral Bandits for Smooth Graph Functions with Applicat... | Koc\'{a}k, Tom\'{a}\v{s}, **Valko, Michal**, Munos... | AAAI Workshop on Sequential De |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2014 | Spectral Thompson Sampling | Koc\'{a}k, Tom\'{a}\v{s}, **Valko, Michal**, Munos... | Proceedings of the Twenty-Eigh |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2013 | Finite-Time Analysis of Kernelised Contextual Bandits | **Valko, Michal**, Korda, Nathan, Munos, R\'{e}mi,... | Uncertainty in Artificial Inte |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2013 | Learning from a Single Labeled Face and a Stream of Unlab... | Kveton, Branislav, **Valko, Michal**... | 10th IEEE International Confer |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2013 | Outlier detection for patient monitoring and alerting | Hauskrecht, Milos, Batal, Iyad, **Valko, Michal**,... | Journal of Biomedical Informat | [DOI](https://doi.org/10.1016/j.jbi.2012.08.004) |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2013 | Stochastic Simultaneous Optimistic Optimization | **Valko, Michal**, Carpentier, Alexandra, Munos, R... | 30th International Conference  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2012 | Semi-Supervised Apprenticeship Learning | **Valko, Michal**, Ghavamzadeh, Mohammad, Lazaric,... | The 24th Journal of Machine Le |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2015 | Simple regret for infinitely many armed bandits | Alexandra Carpentier, **Michal Valko**... | International Conference on Ma |  | [arXiv:1505.04627](https://arxiv.org/abs/1505.04627) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2014 | Bandits attack function optimization | Philippe Preux, Rémi Munos, **Michal Valko**... | IEEE Congress on Evolutionary  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2014 | Efficient learning by implicit exploration in bandit prob... | Tomáš Kocák, Gergely Neu, **Michal Valko**, Rémi M... | Neural Information Processing  |  | [arXiv:2604.24555](https://arxiv.org/abs/2604.24555) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2014 | Extreme Bandits | Alexandra Carpentier, **Michal Valko**... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2014 | Online Combinatorial Optimization with Stochastic Decisio... | Gergely Neu, **Michal Valko**... | Neural Information Processing  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2014 | Spectral Bandits for Smooth Graph Functions | **Michal Valko**, Rémi Munos, Branislav Kveton, To... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2014 | Spectral Bandits for Smooth Graph Functions with Applicat... | Tomáš Kocák, **Michal Valko**, Rémi Munos, Branisl... | AAAI Conference on Artificial  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2014 | Spectral Thompson Sampling | Tomáš Kocák, **Michal Valko**, Rémi Munos, Shipra ... | AAAI Conference on Artificial  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2013 | Finite-Time Analysis of Kernelised Contextual Bandits | **Michal Valko**, Nathan Korda, Rémi Munos, Ilias ... | Uncertainty in Artificial Inte |  | [arXiv:1309.6869](https://arxiv.org/abs/1309.6869) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2013 | Learning from a Single Labeled Face and a Stream of Unlab... | Branislav Kveton, **Michal Valko**... | FG 2013 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2013 | Outlier detection for patient monitoring and alerting | Miloš Hauskrecht, Iyad Batal, **Michal Valko**, Sh... | JBI 2013 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2013 | Stochastic Simultaneous Optimistic Optimization | **Michal Valko**, Alexandra Carpentier, Rémi Munos... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2012 | Semi-supervised apprenticeship learning | **Michal Valko**, Mohammad Ghavamzadeh, Alessandro... | European Workshop on Reinforce |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2011 | Adaptive Graph-Based Algorithms for Conditional Anomaly D... | **Michal Valko**... |  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2011 | Conditional Anomaly Detection Using Soft Harmonic Functio... | **Michal Valko**, Hamed Valizadegan, Branislav Kve... | The 28th International Confere |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2011 | Conditional Anomaly Detection with Soft Harmonic Functions | **Michal Valko**, Branislav Kveton, Hamed Valizade... | Proceedings of the 2011 IEEE I |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2011 | Identification of microbial and proteomic biomarkers in e... | Hart, Thomas C., Corby, Patricia M., Hauskrecht, M... | Int J Dent | [DOI](https://doi.org/10.1155/2011/196721) |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2010 | Conditional Outlier Detection for Clinical Alerting | Hauskrecht, Milos, **Valko, Michal**, Batal, Iyad,... | Annual American Medical Inform |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2010 | Feature importance analysis for patient management decisions | **Michal Valko**, Milos Hauskrecht... | 13th International Congress on |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2010 | Online Semi-Supervised Learning on Quantized Graphs | **Michal Valko**, Branislav Kveton, Ling Huang, Da... | Proceedings of the 26nd Annual |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2010 | Online Semi-Supervised Perception: Real-Time Learning wit... | Branislav Kveton, **Michal Valko**, Matthai Philli... | The Fourth IEEE Online Learnin |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2010 | Semi--Supervised Learning with Max-Margin Graph Cuts | Branislav Kveton, **Michal Valko**, Ali Rahimi, Li... | Proceedings of The Thirteenth  |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2011 | Conditional anomaly detection using soft harmonic functio... | **Michal Valko**, Hamed Valizadegan, Branislav Kve... | International Conference on Ma |  | [arXiv:2604.21956](https://arxiv.org/abs/2604.21956) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2011 | Conditional Anomaly Detection with Soft Harmonic Functions | **Michal Valko**, Branislav Kveton, Hamed Valizade... | IEEE International Conference  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2011 | Identification of Microbial and Proteomic Biomarkers in E... | Thomas C. Hart, Patricia M. Corby, Miloš Hauskrech... | IJD 2011 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2010 | Conditional Outlier Detection for Clinical Alerting | Miloš Hauskrecht, **Michal Valko**, Shyam Visweswa... | Annual American Medical Inform |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2010 | Feature importance analysis for patient management decisions | **Michal Valko**, Miloš Hauskrecht... | MEDINFO 2010 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2010 | Online Semi-Supervised Learning on Quantized Graphs | **Michal Valko**, Branislav Kveton, Ling Huang, Da... | Uncertainty in Artificial Inte |  | [arXiv:1203.3522](https://arxiv.org/abs/1203.3522) | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2010 | Online Semi-Supervised Perception: Real-Time Learning wit... | Branislav Kveton, **Michal Valko**, Matthai Philli... | IEEE Conference on Computer Vi |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2010 | Semi-Supervised Learning with Max-Margin Graph Cuts | Branislav Kveton, **Michal Valko**, Ali Rahimi, Li... | International Conference on Ar |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2009 | Graph-Based Anomaly Detection with Soft Harmonic Functions | **Michal Valko**... | Neural Information Processing  |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2008 | Conditional anomaly detection methods for patient-managem... | **Valko, Michal**, Cooper, Gregory F, Seybert, Amy... | Workshop on Machine Learning i |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2008 | Distance Metric Learning for Conditional Anomaly Detection | **Michal Valko**, Milos Hauskrecht... | Twenty-First International Flo |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2008 | Learning predictive models for combinations of heterogene... | **M Valko**, R Pelikan, M Hauskrecht... | amia summit on translational b |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2008 | Conditional anomaly detection methods for patient-managem... | **Michal Valko**, Gregory Cooper, Amy Seybert, Shy... | International Conference on Ma |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2008 | Distance metric learning for conditional anomaly detection | **Michal Valko**, Miloš Hauskrecht... | Florida Artificial Intelligenc |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2008 | Learning predictive models for combinations of heterogene... | **Michal Valko**, Richard Pelikan, Miloš Hauskrech... | STB 2008 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2008 | Learning predictive models for multiple heterogeneous pro... | **Michal Valko**, Richard Pelikan, Milos Hauskrech... | AMIA Summit on Translational B |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2007 | Evidence-based anomaly detection | Hauskrecht, Milos, **Valko, Michal**, Kveton, Bran... | Annual American Medical Inform |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2007 | Evidence-based anomaly detection in clinical domains | M Hauskrecht, **M Valko**, B Kveton, S Visweswaran... | amia annual symposium proceedi |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2007 | Feature selection and dimensionality reduction in genomic... | M Hauskrecht, R Pelikan, **M Valko**, J Lyons-Weil... | fundamentals of data mining in |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2006 | A Comparison of Chief Complaints and Emergency Department... | Wendy W. Chapman, John N. Dowling, Gregory F. Coop... |  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2007 | Evidence-based Anomaly Detection in Clinical Domains | Miloš Hauskrecht, **Michal Valko**, Branislav Kvet... | Annual American Medical Inform |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2006 | A comparison of chief complaints and emergency department... | Wendy W. Chapman, John N. Dowling, Gregory F. Coop... | ISDS 2006 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2006 | Feature Selection and Dimensionality Reduction in Genomic... | Miloš Hauskrecht, Richard Pelikan, **Michal Valko*... | 2006 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 | 2006 | Fundamentals of Data Mining in Genomics and Proteomics | Hauskrecht, Milos, Pelikan, Richard, **Valko, Mich... |  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2005 | Evolutionary Feature Selection for Spiking Neural Network... | **Michal Valko**, Nuno Cavalheiro Marques, Marco C... | Proceedings of 2005 Portuguese |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| 2005 | Evolving Neural Networks for Statistical Decision Theory | **Michal Valko**... |  |  |  | ❌ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
-| Preprint | Adaptive multi-fidelity optimization with fast learning r... | Fiegel, C{\^{o}}me, Gabillon, Victor, **Valko, Mic... | International Conference on Ar |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2005 | Evolutionary Feature Selection for Spiking Neural Network... | **Michal Valko**, Nuno C. Marques, Marco Castelani... | EPIA 2005 |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| 2005 | Evolving Neural Networks for Statistical Decision Theory | **Michal Valko**... |  |  |  | ✅ | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
 
 ---
 
 ## Detailed Information
 
-### 1. Language Generation with Replay: A Learning-Theoretic View of Model Collapse
+### 1. Accelerating Nash learning from human feedback via Mirror Prox
 
 **Year**: 2026
 
-**Authors**: Racca, Giorgio, **Valko, Michal**, Sanyal, Amartya
+**Authors**: Daniil Tiapkin, Daniele Calandriello, Denis Belomestny, {\'E}ric Moulines, Alexey Naumov, Kashif Rasul, **Michal Valko**, Pierre M{\'e}nard
+
+**Venue**: arXiv preprint arXiv:2505.19731
+
+**arXiv**: [arXiv:2505.19731](https://arxiv.org/abs/2505.19731)
+
+**PDF**: ✅ Available at `publications/tiapkin2026accelerating.pdf`
+
+**Abstract**: We introduce an accelerated approach to Nash Learning from Human Feedback (NLHF) for aligning LLMs. Using Mirror Prox optimization, we efficiently reach the Nash equilibrium of the preference model. This method offers faster convergence compared to standard mirror descent approaches while maintaining the benefits of preference-based learning.
+
+**Sources**: library.bib
+
+**BibTeX Key**: `tiapkin2026accelerating`
+
+---
+
+### 2. An analysis of mirror-descent soft actor-critic
+
+**Year**: 2026
+
+**Authors**: Denis Zorba, **Michal Valko**
+
+**Venue**: 2026
+
+**arXiv**: [arXiv:2609.35466](https://arxiv.org/abs/2609.35466)
+
+**PDF**: ✅ Available at `publications/zorba2026analysis.pdf`
+
+**Abstract**: Soft Actor-Critic (SAC) is widely used for entropy-regularised reinforcement learning with continuous action spaces, and practical implementations perform only a few actor steps towards an evolving target. In this work, we prove convergence guarantees when the target policy arises from policy mirror descent and compare it with the classical Gibbs target. We derive sufficient conditions for the strong convexity and smoothness of the actor objective, characterised by the curvature of the $Q$-function estimate through the Legendre differential operator, and establish an $\mathcal{O}\!\left(N^{-\frac{1}{5}}\right)$ best-iterate finite-time convergence rate up to actor and critic approximation errors. Moreover, the mirror-descent step size $\lambda$ directly controls the target drift and hence actor tracking error, whereas the analogous Gibbs bound contains a non-vanishing tracking term.
+
+**Sources**: bib_file
+
+**BibTeX Key**: `zorba2026analysis`
+
+---
+
+### 3. DiG-bench: Discovery in Games
+
+**Year**: 2026
+
+**Authors**: Ruairidh M. Battleday, Kai Sandbrink, Jimi Cullen-Drohan, Zihan Yan, Timothy Muller, Clare Maguire, Ales Kubicek, Fraser Greenlee-Scott, Sukrit Sumant, Tri Dao, Jürgen Schmidhuber, **Michal Valko**, Joshua Tenenbaum, Thomas L. Griffiths, Zeb Kurth-Nelson, James C.R. Whittington
+
+**Venue**: 2026
+
+**arXiv**: [arXiv:2608.12593](https://arxiv.org/abs/2608.12593)
+
+**PDF**: ✅ Available at `publications/battleday2026dig.pdf`
+
+**Abstract**: Discovery, formulating novel generalizations, is a central part of the scientific process. DiG-bench is a benchmark for scientific discovery through interaction and experimentation in controlled environments with unknown objectives. It contains 70 independent text-based games, each with unknown transformation rules that agents must uncover, across seven difficulty tiers. Twenty-one games are publicly released and the remaining games are held private for secure evaluation; every game was solved by at least one human on a first attempt.
+
+**Sources**: bib_file
+
+**BibTeX Key**: `battleday2026dig`
+
+---
+
+### 4. Language generation with replay: A learning-theoretic view of model collapse
+
+**Year**: 2026
+
+**Authors**: Giorgio Racca, **Michal Valko**, Amartya Sanyal
+
+**Venue**: International Conference on Machine Learning
 
 **arXiv**: [arXiv:2603.11784](https://arxiv.org/abs/2603.11784)
 
-**PDF**: ❌ Not found
+**PDF**: ✅ Available at `publications/racca2025language.pdf`
+
+**Abstract**: As scaling laws push the training of frontier large language models (LLMs) toward ever-growing data requirements, training pipelines are approaching a regime where much of the publicly available online text may be consumed. At the same time, widespread LLM usage increases the volume of machine-generated content on the web; together, these trends raise the likelihood of generated text re-entering future training corpora, increasing the associated risk of performance degradation often called model collapse. In practice, model developers address this concern through data cleaning, watermarking, synthetic-data policies, or, in some cases, blissful ignorance. However, the problem of model collapse in generative models has not been examined from a learning-theoretic perspective: we study it through the theoretical lens of the language generation in the limit framework, introducing a replay adversary that augments the example stream with the generator's own past outputs. Our main contribution is a fine-grained learning-theoretic characterization of when replay fundamentally limits generation: while replay is benign for the strongest notion of uniform generation, it provably creates separations for the weaker notions of non-uniform generation and generation in the limit. Interestingly, our positive results mirror heuristics widely used in practice, such as data cleaning, watermarking, and output filtering, while our separations show when these ideas can fail.
 
 **Sources**: bib_file
 
@@ -220,7 +293,47 @@
 
 ---
 
-### 2. A new bound on the cumulant generating function of Dirichlet processes
+### 5. Optimal last-iterate convergence in matrix games with bandit feedback using the log-barrier
+
+**Year**: 2026
+
+**Authors**: C\^ome Fiegel, Pierre M\'enard, Tadashi Kozuno, **Michal Valko**, Vianney Perchet
+
+**Venue**: arXiv preprint arXiv:2604.15242
+
+**arXiv**: [arXiv:2604.15242](https://arxiv.org/abs/2604.15242)
+
+**PDF**: ✅ Available at `publications/fiegel2026optimal.pdf`
+
+**Abstract**: We address the problem of minimax policy learning in zero-sum matrix games with bandit feedback. We demonstrate that employing log-barrier regularization with a dual-focused analysis achieves a convergence rate of $\tilde{O}(t^{-1/4})$ on the exploitability gap, matching the previously established lower bound. Our method extends to extensive-form games with equivalent performance guarantees.
+
+**Sources**: bib_file
+
+**BibTeX Key**: `fiegel2026optimal`
+
+---
+
+### 6. Proximal Point Nash Learning from Human Feedback
+
+**Year**: 2026
+
+**Authors**: Daniil Tiapkin, Daniele Calandriello, Denis Belomestny, Éric Moulines, Alexey Naumov, Kashif Rasul, **Michal Valko**, Pierre Ménard
+
+**Venue**: Conference on Learning Theory
+
+**arXiv**: [arXiv:2505.19731](https://arxiv.org/abs/2505.19731)
+
+**PDF**: ✅ Available at `publications/tiapkin2026accelerating.pdf`
+
+**Abstract**: Traditional Reinforcement Learning from Human Feedback (RLHF) often relies on reward models, frequently assuming preference structures like the Bradley-Terry model, which may not accurately capture the complexities of real human preferences (e.g., intransitivity). Nash Learning from Human Feedback (NLHF) offers a more direct alternative by framing the problem as finding a Nash equilibrium of a game defined by these preferences. While many works study the Nash learning problem directly in the policy space, we instead consider it under a more realistic policy parametrization setting. We first analyze a simple self-play policy gradient method, which is equivalent to Online IPO. We establish high-probability last-iterate convergence guarantees for this method, but our analysis also reveals a possible stability limitation of the underlying dynamics. Motivated by this, we embed the self-play updates into a proximal point framework, yielding a stabilized algorithm. For this combined method, we prove high-probability last-iterate convergence and discuss its more practical version, which we call Nash Prox. Finally, we apply this method to post-training of large language models and validate its empirical performance.
+
+**Sources**: bib_file
+
+**BibTeX Key**: `tiapkin2026accelerating`
+
+---
+
+### 7. A new bound on the cumulant generating function of Dirichlet processes
 
 **Year**: 2025
 
@@ -238,37 +351,17 @@
 
 ---
 
-### 3. Accelerating Nash learning from human feedback via Mirror Prox
+### 8. RL-finetuning LLMs from on- and off-policy data with a single algorithm
 
 **Year**: 2025
 
-**Authors**: Daniil Tiapkin, Daniele Calandriello, Denis Belomestny, {\'E}ric Moulines, Alexey Naumov, Kashif Rasul, **Michal Valko**, Pierre M{\'e}nard
-
-**Venue**: arXiv preprint arXiv:2505.19731
-
-**arXiv**: [arXiv:2505.19731](https://arxiv.org/abs/2505.19731)
-
-**PDF**: ✅ Available at `publications/tiapkin2026accelerating.arxiv.pdf`
-
-**Abstract**: We introduce an accelerated approach to Nash Learning from Human Feedback (NLHF) for aligning LLMs. Using Mirror Prox optimization, we efficiently reach the Nash equilibrium of the preference model. This method offers faster convergence compared to standard mirror descent approaches while maintaining the benefits of preference-based learning.
-
-**Sources**: bib_file
-
-**BibTeX Key**: `tiapkin2026accelerating`
-
----
-
-### 4. RL-finetuning LLMs from on- and off-policy data with a single algorithm
-
-**Year**: 2025
-
-**Authors**: Yunhao Tang, Taco Cohen, David W. Zhang, **Michal Valko**, R{\'e}mi Munos
+**Authors**: Yunhao Tang, Taco Cohen, David W. Zhang, **Michal Valko**, Rémi Munos
 
 **arXiv**: [arXiv:2503.19612](https://arxiv.org/abs/2503.19612)
 
 **PDF**: ✅ Available at `publications/tang2025rlfinetuning.pdf`
 
-**Abstract**: We introduce a unified reinforcement learning algorithm designed to fine-tune large language models (LLMs) using both on-policy and off-policy data. This approach enhances efficiency and stability by leveraging diverse data sources within a single framework, addressing challenges like distributional shifts and sample efficiency.
+**Abstract**: We introduce a novel reinforcement learning algorithm (AGRO, for Any-Generation Reward Optimization) for fine-tuning large-language models. AGRO leverages the concept of generation consistency, which states that the optimal policy satisfies the notion of consistency across any possible generation of the model. We derive algorithms that find optimal solutions via the sample-based policy gradient and provide theoretical guarantees on their convergence. Our experiments demonstrate the effectiveness of AGRO in both on-policy and off-policy settings, showing improved performance on the mathematical reasoning dataset over baseline algorithms.
 
 **Sources**: bib_file, google_scholar
 
@@ -276,17 +369,17 @@
 
 ---
 
-### 5. The Harder Path: Last iterate convergence for uncoupled Learning in zero-sum games with bandit feedback
+### 9. The Harder Path: Last iterate convergence for uncoupled learning in zero-sum games with bandit feedback
 
 **Year**: 2025
 
-**Authors**: C{\^o}me Fiegel, Pierre M{\'e}nard, Tadashi Kozuno, **Michal Valko**, Vianney Perchet
+**Authors**: Côme Fiegel, Pierre Ménard, Tadashi Kozuno, **Michal Valko**, Vianney Perchet
 
 **Venue**: International Conference on Machine Learning
 
 **PDF**: ✅ Available at `publications/fiegel2025harder.pdf`
 
-**Abstract**: We investigate learning in zero-sum matrix games with bandit feedback. We focus on uncoupled algorithms that ensure last iterate convergence to Nash equilibrium. We show that for uncoupled algorithms, ensuring policy profiles converge to Nash equilibrium adversely affects performance, with the best attainable rate being O(T^{-1/4}), contrasting with the usual O(T^{-1/2}) for average iterates. We propose two algorithms to achieve this optimal rate.
+**Abstract**: We study the problem of learning in zero-sum matrix games with repeated play and bandit feedback. Specifically, we focus on developing uncoupled algorithms that guarantee, without communication between players, the convergence of the last-iterate to a Nash equilibrium. Although the non-bandit case has been studied extensively, this setting has only been explored recently, with a bound of O(T^{-1/8}) on the exploitability gap. We show that, for uncoupled algorithms, guaranteeing convergence of the policy profiles to a Nash equilibrium is detrimental to the performance, with the best attainable rate being Omega(T^{-1/4}) in contrast to the usual Omega(T^{-1/2}) rate for convergence of the average iterates. We then propose two algorithms that achieve this optimal rate up to constant and logarithmic factors. The first algorithm leverages a straightforward trade-off between exploration and exploitation, while the second employs a regularization technique based on a two-step mirror descent approach.
 
 **Sources**: bib_file, google_scholar
 
@@ -294,7 +387,7 @@
 
 ---
 
-### 6. A general theoretical paradigm to understand learning from human preferences
+### 10. A general theoretical paradigm to understand learning from human preferences
 
 **Year**: 2024
 
@@ -312,7 +405,7 @@
 
 ---
 
-### 7. Decoding-time realignment of language models
+### 11. Decoding-time realignment of language models
 
 **Year**: 2024
 
@@ -332,11 +425,11 @@
 
 ---
 
-### 8. Demonstration-regularized RL
+### 12. Demonstration-regularized RL
 
 **Year**: 2024
 
-**Authors**: Daniil Tiapkin, Denis Belomestny, Daniele Calandriello, {\'E}ric Moulines, Alexey Naumov, Pierre Perrault, **Michal Valko**, Pierre M{\'e}nard
+**Authors**: Daniil Tiapkin, Denis Belomestny, Daniele Calandriello, Éric Moulines, Alexey Naumov, Pierre Perrault, **Michal Valko**, Pierre Ménard
 
 **Venue**: International Conference on Learning Representations
 
@@ -352,11 +445,11 @@
 
 ---
 
-### 9. Generalized preference optimization: A unified approach to offline alignment
+### 13. Generalized preference optimization: A unified approach to offline alignment
 
 **Year**: 2024
 
-**Authors**: Yunhao Tang, Zhaohan Daniel Guo, Zeyu Zheng, Daniele Calandriello, R{\'e}mi Munos, Mark Rowland, Pierre Harvey Richemond, **Michal Valko**, Bernardo {\'A}vila Pires, Bilal Piot
+**Authors**: Yunhao Tang, Zhaohan Daniel Guo, Zeyu Zheng, Daniele Calandriello, Rémi Munos, Mark Rowland, Pierre Harvey Richemond, **Michal Valko**, Bernardo Ávila Pires, Bilal Piot
 
 **Venue**: International Conference on Machine Learning
 
@@ -364,7 +457,7 @@
 
 **PDF**: ✅ Available at `publications/tang2024generalized.pdf`
 
-**Abstract**: We introduce Generalized Preference Optimization (GPO), a comprehensive framework for aligning large language models with human preferences using offline data. GPO unifies various offline alignment methods like DPO and VPO, offering theoretical guarantees for robustness and reliability. We demonstrate GPO's effectiveness in aligning LLMs without the need for online interactions or on-policy sampling.
+**Abstract**: Offline preference optimization allows fine-tuning large models directly from offline data, and has proved effective in recent alignment practices. We propose generalized preference optimization (GPO), a family of offline losses parameterized by a general class of convex functions. GPO enables a unified view over preference optimization, encompassing existing algorithms such as DPO, IPO and SLiC as special cases, while naturally introducing new variants. The GPO framework also sheds light on how offline algorithms enforce regularization, through the design of the convex function that defines the loss. Our analysis and experiments reveal the connections and subtle differences between the offline regularization and the KL divergence regularization intended by the canonical RLHF formulation. In a controlled setting akin to Gao et al 2023, we also show that different GPO variants achieve similar trade-offs between regularization and performance, though the optimal values of hyper-parameter might differ as predicted by theory. In all, our results present new algorithmic toolkits and empirical insights to alignment practitioners.
 
 **Sources**: bib_file
 
@@ -372,11 +465,11 @@
 
 ---
 
-### 10. Human alignment of large language models through online preference optimisation
+### 14. Human alignment of large language models through online preference optimisation
 
 **Year**: 2024
 
-**Authors**: Daniele Calandriello, Daniel Guo, Remi Munos, Mark Rowland, Yunhao Tang, Bernardo Avila Pires, Pierre Harvey Richemond, Charline Le Lan, **Michal Valko**, Tianqi Liu, Rishabh Joshi, Zeyu Zheng, Bilal Piot
+**Authors**: Daniele Calandriello, Daniel Guo, Rémi Munos, Mark Rowland, Yunhao Tang, Bernardo Ávila Pires, Pierre Harvey Richemond, Charline Le Lan, **Michal Valko**, Tianqi Liu, Rishabh Joshi, Zeyu Zheng, Bilal Piot
 
 **Venue**: International Conference on Machine Learning
 
@@ -384,7 +477,7 @@
 
 **PDF**: ✅ Available at `publications/calandriello2024human.pdf`
 
-**Abstract**: We address the challenge of aligning large language models (LLMs) with human preferences to ensure their outputs are useful, safe, and enjoyable. We introduce an online preference optimization framework that iteratively refines LLMs based on human feedback. This approach contrasts with traditional methods like RLHF by continuously updating the model in real-time as new preferences are collected, demonstrating improved performance in various language tasks.
+**Abstract**: Ensuring alignment of language models\&#x27; outputs with human preferences is critical to guarantee a useful, safe, and pleasant user experience. Thus, human alignment has been extensively studied recently and several methods such as Reinforcement Learning from Human Feedback (RLHF), Direct Policy Optimisation (DPO) and Sequence Likelihood Calibration (SLiC) have emerged. In this paper, our contribution is two-fold. First, we show the equivalence between two recent alignment methods, namely Identity Policy Optimisation (IPO) and Nash Mirror Descent (Nash-MD). Second, we introduce a generalisation of IPO, named IPO-MD, that leverages the regularised sampling approach proposed by Nash-MD. This equivalence may seem surprising at first sight, since IPO is an offline method whereas Nash-MD is an online method using a preference model. However, this equivalence can be proven when we consider the online version of IPO, that is when both generations are sampled by the online policy and annotated by a trained preference model. Optimising the IPO loss with such a stream of data becomes then equivalent to finding the Nash equilibrium of the preference model through self-play. Building on this equivalence, we introduce the IPO-MD algorithm that generates data with a mixture policy (between the online and reference policy) similarly as the general Nash-MD algorithm. We compare online-IPO and IPO-MD to different online versions of existing losses on preference data such as DPO and SLiC on a summarisation task.
 
 **Sources**: bib_file
 
@@ -392,11 +485,11 @@
 
 ---
 
-### 11. Local and adaptive mirror descents in extensive-form games
+### 15. Local and adaptive mirror descents in extensive-form games
 
 **Year**: 2024
 
-**Authors**: C{\^o}me Fiegel, Pierre M{\'e}nard, Tadashi Kozuno, R{\'e}mi Munos, Vianney Perchet, **Michal Valko**
+**Authors**: Côme Fiegel, Pierre Ménard, Tadashi Kozuno, Rémi Munos, Vianney Perchet, **Michal Valko**
 
 **Venue**: Neural Information Processing Systems
 
@@ -404,7 +497,7 @@
 
 **PDF**: ✅ Available at `publications/fiegel2024local.pdf`
 
-**Abstract**: We study how to learn epsilon-optimal strategies in two-player zero-sum extensive-form games with imperfect information through self-play. We propose local and adaptive mirror descent algorithms that exploit the structure of extensive-form games. Our algorithms achieve improved regret bounds by using local regularization and adaptive step sizes, leading to faster convergence to Nash equilibrium.
+**Abstract**: We study how to learn $ε$-optimal strategies in zero-sum imperfect information games (IIG) with trajectory feedback. In this setting, players update their policies sequentially based on their observations over a fixed number of episodes, denoted by $T$. Existing procedures suffer from high variance due to the use of importance sampling over sequences of actions (Steinberger et al., 2020; McAleer et al., 2022). To reduce this variance, we consider a fixed sampling approach, where players still update their policies over time, but with observations obtained through a given fixed sampling policy. Our approach is based on an adaptive Online Mirror Descent (OMD) algorithm that applies OMD locally to each information set, using individually decreasing learning rates and a regularized loss. We show that this approach guarantees a convergence rate of $\tilde{\mathcal{O}}(T^{-1/2})$ with high probability and has a near-optimal dependence on the game parameters when applied with the best theoretical choices of learning rates and sampling policies. To achieve these results, we generalize the notion of OMD stabilization, allowing for time-varying regularization with convex increments.
 
 **Sources**: bib_file, google_scholar
 
@@ -412,13 +505,13 @@
 
 ---
 
-### 12. Metacognitive capabilities of LLMs: An exploration in mathematical problem solving
+### 16. Metacognitive capabilities of LLMs: An exploration in mathematical problem solving
 
 **Year**: 2024
 
 **Authors**: Aniket Didolkar, Anirudh Goyal, Nan Rosemary Ke, Siyuan Guo, **Michal Valko**, Timothy Lillicrap, Danilo Rezende, Yoshua Bengio, Michael Mozer, Sanjeev Arora
 
-**Venue**: International Conference on Machine Learning
+**Venue**: Neural Information Processing Systems
 
 **arXiv**: [arXiv:2405.12205](https://arxiv.org/abs/2405.12205)
 
@@ -432,11 +525,11 @@
 
 ---
 
-### 13. Nash learning from human feedback
+### 17. Nash learning from human feedback
 
 **Year**: 2024
 
-**Authors**: R{\'e}mi Munos*, **Michal Valko**, Daniele Calandriello*, Mohammad Gheshlaghi Azar*, Mark Rowland*, Daniel Guo*, Yunhao Tang*, Matthieu Geist*, Thomas M{\'e}snard, Andrea Michi, Marco Selvi, Sertan Girgin, Nikola Momchev, Olivier Bachem, Daniel J. Mankowitz, Doina Precup, Bilal Piot
+**Authors**: Rémi Munos*, **Michal Valko**, Daniele Calandriello*, Mohammad Gheshlaghi Azar*, Mark Rowland*, Daniel Guo*, Yunhao Tang*, Matthieu Geist*, Thomas Mesnard, Andrea Michi, Marco Selvi, Sertan Girgin, Nikola Momchev, Olivier Bachem, Daniel J. Mankowitz, Doina Precup, Bilal Piot
 
 **Venue**: International Conference on Machine Learning
 
@@ -452,17 +545,17 @@
 
 ---
 
-### 14. Optimal design for reward modeling in RLHF
+### 18. Optimal design for reward modeling in RLHF
 
 **Year**: 2024
 
-**Authors**: Antoine Scheid, {\'E}tienne Boursier, Alain Durmus, Michael I Jordan, Pierre M{\'e}nard, {\'E}ric Moulines, **Michal Valko**
+**Authors**: Antoine Scheid, Étienne Boursier, Alain Durmus, Michael I Jordan, Pierre Ménard, Éric Moulines, **Michal Valko**
 
 **arXiv**: [arXiv:2410.17055](https://arxiv.org/abs/2410.17055)
 
 **PDF**: ✅ Available at `publications/scheid2024optimal.pdf`
 
-**Abstract**: We address the challenge of effectively aligning large language models with human preferences through RLHF. We focus on optimizing the design of the reward model to enhance its performance and reliability. We propose methodologies for the optimal selection of data and feedback mechanisms, aiming to improve the reward model's ability to guide LLMs in generating outputs that align closely with human expectations.
+**Abstract**: Reinforcement Learning from Human Feedback (RLHF) has become a popular approach to align language models (LMs) with human preferences. This method involves collecting a large dataset of human pairwise preferences across various text generations and using it to infer (implicitly or explicitly) a reward model. Numerous methods have been proposed to learn the reward model and align a LM with it. However, the costly process of collecting human preferences has received little attention and could benefit from theoretical insights. This paper addresses this issue and aims to formalize the reward training model in RLHF. We frame the selection of an effective dataset as a simple regret minimization task, using a linear contextual dueling bandit method. Given the potentially large number of arms, this approach is more coherent than the best-arm identification setting. We then propose an offline framework for solving this problem. Under appropriate assumptions, linearity of the reward model in the embedding space, and boundedness of the reward parameter, we derive bounds on the simple regret. Finally, we provide a lower bound that matches our upper bound up to constant and logarithmic terms. To our knowledge, this is the first theoretical contribution in this area to provide an offline approach as well as worst-case guarantees.
 
 **Sources**: bib_file
 
@@ -470,11 +563,13 @@
 
 ---
 
-### 15. Preference optimization with multi-sample comparisons
+### 19. Preference optimization with multi-sample comparisons
 
 **Year**: 2024
 
 **Authors**: Chaoqi Wang, Zhuokai Zhao, Chen Zhu, Karthik Abinav Sankararaman, **Michal Valko**, Xuefei Cao, Zhaorun Chen, Madian Khabsa, Yuxin Chen, Hao Ma, Sinong Wang
+
+**Venue**: International Conference on Learning Representations
 
 **arXiv**: [arXiv:2410.12138](https://arxiv.org/abs/2410.12138)
 
@@ -488,15 +583,15 @@
 
 ---
 
-### 16. rlberry - A Reinforcement Learning Library for Research and Education
+### 20. rlberry: A Reinforcement Learning Library for Research and Education
 
 **Year**: 2024
 
-**Authors**: Domingues, Omar Darwiche, Flet-Berliac, Yannis, Leurent, Edouard, Ménard, Pierre, Shang, Xuedong, **Valko, Michal**
-
-**DOI**: [DOI](https://doi.org/10.5281/zenodo.11060585)
+**Authors**: Omar Darwiche Domingues, Yannis Flet-Berliac, Edouard Leurent, Pierre Ménard, Xuedong Shang, **Michal Valko**
 
 **PDF**: ✅ Available at `publications/domingues2024rlberry.pdf`
+
+**Abstract**: rlberry is a Python library for reinforcement learning (RL) designed for research and education. It provides a flexible and modular framework for implementing, evaluating, and comparing RL algorithms. The library supports various types of environments and agents, and includes tools for experiment management, reproducibility, and statistical analysis of results.
 
 **Sources**: bib_file
 
@@ -504,7 +599,7 @@
 
 ---
 
-### 17. The Llama 3 herd of models
+### 21. The Llama 3 herd of models
 
 **Year**: 2024
 
@@ -522,17 +617,17 @@
 
 ---
 
-### 18. Understanding the performance gap between online and offline alignment algorithms
+### 22. Understanding the performance gap between online and offline alignment algorithms
 
 **Year**: 2024
 
-**Authors**: Yunhao Tang, Daniel Zhaohan Guo, Zeyu Zheng, Daniele Calandriello, Yuan Cao, Eugene Tarassov, R{\'e}mi Munos, Bernardo {\'A}vila Pires, **Michal Valko**, Yong Cheng, Will Dabney
+**Authors**: Yunhao Tang, Daniel Zhaohan Guo, Zeyu Zheng, Daniele Calandriello, Yuan Cao, Eugene Tarassov, Rémi Munos, Bernardo Ávila Pires, **Michal Valko**, Yong Cheng, Will Dabney
 
 **arXiv**: [arXiv:2405.08448](https://arxiv.org/abs/2405.08448)
 
 **PDF**: ❌ Not found
 
-**Abstract**: We investigate the differences in effectiveness between online and offline methods for aligning LLMs with human preferences. We demonstrate that online algorithms with on-policy sampling outperform offline algorithms. Offline algorithms excel in pairwise classification but struggle with generative tasks, whereas online algorithms show the opposite trend. This highlights the critical role of on-policy sampling in AI alignment.
+**Abstract**: Reinforcement learning from human feedback (RLHF) is the canonical framework for large language model alignment. However, rising popularity in offline alignment algorithms challenge the need for on-policy sampling in RLHF. Within the context of reward over-optimization, we start with an opening set of experiments that demonstrate the clear advantage of online methods over offline methods. This prompts us to investigate the causes to the performance discrepancy through a series of carefully designed experimental ablations. We show empirically that hypotheses such as offline data coverage and data quality by itself cannot convincingly explain the performance difference. We also find that while offline algorithms train policy to become good at pairwise classification, it is worse at generations; in the meantime the policies trained by online algorithms are good at generations while worse at pairwise classification. This hints at a unique interplay between discriminative and generative capabilities, which is greatly impacted by the sampling process. Lastly, we observe that the performance discrepancy persists for both contrastive and non-contrastive loss functions, and appears not to be addressed by simply scaling up policy networks. Taken together, our study sheds light on the pivotal role of on-policy sampling in AI alignment, and hints at certain fundamental challenges of offline alignment algorithms.
 
 **Sources**: bib_file
 
@@ -540,7 +635,7 @@
 
 ---
 
-### 19. Unlocking the power of representations in long-term novelty-based exploration
+### 23. Unlocking the power of representations in long-term novelty-based exploration
 
 **Year**: 2024
 
@@ -552,7 +647,7 @@
 
 **PDF**: ✅ Available at `publications/saade2024unlocking.pdf`
 
-**Abstract**: We study novelty-based exploration in reinforcement learning, focusing on methods that leverage learned representations to sustain exploration over long time horizons. We demonstrate how representation learning can be combined with novelty-based intrinsic rewards to achieve effective exploration in challenging environments.
+**Abstract**: We introduce Robust Exploration via Clustering-based Online Density Estimation (RECODE), a non-parametric method for novelty-based exploration that estimates visitation counts for clusters of states based on their similarity in a chosen embedding space. By adapting classical clustering to the nonstationary setting of Deep RL, RECODE can efficiently track state visitation counts over thousands of episodes. We further propose a novel generalization of the inverse dynamics loss, which leverages masked transformer architectures for multi-step prediction; which in conjunction with RECODE achieves a new state-of-the-art in a suite of challenging 3D-exploration tasks in DM-Hard-8. RECODE also sets new state-of-the-art in hard exploration Atari games, and is the first agent to reach the end screen in \&quot;Pitfall!\&quot;.
 
 **Sources**: bib_file
 
@@ -560,11 +655,11 @@
 
 ---
 
-### 20. Adapting to game trees in zero-sum imperfect information games
+### 24. Adapting to game trees in zero-sum imperfect information games
 
 **Year**: 2023
 
-**Authors**: C{\^o}me Fiegel, Pierre M{\'e}nard, Tadashi Kozuno, R{\'e}mi Munos, Vianney Perchet, **Michal Valko**
+**Authors**: Côme Fiegel, Pierre Ménard, Tadashi Kozuno, Rémi Munos, Vianney Perchet, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
@@ -580,11 +675,11 @@
 
 ---
 
-### 21. Curiosity in hindsight: Intrinsic exploration in stochastic environments
+### 25. Curiosity in hindsight: Intrinsic exploration in stochastic environments
 
 **Year**: 2023
 
-**Authors**: Daniel Jarrett, Corentin Tallec, Florent Altch{\'e}, Thomas Mesnard, R{\'e}mi Munos, **Michal Valko**
+**Authors**: Daniel Jarrett, Corentin Tallec, Florent Altché, Thomas Mesnard, Rémi Munos, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
@@ -592,7 +687,7 @@
 
 **PDF**: ❌ Not found
 
-**Abstract**: Consider the problem of exploration in sparse-reward or reward-free environments, such as in Montezuma's Revenge. In the curiosity-driven paradigm, the agent is rewarded for how much each realized outcome differs from their predicted outcome. But using predictive error as intrinsic motivation is fragile in stochastic environments, as the agent may become trapped by high-entropy areas of the state-action space, such as a "noisy TV". In this work, we study a natural solution derived from structural causal models of the world: Our key idea is to learn representations of the future that capture precisely the unpredictable aspects of each outcome -- which we use as additional input for predictions, such that intrinsic rewards only reflect the predictable aspects of world dynamics. We propose Curiosity in Hindsight, a simple and scalable generalization of curiosity that is robust to stochasticity. We instantiate this framework for BYOL-Explore as our prime example, resulting in the noise-robust BYOL-Hindsight. We show state-of-the-art results in exploring Montezuma's Revenge with sticky actions, while preserving performance in the non-sticky setting.
+**Abstract**: Consider the problem of exploration in sparse-reward or reward-free environments, such as in Montezuma\&#x27;s Revenge. In the curiosity-driven paradigm, the agent is rewarded for how much each realized outcome differs from their predicted outcome. But using predictive error as intrinsic motivation is fragile in stochastic environments, as the agent may become trapped by high-entropy areas of the state-action space, such as a \&quot;noisy TV\&quot;. In this work, we study a natural solution derived from structural causal models of the world: Our key idea is to learn representations of the future that capture precisely the unpredictable aspects of each outcome -- which we use as additional input for predictions, such that intrinsic rewards only reflect the predictable aspects of world dynamics. First, we propose incorporating such hindsight representations into models to disentangle \&quot;noise\&quot; from \&quot;novelty\&quot;, yielding Curiosity in Hindsight: a simple and scalable generalization of curiosity that is robust to stochasticity. Second, we instantiate this framework for the recently introduced BYOL-Explore algorithm as our prime example, resulting in the noise-robust BYOL-Hindsight. Third, we illustrate its behavior under a variety of different stochasticities in a grid world, and find improvements over BYOL-Explore in hard-exploration Atari games with sticky actions. Notably, we show state-of-the-art results in exploring Montezuma\&#x27;s Revenge with sticky actions, while preserving performance in the non-sticky setting.
 
 **Sources**: bib_file, google_scholar
 
@@ -600,11 +695,11 @@
 
 ---
 
-### 22. DoMo-AC: Doubly multi-step off-policy actor-critic algorithm
+### 26. DoMo-AC: Doubly multi-step off-policy actor-critic algorithm
 
 **Year**: 2023
 
-**Authors**: Yunhao Tang, Tadashi Kozuno, Mark Rowland, Anna Harutyunyan, R{\'e}mi Munos, Bernardo {\'A}vila Pires, **Michal Valko**
+**Authors**: Yunhao Tang, Tadashi Kozuno, Mark Rowland, Anna Harutyunyan, Rémi Munos, Bernardo Ávila Pires, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
@@ -612,7 +707,7 @@
 
 **PDF**: ✅ Available at `publications/tang2023domoac.pdf`
 
-**Abstract**: We propose DoMo-AC, a doubly multi-step off-policy actor-critic algorithm that extends multi-step returns to both the actor and critic updates. This allows for more efficient learning by leveraging longer temporal dependencies while maintaining stability in off-policy settings.
+**Abstract**: Multi-step learning applies lookahead over multiple time steps and has proved valuable in policy evaluation settings. However, in the optimal control case, the impact of multi-step learning has been relatively limited despite a number of prior efforts. Fundamentally, this might be because multi-step policy improvements require operations that cannot be approximated by stochastic samples, hence hindering the widespread adoption of such methods in practice. To address such limitations, we introduce doubly multi-step off-policy VI (DoMo-VI), a novel oracle algorithm that combines multi-step policy improvements and policy evaluations. DoMo-VI enjoys guaranteed convergence speed-up to the optimal policy and is applicable in general off-policy learning settings. We then propose doubly multi-step off-policy actor-critic (DoMo-AC), a practical instantiation of the DoMo-VI algorithm. DoMo-AC introduces a bias-variance trade-off that ensures improved policy gradient estimates. When combined with the IMPALA architecture, DoMo-AC has showed improvements over the baseline algorithm on Atari-57 game benchmarks.
 
 **Sources**: bib_file
 
@@ -620,11 +715,11 @@
 
 ---
 
-### 23. Fast rates for maximum entropy exploration
+### 27. Fast rates for maximum entropy exploration
 
 **Year**: 2023
 
-**Authors**: Daniil Tiapkin, Denis Belomestny, Daniele Calandriello, {\'E}ric Moulines, R{\'e}mi Munos, Alexey Naumov, Pierre Perrault, Yunhao Tang, **Michal Valko**, Pierre M{\'e}nard
+**Authors**: Daniil Tiapkin, Denis Belomestny, Daniele Calandriello, Éric Moulines, Rémi Munos, Alexey Naumov, Pierre Perrault, Yunhao Tang, **Michal Valko**, Pierre Ménard
 
 **Venue**: International Conference on Machine Learning
 
@@ -640,7 +735,7 @@
 
 ---
 
-### 24. Half-Hop: A graph upsampling approach for slowing down message passing
+### 28. Half-Hop: A graph upsampling approach for slowing down message passing
 
 **Year**: 2023
 
@@ -660,7 +755,7 @@
 
 ---
 
-### 25. Middle-mile logistics through the lens of goal-conditioned reinforcement learning
+### 29. Middle-mile logistics through the lens of goal-conditioned reinforcement learning
 
 **Year**: 2023
 
@@ -678,11 +773,11 @@
 
 ---
 
-### 26. Model-free posterior sampling via learning rate randomization
+### 30. Model-free posterior sampling via learning rate randomization
 
 **Year**: 2023
 
-**Authors**: Daniil Tiapkin, Denis Belomestny, Daniele Calandriello, {\'E}ric Moulines, R{\'e}mi Munos, Alexey Naumov, Pierre Perrault, **Michal Valko**, Pierre M{\'e}nard
+**Authors**: Daniil Tiapkin, Denis Belomestny, Daniele Calandriello, Éric Moulines, Rémi Munos, Alexey Naumov, Pierre Perrault, **Michal Valko**, Pierre Ménard
 
 **Venue**: Neural Information Processing Systems
 
@@ -690,7 +785,7 @@
 
 **PDF**: ❌ Not found
 
-**Abstract**: We propose a model-free approach to posterior sampling in reinforcement learning via learning rate randomization. This technique provides a computationally efficient alternative to traditional Bayesian methods while maintaining strong theoretical guarantees for exploration and sample efficiency.
+**Abstract**: In this paper, we introduce Randomized Q-learning (RandQL), a novel randomized model-free algorithm for regret minimization in episodic Markov Decision Processes (MDPs). To the best of our knowledge, RandQL is the first tractable model-free posterior sampling-based algorithm. We analyze the performance of RandQL in both tabular and non-tabular metric space settings. In tabular MDPs, RandQL achieves a regret bound of order $\widetilde{O}(\sqrt{H^{5}SAT})$, where $H$ is the planning horizon, $S$ is the number of states, $A$ is the number of actions, and $T$ is the number of episodes. For a metric state-action space, RandQL enjoys a regret bound of order $\widetilde{O}(H^{5/2} T^{(d_z+1)/(d_z+2)})$, where $d_z$ denotes the zooming dimension. Notably, RandQL achieves optimistic exploration without using bonuses, relying instead on a novel idea of learning rate randomization. Our empirical study shows that RandQL outperforms existing approaches on baseline exploration environments.
 
 **Sources**: bib_file
 
@@ -698,19 +793,17 @@
 
 ---
 
-### 27. Quantile credit assignment
+### 31. Quantile credit assignment
 
 **Year**: 2023
 
-**Authors**: Thomas Mesnard, Wenqi Chen, Alaa Saade, Yunhao Tang, Mark Rowland, Theophane Weber, Clare Lyle, Audrunas Gruslys, **Michal Valko**, Will Dabney, Georg Ostrovski, {\'E}ric Moulines, R{\'e}mi Munos
+**Authors**: Thomas Mesnard, Wenqi Chen, Alaa Saade, Yunhao Tang, Mark Rowland, Theophane Weber, Clare Lyle, Audrunas Gruslys, **Michal Valko**, Will Dabney, Georg Ostrovski, Éric Moulines, Rémi Munos
 
 **Venue**: International Conference on Machine Learning
 
-**arXiv**: [arXiv:2302.14041](https://arxiv.org/abs/2302.14041)
-
 **PDF**: ✅ Available at `publications/mesnard2023quantile.pdf`
 
-**Abstract**: In reinforcement learning, the credit assignment problem is to distinguish luck from skill, that is, separate the inherent randomness in the environment from the controllable effects of the agent's actions. This paper proposes two novel algorithms, Quantile Credit Assignment (QCA) and Hindsight QCA (HQCA), which incorporate distributional value estimation to perform credit assignment. QCA uses a network that predicts the quantiles of the return distribution, whereas HQCA additionally incorporates information about the future. Both QCA and HQCA have the appealing interpretation of leveraging an estimate of the quantile level of the return (interpreted as the level of "luck") in order to derive a "luck-dependent" baseline for policy gradient methods. We show theoretically that this approach gives an unbiased policy gradient estimate that can yield significant variance reductions over a standard value estimate baseline. QCA and HQCA significantly outperform prior state-of-the-art methods on a range of extremely difficult credit assignment problems.
+**Abstract**: In reinforcement learning, the credit assignment problem is to distinguish luck from skill, that is, separate the inherent randomness in the environment from the controllable effects of the agent's actions. This paper proposes two novel algorithms, Quantile Credit Assignment (QCA) and Hindsight QCA (HQCA), which incorporate distributional value estimation to perform credit assignment. QCA uses a network that predicts the quantiles of the return distribution, whereas HQCA additionally incorporates information about the future. Both QCA and HQCA have the appealing interpretation of leveraging an estimate of the quantile level of the return (interpreted as the level of "luck") in order to derive a "luck-dependent" baseline for policy gradient methods. We show theoretically that this approach gives an unbiased policy gradient estimator that can yield significant variance reductions over a standard value estimate baseline. QCA and HQCA significantly outperform prior state-of-the-art methods on a range of extremely difficult credit assignment problems.
 
 **Sources**: bib_file
 
@@ -718,11 +811,11 @@
 
 ---
 
-### 28. Regularization and variance-weighted regression achieves minimax optimality in linear MDPs: Theory and practice
+### 32. Regularization and variance-weighted regression achieves minimax optimality in linear MDPs: Theory and practice
 
 **Year**: 2023
 
-**Authors**: Toshinori Kitamura, Tadashi Kozuno, Yunhao Tang, Nino Vieillard, **Michal Valko**, Wenhao Yang, Jincheng Mei, Pierre M{\'e}nard, Mohammad Gheshlaghi Azar, R{\'e}mi Munos, Olivier Pietquin, Matthieu Geist, Csaba Szepesv{\'a}ri, Wataru Kumagai
+**Authors**: Toshinori Kitamura, Tadashi Kozuno, Yunhao Tang, Nino Vieillard, **Michal Valko**, Wenhao Yang, Jincheng Mei, Pierre Ménard, Mohammad Gheshlaghi Azar, Rémi Munos, Olivier Pietquin, Matthieu Geist, Csaba Szepesvári, Wataru Kumagai
 
 **Venue**: International Conference on Machine Learning
 
@@ -730,7 +823,7 @@
 
 **PDF**: ✅ Available at `publications/kitamura2023regularization.pdf`
 
-**Abstract**: We introduce a novel approach to reinforcement learning in linear Markov Decision Processes (MDPs). We propose a method that combines regularization techniques with variance-weighted regression to achieve minimax optimality. This approach is both theoretically sound and practically effective, as demonstrated through our analysis and experiments.
+**Abstract**: Mirror descent value iteration (MDVI), an abstraction of Kullback-Leibler (KL) and entropy-regularized reinforcement learning (RL), has served as the basis for recent high-performing practical RL algorithms. However, despite the use of function approximation in practice, the theoretical understanding of MDVI has been limited to tabular Markov decision processes (MDPs). We study MDVI with linear function approximation through its sample complexity required to identify an ε-optimal policy with probability 1-δ under the settings of an infinite-horizon linear MDP, generative model, and G-optimal design. We demonstrate that least-squares regression weighted by the variance of an estimated optimal value function of the next state is crucial to achieving minimax optimality. Based on this observation, we present Variance-Weighted Least-Squares MDVI (VWLS-MDVI), the first theoretical algorithm that achieves nearly minimax optimal sample complexity for infinite-horizon linear MDPs. Furthermore, we propose a practical VWLS algorithm for value-based deep RL, Deep Variance Weighting (DVW). Our experiments demonstrate that DVW improves the performance of popular value-based deep RL algorithms on a set of MinAtar benchmarks.
 
 **Sources**: bib_file, google_scholar
 
@@ -738,17 +831,17 @@
 
 ---
 
-### 29. Sharp deviations bounds for Dirichlet weighted sums with application to analysis of Bayesian algorithms
+### 33. Sharp deviations bounds for Dirichlet weighted sums with application to analysis of Bayesian algorithms
 
 **Year**: 2023
 
-**Authors**: Denis Belomestny, Pierre M{\'e}nard, Alexey Naumov, Daniil Tiapkin, **Michal Valko**
+**Authors**: Denis Belomestny, Pierre Ménard, Alexey Naumov, Daniil Tiapkin, **Michal Valko**
 
 **arXiv**: [arXiv:2304.03056](https://arxiv.org/abs/2304.03056)
 
 **PDF**: ❌ Not found
 
-**Abstract**: We present new concentration inequalities for weighted sums of Dirichlet random variables. These inequalities provide precise bounds on the probability that such sums deviate from their expected values. We apply these results to analyze the performance of Bayesian algorithms, particularly in the context of multi-armed bandit problems, offering insights into their behavior and efficiency.
+**Abstract**: In this work, we derive sharp non-asymptotic deviation bounds for weighted sums of Dirichlet random variables. These bounds are based on a novel integral representation of the density of a weighted Dirichlet sum. This representation allows us to obtain a Gaussian-like approximation for the sum distribution using geometry and complex analysis methods. Our results generalize similar bounds for the Beta distribution obtained in the seminal paper Alfers and Dinges [1984]. Additionally, our results can be considered a sharp non-asymptotic version of the inverse of Sanov\&#x27;s theorem studied by Ganesh and O\&#x27;Connell [1999] in the Bayesian setting. Based on these results, we derive new deviation bounds for the Dirichlet process posterior means with application to Bayesian bootstrap. Finally, we apply our estimates to the analysis of the Multinomial Thompson Sampling (TS) algorithm in multi-armed bandits and significantly sharpen the existing regret bounds by making them independent of the size of the arms distribution support.
 
 **Sources**: bib_file, google_scholar
 
@@ -756,7 +849,7 @@
 
 ---
 
-### 30. Understanding self-predictive learning for reinforcement learning
+### 34. Understanding self-predictive learning for reinforcement learning
 
 **Year**: 2023
 
@@ -774,11 +867,11 @@
 
 ---
 
-### 31. VA-learning as a more efficient alternative to Q-learning
+### 35. VA-learning as a more efficient alternative to Q-learning
 
 **Year**: 2023
 
-**Authors**: Yunhao Tang, R{\'e}mi Munos, Mark Rowland, **Michal Valko**
+**Authors**: Yunhao Tang, Rémi Munos, Mark Rowland, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
@@ -786,7 +879,7 @@
 
 **PDF**: ✅ Available at `publications/tang2023valearning.pdf`
 
-**Abstract**: We introduce VA-learning, a novel reinforcement learning algorithm that focuses on learning the advantage function, representing the difference between the value of a specific action and the average value of all actions. By concentrating on this advantage function, VA-learning provides a more direct and efficient approach to policy evaluation and improvement, achieving faster convergence than Q-learning.
+**Abstract**: In reinforcement learning, the advantage function is critical for policy improvement, but is often extracted from a learned Q-function. A natural question is: Why not learn the advantage function directly? In this work, we introduce VA-learning, which directly learns advantage function and value function using bootstrapping, without explicit reference to Q-functions. VA-learning learns off-policy and enjoys similar theoretical guarantees as Q-learning. Thanks to the direct learning of advantage function and value function, VA-learning improves the sample efficiency over Q-learning both in tabular implementations and deep RL agents on Atari-57 games. We also identify a close connection between VA-learning and the dueling architecture, which partially explains why a simple architectural change to DQN agents tends to improve performance.
 
 **Sources**: bib_file, google_scholar
 
@@ -794,11 +887,11 @@
 
 ---
 
-### 32. Adaptive multi-goal exploration
+### 36. Adaptive multi-goal exploration
 
 **Year**: 2022
 
-**Authors**: Jean Tarbouriech, Omar Darwiche Domingues, Pierre M{\'e}nard, Matteo Pirotta, **Michal Valko**, Alessandro Lazaric
+**Authors**: Jean Tarbouriech, Omar Darwiche Domingues, Pierre Ménard, Matteo Pirotta, **Michal Valko**, Alessandro Lazaric
 
 **Venue**: International Conference on Artificial Intelligence and Statistics
 
@@ -806,7 +899,7 @@
 
 **PDF**: ✅ Available at `publications/tarbouriech2022adaptive.pdf`
 
-**Abstract**: We study adaptive exploration in multi-goal reinforcement learning settings, developing algorithms that efficiently learn to reach multiple goal states while adapting to the structure of the environment.
+**Abstract**: We introduce a generic strategy for provably efficient multi-goal exploration. It relies on AdaGoal, a novel goal selection scheme that leverages a measure of uncertainty in reaching states to adaptively target goals that are neither too difficult nor too easy. We show how AdaGoal can be used to tackle the objective of learning an $ε$-optimal goal-conditioned policy for the (initially unknown) set of goal states that are reachable within $L$ steps in expectation from a reference state $s_0$ in a reward-free Markov decision process. In the tabular case with $S$ states and $A$ actions, our algorithm requires $\tilde{O}(L^3 S A ε^{-2})$ exploration steps, which is nearly minimax optimal. We also readily instantiate AdaGoal in linear mixture Markov decision processes, yielding the first goal-oriented PAC guarantee with linear function approximation. Beyond its strong theoretical guarantees, we anchor AdaGoal in goal-conditioned deep reinforcement learning, both conceptually and empirically, by connecting its idea of selecting \&quot;uncertain\&quot; goals to maximizing value ensemble disagreement.
 
 **Sources**: bib_file, google_scholar
 
@@ -814,7 +907,7 @@
 
 ---
 
-### 33. BYOL-Explore: Exploration by bootstrapped prediction
+### 37. BYOL-Explore: Exploration by bootstrapped prediction
 
 **Year**: 2022
 
@@ -832,7 +925,7 @@
 
 ---
 
-### 34. From Dirichlet to Rubin: Optimistic exploration in RL without bonuses
+### 38. From Dirichlet to Rubin: Optimistic exploration in RL without bonuses
 
 **Year**: 2022
 
@@ -850,11 +943,11 @@
 
 ---
 
-### 35. KL-entropy-regularized RL with a generative model is minimax optimal
+### 39. KL-entropy-regularized RL with a generative model is minimax optimal
 
 **Year**: 2022
 
-**Authors**: Tadashi Kozuno, Wenhao Yang, Nino Vieillard, Toshinori Kitamura, Yunhao Tang, Jincheng Mei, Pierre M{\'e}nard, Mohammad Gheshlaghi Azar, **Michal Valko**, R{\'e}mi Munos, Olivier Pietquin, Matthieu Geist, Csaba Szepesv{\'a}ri
+**Authors**: Tadashi Kozuno, Wenhao Yang, Nino Vieillard, Toshinori Kitamura, Yunhao Tang, Jincheng Mei, Pierre Ménard, Mohammad Gheshlaghi Azar, **Michal Valko**, Rémi Munos, Olivier Pietquin, Matthieu Geist, Csaba Szepesvári
 
 **arXiv**: [arXiv:2205.14211](https://arxiv.org/abs/2205.14211)
 
@@ -868,11 +961,11 @@
 
 ---
 
-### 36. Large-scale representation learning on graphs via bootstrapping
+### 40. Large-scale representation learning on graphs via bootstrapping
 
 **Year**: 2022
 
-**Authors**: Shantanu Thakoor, Corentin Tallec, Mohammad Gheshlaghi Azar, Mehdi Azabou, Eva L. Dyer, R{\'e}mi Munos, Petar Veličković, **Michal Valko**
+**Authors**: Shantanu Thakoor, Corentin Tallec, Mohammad Gheshlaghi Azar, Mehdi Azabou, Eva L. Dyer, Rémi Munos, Petar Veličković, **Michal Valko**
 
 **Venue**: International Conference on Learning Representations
 
@@ -880,7 +973,7 @@
 
 **PDF**: ❌ Not found
 
-**Abstract**: Self-supervised learning provides a promising path towards eliminating the need for costly label information in representation learning on graphs. However, to achieve state-of-the-art performance, methods often need large numbers of negative examples and rely on complex augmentations. This can be prohibitively expensive, especially for large graphs. To address these challenges, we introduce Bootstrapped Graph Latents (BGRL) - a graph representation learning method that learns by predicting alternative augmentations of the input. BGRL uses only simple augmentations and alleviates the need for contrasting with negative examples, and is thus scalable by design. BGRL outperforms or matches prior methods on several established benchmarks, while achieving a 2-10x reduction in memory costs. Furthermore, we show that BGRL can be scaled up to extremely large graphs with hundreds of millions of nodes in the semi-supervised regime - achieving state-of-the-art performance and improving over supervised baselines where representations are shaped only through label information.
+**Abstract**: Self-supervised learning provides a promising path towards eliminating the need for costly label information in representation learning on graphs. However, to achieve state-of-the-art performance, methods often need large numbers of negative examples and rely on complex augmentations. This can be prohibitively expensive, especially for large graphs. To address these challenges, we introduce Bootstrapped Graph Latents (BGRL) - a graph representation learning method that learns by predicting alternative augmentations of the input. BGRL uses only simple augmentations and alleviates the need for contrasting with negative examples, and is thus scalable by design. BGRL outperforms or matches prior methods on several established benchmarks, while achieving a 2-10x reduction in memory costs. Furthermore, we show that BGRL can be scaled up to extremely large graphs with hundreds of millions of nodes in the semi-supervised regime - achieving state-of-the-art performance and improving over supervised baselines where representations are shaped only through label information. In particular, our solution centered on BGRL constituted one of the winning entries to the Open Graph Benchmark - Large Scale Challenge at KDD Cup 2021, on a graph orders of magnitudes larger than all previously available benchmarks, thus demonstrating the scalability and effectiveness of our approach.
 
 **Sources**: bib_file, google_scholar
 
@@ -888,17 +981,19 @@
 
 ---
 
-### 37. Marginalized Operators for Off-policy Reinforcement Learning
+### 41. Marginalized operators for off-policy reinforcement learning
 
 **Year**: 2022
 
-**Authors**: Yunhao Tang, Mark Rowland, R{\'e}mi Munos, **Michal Valko**
+**Authors**: Yunhao Tang, Mark Rowland, Rémi Munos, **Michal Valko**
 
-**Venue**: International Conference on Artificial Intelligence and Statistics (AISTATS)
+**Venue**: International Conference on Artificial Intelligence and Statistics
 
 **arXiv**: [arXiv:2203.16177](https://arxiv.org/abs/2203.16177)
 
 **PDF**: ✅ Available at `publications/tang2022marginalized.pdf`
+
+**Abstract**: In this work, we propose marginalized operators, a new class of off-policy evaluation operators for reinforcement learning. Marginalized operators strictly generalize generic multi-step operators, such as Retrace, as special cases. Marginalized operators also suggest a form of sample-based estimates with potential variance reduction, compared to sample-based estimates of the original multi-step operators. We show that the estimates for marginalized operators can be computed in a scalable way, which also generalizes prior results on marginalized importance sampling as special cases. Finally, we empirically demonstrate that marginalized operators provide performance gains to off-policy evaluation and downstream policy optimization algorithms.
 
 **Sources**: bib_file, google_scholar
 
@@ -906,17 +1001,19 @@
 
 ---
 
-### 38. Optimistic posterior sampling for reinforcement learning with few samples and tight guarantees
+### 42. Optimistic posterior sampling for reinforcement learning with few samples and tight guarantees
 
 **Year**: 2022
 
 **Authors**: Daniil Tiapkin, Denis Belomestny, Daniele Calandriello, Éric Moulines, Rémi Munos, Alexey Naumov, Mark Rowland, **Michal Valko**, Pierre Ménard
 
-**Venue**: Neural Information Processing Systems (NeurIPS)
+**Venue**: Neural Information Processing Systems
 
 **arXiv**: [arXiv:2209.14414](https://arxiv.org/abs/2209.14414)
 
 **PDF**: ✅ Available at `publications/tiapkin2022optimistic.pdf`
+
+**Abstract**: We consider reinforcement learning in an environment modeled by an episodic, finite, stage-dependent Markov decision process of horizon H with S states, and A actions. The performance of an agent is measured by the regret after interacting with the environment for T episodes. We propose an optimistic posterior sampling algorithm for reinforcement learning (OPSRL), a simple variant of posterior sampling that only needs a number of posterior samples logarithmic in H, S, A, and T per state-action pair. For OPSRL we guarantee a high-probability regret bound of order at most O(sqrt(H^3 SAT)) ignoring poly log(HSAT) terms. The key novel technical ingredient is a new sharp anti-concentration inequality for linear forms which may be of independent interest. Specifically, we extend the normal approximation-based lower bound for Beta distributions by Alfers and Dinges (1984) to Dirichlet distributions. Our bound matches the lower bound of order Omega(sqrt(H^3 SAT)), thereby answering the open problems raised by Agrawal and Jia (2017b) for the episodic setting.
 
 **Sources**: bib_file
 
@@ -924,7 +1021,7 @@
 
 ---
 
-### 39. Retrieval-augmented reinforcement learning
+### 43. Retrieval-augmented reinforcement learning
 
 **Year**: 2022
 
@@ -942,7 +1039,7 @@
 
 ---
 
-### 40. Scaling Gaussian process optimization by evaluating a few unique candidates multiple times
+### 44. Scaling Gaussian process optimization by evaluating a few unique candidates multiple times
 
 **Year**: 2022
 
@@ -962,31 +1059,79 @@
 
 ---
 
-### 41. A kernel-based approach to non-stationary reinforcement learning in metric spaces
+### 45. A kernel-based approach to non-stationary reinforcement learning in metric spaces
 
 **Year**: 2021
 
-**Authors**: OD Domingues, P Ménard, M Pirotta, E Kaufmann, **M Valko**
+**Authors**: Omar Darwiche Domingues, Pierre Ménard, Matteo Pirotta, Émilie Kaufmann, **Michal Valko**
 
-**Venue**: international conference on artificial intelligence and statistics
+**Venue**: International Conference on Artificial Intelligence and Statistics
 
-**PDF**: ❌ Not found
+**arXiv**: [arXiv:2007.05078](https://arxiv.org/abs/2007.05078)
 
-**Sources**: google_scholar
+**PDF**: ✅ Available at `publications/domingues2021kernel-based-non-stationary.pdf`
+
+**Abstract**: In this work, we propose KeRNS, an algorithm for episodic reinforcement learning in non-stationary Markov Decision Processes (MDPs) whose state-action set is endowed with a metric. Using a non-parametric model of the MDP built with time-dependent kernels, we prove a regret bound that scales with the covering dimension of the state-action space and the total variation of the MDP with time, which quantifies its level of non-stationarity. Our method generalizes previous approaches based on sliding windows and exponential discounting used to handle changing environments. We further propose a practical implementation of KeRNS, we analyze its regret and validate it experimentally.
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `domingues2021kernel-based-non-stationary`
 
 ---
 
-### 42. Broaden your views for self-supervised video learning
+### 46. A provably efficient sample collection strategy for reinforcement learning
 
 **Year**: 2021
 
-**Authors**: Adri{\'a} Recasens, Pauline Luc, Jean-Baptiste Alayrac, Luyu Wang, Florian Strub, Corentin Tallec, Mateusz Malinowski, Viorica Patraucean, Florent Altch{\'e}, **Michal Valko**, Jean-Bastien Grill, Aäron van den Oord, Andrew Zisserman
+**Authors**: Jean Tarbouriech, Matteo Pirotta, **Michal Valko**, Alessandro Lazaric
+
+**Venue**: Neural Information Processing Systems
+
+**arXiv**: [arXiv:2007.06437](https://arxiv.org/abs/2007.06437)
+
+**PDF**: ❌ Not found
+
+**Abstract**: A common assumption in reinforcement learning (RL) is to have access to a generative model (i.e., a simulator of the environment), which allows to generate samples from any desired state-action pair. Nonetheless, in many settings a generative model may not be available and an adaptive exploration strategy is needed to efficiently collect samples from an unknown environment by direct interaction. In this paper, we study the scenario where an algorithm based on the generative model assumption defines the (possibly time-varying) amount of samples b(s,a) required at each state-action pair (s,a) and an exploration strategy has to learn how to generate b(s,a) samples as fast as possible. Building on recent results for regret minimization in the stochastic shortest path (SSP) setting (Cohen et al., 2020; Tarbouriech et al., 2020), we derive an algorithm that requires O(BD+D3/2S2A) time steps to collect the B=∑s,ab(s,a) desired samples, in any unknown and communicating MDP with S states, A actions and diameter D. Leveraging the generality of our strategy, we readily apply it to a variety of existing settings (e.g., model estimation, pure exploration in MDPs) for which we obtain improved sample-complexity guarantees, and to a set of new problems such as best-state identification and sparse reward discovery.
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `tarbouriech2020provably`
+
+---
+
+### 47. Adaptive reward-free exploration
+
+**Year**: 2021
+
+**Authors**: Émilie Kaufmann, Pierre Ménard, Omar Darwiche Domingues, Anders Jonsson, Édouard Leurent, **Michal Valko**
+
+**Venue**: Algorithmic Learning Theory
+
+**arXiv**: [arXiv:2006.06294](https://arxiv.org/abs/2006.06294)
+
+**PDF**: ❌ Not found
+
+**Abstract**: Reward-free exploration is a reinforcement learning setting recently studied by Jin et al., who address it by running several algorithms with regret guarantees in parallel. In our work, we instead propose a more adaptive approach for reward-free exploration which directly reduces upper bounds on the maximum MDP estimation error. We show that, interestingly, our reward-free UCRL algorithm can be seen as a variant of an algorithm of Fiechter from 1994, originally proposed for a different objective that we call best-policy identification. We prove that RF-UCRL needs O((SAH4/$\epsilon$2)ln(1/$\delta$)) episodes to output, with probability 1−$\delta$, an $\epsilon$-approximation of the optimal policy for any reward function. We empirically compare it to oracle strategies using a generative model.
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `kaufmann2020adaptive`
+
+---
+
+### 48. Broaden your views for self-supervised video learning
+
+**Year**: 2021
+
+**Authors**: Adrià Recasens, Pauline Luc, Jean-Baptiste Alayrac, Luyu Wang, Florian Strub, Corentin Tallec, Mateusz Malinowski, Viorica Patraucean, Florent Altché, **Michal Valko**, Jean-Bastien Grill, Aäron van den Oord, Andrew Zisserman
+
+**Venue**: International Conference on Computer Vision
 
 **arXiv**: [arXiv:2103.16559](https://arxiv.org/abs/2103.16559)
 
 **PDF**: ✅ Available at `publications/recasens2021broaden.pdf`
 
-**Abstract**: We introduce BraVe, a self-supervised learning framework for video. One view has access to a narrow temporal window while the other has broad access to content. Our models learn to generalize from the narrow view to general video content. BraVe achieves state-of-the-art results on UCF101, HMDB51, Kinetics, ESC-50 and AudioSet.
+**Abstract**: Most successful self-supervised learning methods are trained to align the representations of two independent views from the data. State-of-the-art methods in video are inspired by image techniques, where these two views are similarly extracted by cropping and augmenting the resulting crop. However, these methods miss a crucial element in the video domain: time. We introduce BraVe, a self-supervised learning framework for video. In BraVe, one of the views has access to a narrow temporal window of the video while the other view has a broad access to the video content. Our models learn to generalise from the narrow view to the general content of the video. Furthermore, BraVe processes the views with different backbones, enabling the use of alternative augmentations or modalities into the broad view such as optical flow, randomly convolved RGB frames, audio or their combinations. We demonstrate that BraVe achieves state-of-the-art results in self-supervised representation learning on standard video and audio classification benchmarks including UCF101, HMDB51, Kinetics, ESC-50 and AudioSet.
 
 **Sources**: bib_file
 
@@ -994,17 +1139,17 @@
 
 ---
 
-### 43. Density-based bonuses on learned representations for reward-free exploration in deep reinforcement learning
+### 49. Density-based bonuses on learned representations for reward-free exploration in deep reinforcement learning
 
 **Year**: 2021
 
-**Authors**: Omar Darwiche Domingues, Corentin Tallec, R{\'e}mi Munos, **Michal Valko**
+**Authors**: Omar Darwiche Domingues, Corentin Tallec, Rémi Munos, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
 **PDF**: ❌ Not found
 
-**Abstract**: We propose a framework that computes exploration bonuses through density estimation applied to learned representations, enabling agents to explore effectively without external rewards. By estimating probability density over learned latent representations, we assign higher exploration bonuses to less frequently visited state-action pairs.
+**Abstract**: In this paper, we study the problem of representation learning and exploration in reinforcement learning. We propose a framework to compute exploration bonuses based on density estimation, that can be used with any representation learning method, and that allows the agent to explore without extrinsic rewards. In the special case of tabular Markov decision processes (MDPs), this approach mimics the behavior of theoretically sound algorithms. In continuous and partially observable MDPs, the same approach can be applied by learning a latent representation, on which a probability density is estimated.
 
 **Sources**: bib_file, google_scholar
 
@@ -1012,7 +1157,7 @@
 
 ---
 
-### 44. Drop, Swap, and Generate: A self-supervised approach for generating neural activity
+### 50. Drop, Swap, and Generate: A self-supervised approach for generating neural activity
 
 **Year**: 2021
 
@@ -1024,7 +1169,7 @@
 
 **PDF**: ✅ Available at `publications/liu2021drop.pdf`
 
-**Abstract**: We introduce a self-supervised method for generating neural activity data. This approach leverages techniques such as dropping, swapping, and generating data to enhance the representation learning of neural activity. Our goal is to improve the understanding and modeling of neural dynamics without relying on labeled datasets.
+**Abstract**: Meaningful and simplified representations of neural activity can yield insights into how and what information is being processed within a neural circuit. However, without labels, finding representations that reveal the link between the brain and behavior can be challenging. Here, we introduce a novel unsupervised approach for learning disentangled representations of neural activity called Swap-VAE. Our approach combines a generative modeling framework with an instance-specific alignment loss that tries to maximize the representational similarity between transformed views of the input (brain state). These transformed (or augmented) views are created by dropping out neurons and jittering samples in time, which intuitively should lead the network to a representation that maintains both temporal consistency and invariance to the specific neurons used to represent the neural state. Through evaluations on both synthetic data and neural recordings from hundreds of neurons in different primate brains, we show that it is possible to build representations that disentangle neural datasets along relevant latent dimensions linked to behavior.
 
 **Sources**: bib_file, google_scholar
 
@@ -1032,7 +1177,7 @@
 
 ---
 
-### 45. Episodic reinforcement learning in finite MDPs: Minimax lower bounds revisited
+### 51. Episodic reinforcement learning in finite MDPs: Minimax lower bounds revisited
 
 **Year**: 2021
 
@@ -1050,11 +1195,13 @@
 
 ---
 
-### 46. Fast active learning for pure exploration in reinforcement learning
+### 52. Fast active learning for pure exploration in reinforcement learning
 
 **Year**: 2021
 
-**Authors**: M{\'{e}}nard, Pierre, Domingues, Omar Darwiche, Jonsson, Anders, Kaufmann, Emilie, Leurent, Edouard, **Valko, Michal**
+**Authors**: Pierre Ménard, Omar Darwiche Domingues, Émilie Kaufmann, Anders Jonsson, Édouard Leurent, **Michal Valko**
+
+**Venue**: International Conference on Machine Learning
 
 **arXiv**: [arXiv:2007.13442](https://arxiv.org/abs/2007.13442)
 
@@ -1068,7 +1215,27 @@
 
 ---
 
-### 47. Game Plan: What AI can do for Football, and What Football can do for AI
+### 53. Fast sampling from β-ensembles
+
+**Year**: 2021
+
+**Authors**: Guillaume Gautier, Rémi Bardenet, **Michal Valko**
+
+**Venue**: Statistics and Computing
+
+**arXiv**: [arXiv:2003.02344](https://arxiv.org/abs/2003.02344)
+
+**PDF**: ✅ Available at `publications/gautier2020fast.pdf`
+
+**Abstract**: We study sampling algorithms for $\beta$-ensembles with time complexity less than cubic in the cardinality of the ensemble. Following Dumitriu and Edelman (2002), we see the ensemble as the eigenvalues of a random tridiagonal matrix, namely a random Jacobi matrix. First, we provide a unifying and elementary treatment of the tridiagonal models associated to the three classical Hermite, Laguerre and Jacobi ensembles. For this purpose, we use simple changes of variables between successive reparametrizations of the coefficients defining the tridiagonal matrix. Second, we derive an approximate sampler for the simulation of $\beta$-ensembles, and illustrate how fast it can be for polynomial potentials. This method combines a Gibbs sampler on Jacobi matrices and the diagonalization of these matrices. In practice, even for large ensembles, only a few Gibbs passes suffice for the marginal distribution of the eigenvalues to fit the expected theoretical distribution. When the conditionals in the Gibbs sampler can be simulated exactly, the same fast empirical convergence is observed for the fluctuations of the largest eigenvalue. Our experimental results support a conjecture by Krishnapur et al. (2016), that the Gibbs chain on Jacobi matrices of size N mixes in O(log(N)).
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `gautier2020fast`
+
+---
+
+### 54. Game Plan: What AI can do for Football, and What Football can do for AI
 
 **Year**: 2021
 
@@ -1086,7 +1253,7 @@
 
 ---
 
-### 48. Geometric entropic exploration,
+### 55. Geometric entropic exploration,
 
 **Year**: 2021
 
@@ -1104,25 +1271,33 @@
 
 ---
 
-### 49. Kernel-based reinforcement Learning: A finite-time analysis
+### 56. Kernel-based reinforcement Learning: A finite-time analysis
 
 **Year**: 2021
 
-**Authors**: OD Domingues, P Menard, M Pirotta, E Kaufmann, **M Valko**
+**Authors**: Omar Darwiche Domingues, Pierre Ménard, Matteo Pirotta, Émilie Kaufmann, **Michal Valko**
 
-**Venue**: international conference on machine learning, 2783-2792
+**Venue**: International Conference on Machine Learning
 
-**PDF**: ❌ Not found
+**arXiv**: [arXiv:2004.05599](https://arxiv.org/abs/2004.05599)
 
-**Sources**: google_scholar
+**PDF**: ✅ Available at `publications/domingues2021kernel-based.pdf`
+
+**Abstract**: We consider the exploration-exploitation dilemma in finite-horizon reinforcement learning problems whose state-action space is endowed with a metric. We introduce Kernel-UCBVI, a model-based optimistic algorithm that leverages the smoothness of the MDP and a non-parametric kernel estimator of the rewards and transitions to efficiently balance exploration and exploitation. For problems with K episodes and horizon H, we provide a regret bound of O(H^3 K^{2d/(2d+1)}), where d is the covering dimension of the joint state-action space. This is the first regret bound for kernel-based RL using smoothing kernels, which requires very weak assumptions on the MDP and has been previously applied to a wide range of tasks. We empirically validate our approach in continuous MDPs with sparse rewards.
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `domingues2021kernel-based`
 
 ---
 
-### 50. Mine Your Own vieW: Self-supervised learning through across-sample prediction
+### 57. Mine Your Own vieW: Self-supervised learning through across-sample prediction
 
 **Year**: 2021
 
-**Authors**: Azabou, Mehdi, Azar, Mohammad Gheshlaghi, Liu, Ran, Lin, Chi-Heng, Johnson, Erik C., Bhaskaran-Nair, Kiran, Dabagia, Max, Hengen, Keith B., Gray-Roncal, William, **Valko, Michal**, Dyer, Eva L.
+**Authors**: Mehdi Azabou, Mohammad Gheshlaghi Azar, Ran Liu, Chi-Heng Lin, Erik C. Johnson, Kiran Bhaskaran-Nair, Max Dabagia, Bernardo Ávila Pires, Lindsey Kitchell, Keith B. Hengen, William Gray-Roncal, **Michal Valko**, Eva L. Dyer
+
+**Venue**: Neural Information Processing Systems
 
 **arXiv**: [arXiv:2102.10106](https://arxiv.org/abs/2102.10106)
 
@@ -1136,11 +1311,11 @@
 
 ---
 
-### 51. Model-free learning for two-player zero-sum partially observable Markov games with perfect recall
+### 58. Model-free learning for two-player zero-sum partially observable Markov games with perfect recall
 
 **Year**: 2021
 
-**Authors**: Tadashi Kozuno*, Pierre M{\'e}nard*, R{\'e}mi Munos, **Michal Valko**
+**Authors**: Tadashi Kozuno*, Pierre Ménard*, Rémi Munos, **Michal Valko**
 
 **Venue**: Neural Information Processing Systems
 
@@ -1156,7 +1331,7 @@
 
 ---
 
-### 52. On the approximation relationship between optimizing ratio of submodular (RS) and difference of submodular (DS) functions,
+### 59. On the approximation relationship between optimizing ratio of submodular (RS) and difference of submodular (DS) functions
 
 **Year**: 2021
 
@@ -1166,7 +1341,7 @@
 
 **PDF**: ❌ Not found
 
-**Abstract**: We explore the connection between the ratio of submodular functions (RS) and difference of submodular functions (DS) optimization problems. We show an algorithm providing an approximation factor for RS can be transformed into one for DS, and vice versa. We analyze a greedy algorithm for objective functions of the form where f and g are non-negative, monotone, submodular functions.
+**Abstract**: We demonstrate that from an algorithm guaranteeing an approximation factor for the ratio of submodular (RS) optimization problem, we can build another algorithm having a different kind of approximation guarantee -- weaker than the classical one -- for the difference of submodular (DS) optimization problem, and vice versa. We also illustrate the link between these two problems by analyzing a \textsc{Greedy} algorithm which approximately maximizes objective functions of the form $\Psi(f,g)$, where $f,g$ are two non-negative, monotone, submodular functions and $\Psi$ is a {quasiconvex} 2-variables function, which is non decreasing with respect to the first variable. For the choice $\Psi(f,g)\triangleq f/g$, we recover RS, and for the choice $\Psi(f,g)\triangleq f-g$, we recover DS. To the best of our knowledge, this greedy approach is new for DS optimization. For RS optimization, it reduces to the standard \textsc{GreedRatio} algorithm that has already been analyzed previously. However, our analysis is novel for this case.
 
 **Sources**: bib_file, google_scholar
 
@@ -1174,17 +1349,19 @@
 
 ---
 
-### 53. Online A-optimal design and active linear regression
+### 60. Online A-optimal design and active linear regression
 
 **Year**: 2021
 
 **Authors**: Xavier Fontaine, Pierre Perrault, **Michal Valko**, Vianney Perchet
 
-**Venue**: ICML 2021
+**Venue**: International Conference on Machine Learning
 
 **arXiv**: [arXiv:1906.08509](https://arxiv.org/abs/1906.08509)
 
 **PDF**: ✅ Available at `publications/fontaine2021online.pdf`
+
+**Abstract**: We consider in this paper the problem of optimal experiment design where a decision maker can choose which points to sample to obtain an estimate of the hidden parameter of an underlying linear model. The key challenge of this work lies in the heteroscedasticity assumption that we make, meaning that each covariate has a different and unknown variance. The goal of the decision maker is then to figure out on the fly the optimal way to allocate the total budget of T samples between covariates, as sampling several times a specific one will reduce the variance of the estimated model around it (but at the cost of a possible higher variance elsewhere). By trying to minimize the l2-loss the decision maker is actually minimizing the trace of the covariance matrix of the problem, which corresponds then to online A-optimal design. Combining techniques from bandit and convex optimization we propose a new active sampling algorithm and we compare it with existing ones. We provide theoretical guarantees of this algorithm in different settings, including a O(T^{-2}) regret bound in the case where the covariates form a basis of the feature space, generalizing and improving existing results. Numerical experiments validate our theoretical findings.
 
 **Sources**: bib_file, google_scholar
 
@@ -1192,11 +1369,31 @@
 
 ---
 
-### 54. Revisiting Peng's Q($\lambda$) for modern reinforcement learning
+### 61. Revisiting Peng's Q($\lambda$) for modern reinforcement learning
 
 **Year**: 2021
 
 **Authors**: Kozuno, Tadashi, Tang, Yunhao, Rowland, Mark, Munos, R{\'{e}}mi, Kapturowski, Steven, Dabney, Will, **Valko, Michal**, Abel, David
+
+**arXiv**: [arXiv:2103.00107](https://arxiv.org/abs/2103.00107)
+
+**PDF**: ✅ Available at `publications/kozuno2021revisiting.pdf`
+
+**Abstract**: Off-policy multi-step reinforcement learning algorithms consist of conservative and non-conservative algorithms: the former actively cut traces, whereas the latter do not. Recently, Munos et al. (2016) proved the convergence of conservative algorithms to an optimal Q-function. In contrast, non-conservative algorithms are thought to be unsafe and have a limited or no theoretical guarantee. Nonetheless, recent studies have shown that non-conservative algorithms empirically outperform conservative ones. Motivated by the empirical results and the lack of theory, we carry out theoretical analyses of Peng's Q($\lambda$), a representative example of non-conservative algorithms. We prove that it also converges to an optimal policy provided that the behavior policy slowly tracks a greedy policy in a way similar to conservative policy iteration. Such a result has been conjectured to be true but has not been proven. We also experiment with Peng's Q($\lambda$) in complex continuous control tasks, confirming that Peng's Q($\lambda$) often outperforms conservative algorithms despite its simplicity. These results indicate that Peng's Q($\lambda$), which was thought to be unsafe, is a theoretically-sound and practically effective algorithm.
+
+**Sources**: library.bib
+
+**BibTeX Key**: `kozuno2021revisiting`
+
+---
+
+### 62. Revisiting Peng's Q(λ) for modern reinforcement learning
+
+**Year**: 2021
+
+**Authors**: Tadashi Kozuno, Yunhao Tang, Mark Rowland, Rémi Munos, Steven Kapturowski, Will Dabney, **Michal Valko**, David Abel
+
+**Venue**: International Conference on Machine Learning
 
 **arXiv**: [arXiv:2103.00107](https://arxiv.org/abs/2103.00107)
 
@@ -1210,7 +1407,7 @@
 
 ---
 
-### 55. Sample complexity bounds for stochastic shortest path with a generative model
+### 63. Sample complexity bounds for stochastic shortest path with a generative model
 
 **Year**: 2021
 
@@ -1220,7 +1417,7 @@
 
 **PDF**: ✅ Available at `publications/tarbouriech2021sample.pdf`
 
-**Abstract**: We consider computing an epsilon-optimal policy in stochastic shortest path (SSP) with a generative oracle. We propose two algorithms with PAC sample complexity bounds. Our analysis combines SSP-specific tools and variance reduction techniques to obtain the first sample complexity bounds for this setting.
+**Abstract**: We consider the objective of computing an epsilon-optimal policy in a stochastic shortest path (SSP) setting, provided that we can access a generative sampling oracle. We propose two algorithms for this setting and derive PAC bounds on their sample complexity: one for the case of positive costs and the other for the case of non-negative costs under a restricted optimality criterion. While tight sample complexity bounds have been derived for the finite-horizon and discounted MDPs, the SSP problem is a strict generalization of these settings and it poses additional technical challenges due to the fact that no specific time horizon is prescribed and policies may never terminate, i.e., we are possibly facing non-proper policies. As a consequence, we can neither directly apply existing techniques minimizing sample complexity nor rely on a regret-to-PAC conversion leveraging recent regret bounds for SSP. Our analysis instead combines SSP-specific tools and variance reduction techniques to obtain the first sample complexity bounds for this setting.
 
 **Sources**: bib_file, google_scholar
 
@@ -1228,19 +1425,19 @@
 
 ---
 
-### 56. Stochastic shortest path: minimax, parameter-free and towards horizon-free regret
+### 64. Stochastic shortest path: minimax, parameter-free and towards horizon-free regret
 
 **Year**: 2021
 
 **Authors**: Jean Tarbouriech, Runlong Zhou, Simon S. Du, Matteo Pirotta, **Michal Valko**, Alessandro Lazaric
 
-**Venue**: International Conference on Machine Learning
+**Venue**: Neural Information Processing Systems
 
 **arXiv**: [arXiv:2104.11186](https://arxiv.org/abs/2104.11186)
 
 **PDF**: ✅ Available at `publications/tarbouriech2021stochastic.pdf`
 
-**Abstract**: We introduce a novel algorithm for stochastic shortest path problems that achieves minimax optimal regret without requiring prior knowledge of problem-dependent parameters. This approach moves towards horizon-free regret bounds, meaning performance does not degrade with longer time horizons.
+**Abstract**: We study the problem of learning in the stochastic shortest path (SSP) setting, where an agent seeks to minimize the expected cost accumulated before reaching a goal state. We design a novel model-based algorithm EB-SSP that carefully skews the empirical transitions and perturbs the empirical costs with an exploration bonus to induce an optimistic SSP problem whose associated value iteration scheme is guaranteed to converge. We prove that EB-SSP achieves the minimax regret rate $\tilde{O}(B_{\star} \sqrt{S A K})$, where $K$ is the number of episodes, $S$ is the number of states, $A$ is the number of actions, and $B_{\star}$ bounds the expected cumulative cost of the optimal policy from any state, thus closing the gap with the lower bound. Interestingly, EB-SSP obtains this result while being parameter-free, i.e., it does not require any prior knowledge of $B_{\star}$, nor of $T_{\star}$, which bounds the expected time-to-goal of the optimal policy from any state. Furthermore, we illustrate various cases (e.g., positive costs, or general costs when an order-accurate estimate of $T_{\star}$ is available) where the regret only contains a logarithmic dependence on $T_{\star}$, thus yielding the first (nearly) horizon-free regret bound beyond the finite-horizon MDP setting.
 
 **Sources**: bib_file, google_scholar
 
@@ -1248,11 +1445,11 @@
 
 ---
 
-### 57. Taylor expansion of discount factors
+### 65. Taylor expansion of discount factors
 
 **Year**: 2021
 
-**Authors**: Yunhao Tang, Mark Rowland, R{\'e}mi Munos, **Michal Valko**
+**Authors**: Yunhao Tang, Mark Rowland, Rémi Munos, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
@@ -1260,7 +1457,7 @@
 
 **PDF**: ✅ Available at `publications/tang2021taylor.pdf`
 
-**Abstract**: We introduce a novel approach to reinforcement learning by expanding the discount factor into a Taylor series. This method allows for the decomposition of the value function into a series of terms, each corresponding to different time scales. This decomposition enhances understanding and performance of RL algorithms by capturing contributions of various time horizons.
+**Abstract**: In practical reinforcement learning (RL), the discount factor used for estimating value functions often differs from that used for defining the evaluation objective. In this work, we study the effect that this discrepancy of discount factors has during learning, and discover a family of objectives that interpolate value functions of two distinct discount factors. Our analysis suggests new ways for estimating value functions and performing policy optimization updates, which demonstrate empirical performance gains. This framework also leads to new insights on commonly-used deep RL heuristic modifications to policy optimization algorithms.
 
 **Sources**: bib_file, google_scholar
 
@@ -1268,11 +1465,11 @@
 
 ---
 
-### 58. UCB Momentum Q-learning: Correcting the bias without forgetting
+### 66. UCB momentum Q-learning: Correcting the bias without forgetting
 
 **Year**: 2021
 
-**Authors**: Pierre M{\'e}nard, Omar Darwiche Domingues, Xuedong Shang, **Michal Valko**
+**Authors**: Pierre Ménard, Omar Darwiche Domingues, Xuedong Shang, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
@@ -1280,7 +1477,7 @@
 
 **PDF**: ✅ Available at `publications/menard2021ucb.pdf`
 
-**Abstract**: We introduce UCB Momentum Q-learning, an approach that integrates momentum into Q-learning algorithms to address bias from function approximation while mitigating catastrophic forgetting. The method combines UCB-style exploration with momentum-based updates for improved learning efficiency and stability.
+**Abstract**: We propose UCBMQ, Upper Confidence Bound Momentum Q-learning, a new algorithm for reinforcement learning in tabular and possibly stage-dependent, episodic Markov decision process. UCBMQ is based on Q-learning where we add a momentum term and rely on the principle of optimism in face of uncertainty to deal with exploration. Our new technical ingredient of UCBMQ is the use of momentum to correct the bias that Q-learning suffers while, at the same time, limiting the impact it has on the second-order term of the regret. For UCBMQ, we are able to guarantee a regret of at most $O(\sqrt{H^3SAT}+ H^4 S A )$ where $H$ is the length of an episode, $S$ the number of states, $A$ the number of actions, $T$ the number of episodes and ignoring terms in poly-$\log(SAHT)$. Notably, UCBMQ is the first algorithm that simultaneously matches the lower bound of $Ω(\sqrt{H^3SAT})$ for large enough $T$ and has a second-order term (with respect to the horizon $T$) that scales only linearly with the number of states $S$.
 
 **Sources**: bib_file, google_scholar
 
@@ -1288,11 +1485,11 @@
 
 ---
 
-### 59. Unifying gradient estimators for meta-reinforcement learning via off-policy evaluation
+### 67. Unifying gradient estimators for meta-reinforcement learning via off-policy evaluation
 
 **Year**: 2021
 
-**Authors**: Yunhao Tang*, Tadashi Kozuno>, Mark Rowland, R{\'e}mi Munos, **Michal Valko**
+**Authors**: Yunhao Tang*, Tadashi Kozuno*, Mark Rowland, Rémi Munos, **Michal Valko**
 
 **Venue**: Neural Information Processing Systems
 
@@ -1300,7 +1497,7 @@
 
 **PDF**: ✅ Available at `publications/tang2021unifying.pdf`
 
-**Abstract**: We propose a unified framework that leverages off-policy evaluation techniques to derive gradient estimators for meta-reinforcement learning. This approach improves the efficiency and stability of meta-RL algorithms by bridging the gap between various existing gradient estimation methods with a cohesive theoretical foundation.
+**Abstract**: Model-agnostic meta-reinforcement learning requires estimating the Hessian matrix of value functions. This is challenging from an implementation perspective, as repeatedly differentiating policy gradient estimates may lead to biased Hessian estimates. In this work, we provide a unifying framework for estimating higher-order derivatives of value functions, based on off-policy evaluation. Our framework interprets a number of prior approaches as special cases and elucidates the bias and variance trade-off of Hessian estimates. This framework also opens the door to a new family of estimates, which can be easily implemented with auto-differentiation libraries, and lead to performance gains in practice.
 
 **Sources**: bib_file, google_scholar
 
@@ -1308,29 +1505,11 @@
 
 ---
 
-### 60. A provably efficient sample collection strategy for reinforcement learning
+### 68. A single algorithm for both restless and rested rotting bandits
 
 **Year**: 2020
 
-**Authors**: Tarbouriech, Jean, Pirotta, Matteo, **Valko, Michal**, Lazaric, Alessandro
-
-**arXiv**: [arXiv:2007.06437](https://arxiv.org/abs/2007.06437)
-
-**PDF**: ❌ Not found
-
-**Abstract**: A common assumption in reinforcement learning (RL) is to have access to a generative model (i.e., a simulator of the environment), which allows to generate samples from any desired state-action pair. Nonetheless, in many settings a generative model may not be available and an adaptive exploration strategy is needed to efficiently collect samples from an unknown environment by direct interaction. In this paper, we study the scenario where an algorithm based on the generative model assumption defines the (possibly time-varying) amount of samples b(s,a) required at each state-action pair (s,a) and an exploration strategy has to learn how to generate b(s,a) samples as fast as possible. Building on recent results for regret minimization in the stochastic shortest path (SSP) setting (Cohen et al., 2020; Tarbouriech et al., 2020), we derive an algorithm that requires O(BD+D3/2S2A) time steps to collect the B=∑s,ab(s,a) desired samples, in any unknown and communicating MDP with S states, A actions and diameter D. Leveraging the generality of our strategy, we readily apply it to a variety of existing settings (e.g., model estimation, pure exploration in MDPs) for which we obtain improved sample-complexity guarantees, and to a set of new problems such as best-state identification and sparse reward discovery.
-
-**Sources**: bib_file, google_scholar
-
-**BibTeX Key**: `tarbouriech2020provably`
-
----
-
-### 61. A single algorithm for both restless and rested rotting bandits
-
-**Year**: 2020
-
-**Authors**: Seznec, Julien, M{\'{e}}nard, Pierre, Lazaric, Alessandro, **Valko, Michal**
+**Authors**: Julien Seznec, Pierre Ménard, Alessandro Lazaric, **Michal Valko**
 
 **Venue**: International Conference on Artificial Intelligence and Statistics
 
@@ -1344,29 +1523,29 @@
 
 ---
 
-### 62. Adaptive reward-free exploration
+### 69. Adaptive multi-fidelity optimization with fast learning rates
 
 **Year**: 2020
 
-**Authors**: Kaufmann, Emilie, M{\'{e}}nard, Pierre, Domingues, Omar Darwiche, Jonsson, Anders, Leurent, Edouard, **Valko, Michal**
+**Authors**: Côme Fiegel, Victor Gabillon, **Michal Valko**
 
-**arXiv**: [arXiv:2006.06294](https://arxiv.org/abs/2006.06294)
+**Venue**: International Conference on Artificial Intelligence and Statistics
 
-**PDF**: ❌ Not found
+**PDF**: ✅ Available at `publications/fiegel2020adaptive.pdf`
 
-**Abstract**: Reward-free exploration is a reinforcement learning setting recently studied by Jin et al., who address it by running several algorithms with regret guarantees in parallel. In our work, we instead propose a more adaptive approach for reward-free exploration which directly reduces upper bounds on the maximum MDP estimation error. We show that, interestingly, our reward-free UCRL algorithm can be seen as a variant of an algorithm of Fiechter from 1994, originally proposed for a different objective that we call best-policy identification. We prove that RF-UCRL needs O((SAH4/$\epsilon$2)ln(1/$\delta$)) episodes to output, with probability 1−$\delta$, an $\epsilon$-approximation of the optimal policy for any reward function. We empirically compare it to oracle strategies using a generative model.
+**Abstract**: In multi-fidelity optimization, biased approximations of varying costs of the target function are available. This paper studies the problem of optimizing a locally smooth function with a limited budget, where the learner has to make a tradeoff between the cost and the bias of these approximations. We first prove lower bounds for the simple regret under different assumptions on the fidelities, based on a cost-to-bias function. We then present the Kometo algorithm which achieves, with additional logarithmic factors, the same rates without any knowledge of the function smoothness and fidelity assumptions, and improves previously proven guarantees. We finally empirically show that our algorithm outperforms previous multi-fidelity optimization methods without the knowledge of problem-dependent parameters.
 
 **Sources**: bib_file, google_scholar
 
-**BibTeX Key**: `kaufmann2020adaptive`
+**BibTeX Key**: `fiegel2020adaptive`
 
 ---
 
-### 63. Bootstrap your own latent: A new approach to self-supervised learning
+### 70. Bootstrap Your Own Latent: A new approach to self-supervised learning
 
 **Year**: 2020
 
-**Authors**: Grill, Jean-Bastien, Strub, Florian, Altch{\'{e}}, Florent, Tallec, Corentin, Richemond, Pierre H., Buchatskaya, Elena, Doersch, Carl, Pires, Bernardo Avila, Guo, Zhaohan Daniel, Azar, Mohammad Gheshlaghi, Piot, Bilal, Kavukcuoglu, Koray, Munos, R{\'{e}}mi, **Valko, Michal**
+**Authors**: Jean-Bastien Grill, Florian Strub, Florent Altché, Corentin Tallec, Pierre H. Richemond, Elena Buchatskaya, Carl Doersch, Bernardo Ávila Pires, Zhaohan Daniel Guo, Mohammad Gheshlaghi Azar, Bilal Piot, Koray Kavukcuoglu, Rémi Munos, **Michal Valko**
 
 **Venue**: Neural Information Processing Systems
 
@@ -1374,7 +1553,7 @@
 
 **PDF**: ✅ Available at `publications/grill2020bootstrap.pdf`
 
-**Abstract**: We introduce Bootstrap Your Own Latent (BYOL), a new approach to self-supervised image representation learning. BYOL relies on two neural networks, referred to as online and target networks, that interact and learn from each other. From an augmented view of an image, we train the online network to predict the target network representation of the same image under a different augmented view. At the same time, we update the target network with a slow-moving average of the online network. While state-of-the art methods intrinsically rely on negative pairs, BYOL achieves a new state of the art without them. BYOL reaches 74.3 per cent top-1 classification accuracy on ImageNet using the standard linear evaluation protocol with a ResNet-50 architecture and 79.6 per cent; with a larger ResNet. We show that BYOL performs on par or better than the current state of the art on both transfer and semi-supervised benchmarks.
+**Abstract**: We introduce Bootstrap Your Own Latent (BYOL), a new approach to self-supervised image representation learning. BYOL relies on two neural networks, referred to as online and target networks, that interact and learn from each other. From an augmented view of an image, we train the online network to predict the target network representation of the same image under a different augmented view. At the same time, we update the target network with a slow-moving average of the online network. While state-of-the-art methods rely on negative pairs, BYOL achieves a new state of the art without them. BYOL reaches 74.3% top-1 classification accuracy on ImageNet using a linear evaluation with a ResNet-50 architecture and 79.6% with a larger ResNet. We show that BYOL performs on par or better than the current state of the art on both transfer and semi-supervised benchmarks. Our implementation and pretrained models are given on GitHub.
 
 **Sources**: bib_file
 
@@ -1382,17 +1561,19 @@
 
 ---
 
-### 64. Budgeted online influence maximization
+### 71. Budgeted online influence maximization
 
 **Year**: 2020
 
-**Authors**: Perrault, Pierre, Wen, Zheng, Healey, Jennifer, **Valko, Michal**
+**Authors**: Pierre Perrault, Zheng Wen, Jennifer Healey, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
+**arXiv**: [arXiv:2604.19672](https://arxiv.org/abs/2604.19672)
+
 **PDF**: ✅ Available at `publications/perrault2020budgeted.pdf`
 
-**Abstract**: We introduce a new budgeted framework for online influence maximization, considering the total cost of an advertising campaign instead of the common cardinality constraint on a chosen influencer set. Our approach models better the real-world setting where the cost of influencers varies and advertizers want to find the best value for their overall social advertising budget. We propose an algorithm assuming an independent cascade diffusion model and edge-level semi-bandit feedback, and provide both theoretical and experimental results. Our analysis is also valid for the cardinality-constraint setting and improves the state of the art regret bound in this case.
+**Abstract**: We introduce a new budgeted framework for online influence maximization, considering the total cost of an advertising campaign instead of the common cardinality constraint on a chosen influencer set. Our approach models better the real-world setting where the cost of influencers varies and advertisers want to find the best value for their overall social advertising budget. We propose an algorithm assuming an independent cascade diffusion model and edge-level semi-bandit feedback, and provide both theoretical and experimental results. Our analysis is also valid for the cardinality-constraint setting and improves the state of the art regret bound in this case.
 
 **Sources**: bib_file, google_scholar
 
@@ -1400,7 +1581,7 @@
 
 ---
 
-### 65. BYOL works even without batch statistics
+### 72. BYOL works even without batch statistics
 
 **Year**: 2020
 
@@ -1418,7 +1599,7 @@
 
 ---
 
-### 66. Covariance-adapting algorithm for semi-bandits with application to sparse outcomes
+### 73. Covariance-adapting algorithm for semi-bandits with application to sparse outcomes
 
 **Year**: 2020
 
@@ -1432,11 +1613,11 @@
 
 ---
 
-### 67. Covariance-adapting algorithm for semi-bandits with application to sparse rewards
+### 74. Covariance-adapting algorithm for semi-bandits with application to sparse rewards
 
 **Year**: 2020
 
-**Authors**: Perrault, Pierre, Perchet, Vianney, **Valko, Michal**
+**Authors**: Pierre Perrault, Vianney Perchet, **Michal Valko**
 
 **Venue**: Conference on Learning Theory
 
@@ -1450,13 +1631,15 @@
 
 ---
 
-### 68. Derivative-free {\& order-robust optimisation
+### 75. Derivative-free \& order-robust optimisation
 
 **Year**: 2020
 
-**Authors**: Gabillon, Victor, Tutunov, Rasul, Ammar, Haitham Bou, **Valko, Michal**
+**Authors**: Victor Gabillon, Rasul Tutunov, Haitham Bou Ammar, **Michal Valko**
 
 **Venue**: International Conference on Artificial Intelligence and Statistics
+
+**arXiv**: [arXiv:1910.04034](https://arxiv.org/abs/1910.04034)
 
 **PDF**: ❌ Not found
 
@@ -1468,7 +1651,7 @@
 
 ---
 
-### 69. Fast sampling from {\$\backslashbeta\$-ensembles
+### 76. Fast sampling from {\$\backslashbeta\$-ensembles
 
 **Year**: 2020
 
@@ -1480,19 +1663,21 @@
 
 **Abstract**: We study sampling algorithms for $\beta$-ensembles with time complexity less than cubic in the cardinality of the ensemble. Following Dumitriu and Edelman (2002), we see the ensemble as the eigenvalues of a random tridiagonal matrix, namely a random Jacobi matrix. First, we provide a unifying and elementary treatment of the tridiagonal models associated to the three classical Hermite, Laguerre and Jacobi ensembles. For this purpose, we use simple changes of variables between successive reparametrizations of the coefficients defining the tridiagonal matrix. Second, we derive an approximate sampler for the simulation of $\beta$-ensembles, and illustrate how fast it can be for polynomial potentials. This method combines a Gibbs sampler on Jacobi matrices and the diagonalization of these matrices. In practice, even for large ensembles, only a few Gibbs passes suffice for the marginal distribution of the eigenvalues to fit the expected theoretical distribution. When the conditionals in the Gibbs sampler can be simulated exactly, the same fast empirical convergence is observed for the fluctuations of the largest eigenvalue. Our experimental results support a conjecture by Krishnapur et al. (2016), that the Gibbs chain on Jacobi matrices of size N mixes in O(log(N)).
 
-**Sources**: bib_file, google_scholar
+**Sources**: library.bib
 
 **BibTeX Key**: `gautier2020fast`
 
 ---
 
-### 70. Fixed-confidence guarantees for Bayesian best-arm identification
+### 77. Fixed-confidence guarantees for Bayesian best-arm identification
 
 **Year**: 2020
 
-**Authors**: Shang, Xuedong, de Heide, Rianne, Kaufmann, Emilie, M{\'{e}}nard, Pierre, **Valko, Michal**
+**Authors**: Xuedong Shang, Rianne de Heide, Émilie Kaufmann, Pierre Ménard, **Michal Valko**
 
 **Venue**: International Conference on Artificial Intelligence and Statistics
+
+**arXiv**: [arXiv:1910.10945](https://arxiv.org/abs/1910.10945)
 
 **PDF**: ❌ Not found
 
@@ -1504,13 +1689,15 @@
 
 ---
 
-### 71. Gamification of pure exploration for linear bandits
+### 78. Gamification of pure exploration for linear bandits
 
 **Year**: 2020
 
-**Authors**: Degenne, R{\'{e}}my, M{\'{e}}nard, Pierre, Shang, Xuedong, **Valko, Michal**
+**Authors**: Rémy Degenne, Pierre Ménard, Xuedong Shang, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
+
+**arXiv**: [arXiv:2007.00953](https://arxiv.org/abs/2007.00953)
 
 **PDF**: ✅ Available at `publications/degenne2020gamification.pdf`
 
@@ -1522,11 +1709,11 @@
 
 ---
 
-### 72. Improved sample complexity for incremental autonomous exploration in MDPs
+### 79. Improved sample complexity for incremental autonomous exploration in MDPs
 
 **Year**: 2020
 
-**Authors**: Tarbouriech, Jean, Pirotta, Matteo, **Valko, Michal**, Lazaric, Alessandro
+**Authors**: Jean Tarbouriech, Matteo Pirotta, **Michal Valko**, Alessandro Lazaric
 
 **Venue**: Neural Information Processing Systems
 
@@ -1542,11 +1729,13 @@
 
 ---
 
-### 73. Improved sleeping bandits with stochastic action sets and adversarial rewards
+### 80. Improved sleeping bandits with stochastic action sets and adversarial rewards
 
 **Year**: 2020
 
-**Authors**: Saha, Aadirupa, Gaillard, Pierre, **Valko, Michal**
+**Authors**: Aadirupa Saha, Pierre Gaillard, **Michal Valko**
+
+**Venue**: International Conference on Machine Learning
 
 **arXiv**: [arXiv:2004.06248](https://arxiv.org/abs/2004.06248)
 
@@ -1560,13 +1749,15 @@
 
 ---
 
-### 74. Monte-Carlo tree search as regularized policy optimization
+### 81. Monte-Carlo tree search as regularized policy optimization
 
 **Year**: 2020
 
-**Authors**: Grill, Jean-Bastien, Altch{\'{e}}, Florent, Tang, Yunhao, Hubert, Thomas, **Valko, Michal**, Antonoglou, Ioannis, Munos, R{\'{e}}mi
+**Authors**: Jean-Bastien Grill, Florent Altché, Yunhao Tang, Thomas Hubert, **Michal Valko**, Ioannis Antonoglou, Rémi Munos
 
 **Venue**: International Conference on Machine Learning
+
+**arXiv**: [arXiv:2007.12509](https://arxiv.org/abs/2007.12509)
 
 **PDF**: ❌ Not found
 
@@ -1578,13 +1769,15 @@
 
 ---
 
-### 75. Near-linear time Gaussian process optimization with adaptive batching and resparsification
+### 82. Near-linear time Gaussian process optimization with adaptive batching and resparsification
 
 **Year**: 2020
 
-**Authors**: Calandriello, Daniele, Carratino, Luigi, Lazaric, Alessandro, **Valko, Michal**, Rosasco, Lorenzo
+**Authors**: Daniele Calandriello, Luigi Carratino, Alessandro Lazaric, **Michal Valko**, Lorenzo Rosasco
 
 **Venue**: International Conference on Machine Learning
+
+**arXiv**: [arXiv:2002.09954](https://arxiv.org/abs/2002.09954)
 
 **PDF**: ✅ Available at `publications/calandriello2020near-linear.pdf`
 
@@ -1596,11 +1789,13 @@
 
 ---
 
-### 76. No-regret exploration in goal-oriented reinforcement learning
+### 83. No-regret exploration in goal-oriented reinforcement learning
 
 **Year**: 2020
 
-**Authors**: Tarbouriech, Jean, Garcelon, Evrard, **Valko, Michal**, Pirotta, Matteo, Lazaric, Alessandro
+**Authors**: Jean Tarbouriech, Evrard Garcelon, **Michal Valko**, Matteo Pirotta, Alessandro Lazaric
+
+**Venue**: International Conference on Machine Learning
 
 **arXiv**: [arXiv:1912.03517](https://arxiv.org/abs/1912.03517)
 
@@ -1614,7 +1809,7 @@
 
 ---
 
-### 77. On the sample complexity of stochastic shortest path with a generative model
+### 84. On the sample complexity of stochastic shortest path with a generative model
 
 **Year**: 2020
 
@@ -1628,13 +1823,15 @@
 
 ---
 
-### 78. Planning in markov decision processes with gap-dependent sample complexity
+### 85. Planning in Markov decision processes with gap-dependent sample complexity
 
 **Year**: 2020
 
-**Authors**: Jonsson, Anders, Kaufmann, Emilie, M{\'{e}}nard, Pierre, Domingues, Omar Darwiche, Leurent, Edouard, **Valko, Michal**
+**Authors**: Anders Jonsson, Émilie Kaufmann, Pierre Ménard, Omar Darwiche Domingues, Édouard Leurent, **Michal Valko**
 
-**Venue**: International Conference on Machine Learning
+**Venue**: Neural Information Processing Systems
+
+**arXiv**: [arXiv:2006.05879](https://arxiv.org/abs/2006.05879)
 
 **PDF**: ✅ Available at `publications/jonsson2020planning.pdf`
 
@@ -1646,7 +1843,7 @@
 
 ---
 
-### 79. Regret bounds for kernel-based reinforcement learning
+### 86. Regret bounds for kernel-based reinforcement learning
 
 **Year**: 2020
 
@@ -1664,7 +1861,7 @@
 
 ---
 
-### 80. Reward-free exploration beyond finite-horizon
+### 87. Reward-free exploration beyond finite-horizon
 
 **Year**: 2020
 
@@ -1674,7 +1871,7 @@
 
 **PDF**: ❌ Not found
 
-**Abstract**: We study reward-free exploration in reinforcement learning settings that extend beyond the standard finite-horizon framework, developing algorithms that can efficiently explore without access to reward signals.
+**Abstract**: We consider the reward-free exploration framework introduced by Jin et al. (2020), where an RL agent interacts with an unknown environment without any explicit reward function to maximize. The objective is to collect enough information during the exploration phase, so that a near-optimal policy can be immediately computed once any reward function is provided. In this paper, we move from the finite-horizon setting studied by Jin et al. (2020) to the more general setting of goal-conditioned RL, often referred to as stochastic shortest path (SSP). We first discuss the challenges specific to SSPs and then study two scenarios: 1) reward-free goal-free exploration in communicating MDPs, and 2) reward-free goal-free incremental exploration in non-communicating MDPs where the agent is provided with a reset action to an initial state. In both cases, we provide exploration algorithms and their sample-complexity bounds which we contrast with the existing guarantees in the finite-horizon case.
 
 **Sources**: bib_file, google_scholar
 
@@ -1682,7 +1879,7 @@
 
 ---
 
-### 81. Sampling from a -DPP without looking at all items
+### 88. Sampling from a -DPP without looking at all items
 
 **Year**: 2020
 
@@ -1696,13 +1893,15 @@
 
 ---
 
-### 82. Sampling from a {\$k\$-DPP without looking at all items
+### 89. Sampling from a k-DPP without looking at all items
 
 **Year**: 2020
 
-**Authors**: Calandriello, Daniele, Derezi{\'{n}}ski, Micha{\l}, **Valko, Michal**
+**Authors**: Daniele Calandriello*, Michał Dereziński*, **Michal Valko**
 
-**Venue**: International Conference on Machine Learning
+**Venue**: Neural Information Processing Systems
+
+**arXiv**: [arXiv:2006.16947](https://arxiv.org/abs/2006.16947)
 
 **PDF**: ✅ Available at `publications/calandriello2020sampling.pdf`
 
@@ -1714,13 +1913,15 @@
 
 ---
 
-### 83. Spectral bandits
+### 90. Spectral bandits
 
 **Year**: 2020
 
-**Authors**: Koc{\'{a}}k, Tom{\'{a}}{\v{s}}, Munos, R{\'{e}}mi, Kveton, Branislav, Agrawal, Shipra, **Valko, Michal**
+**Authors**: Tomáš Kocák, Rémi Munos, Branislav Kveton, Shipra Agrawal, **Michal Valko**
 
 **Venue**: Journal of Machine Learning Research
+
+**arXiv**: [arXiv:2604.25272](https://arxiv.org/abs/2604.25272)
 
 **PDF**: ✅ Available at `publications/kocak2020spectral.pdf`
 
@@ -1732,11 +1933,11 @@
 
 ---
 
-### 84. Statistical efficiency of Thompson sampling for combinatorial semi-bandits
+### 91. Statistical efficiency of Thompson sampling for combinatorial semi-bandits
 
 **Year**: 2020
 
-**Authors**: Perrault, Pierre, Boursier, Etienne, Perchet, Vianney, **Valko, Michal**
+**Authors**: Pierre Perrault, Étienne Boursier, Vianney Perchet, **Michal Valko**
 
 **Venue**: Neural Information Processing Systems
 
@@ -1752,13 +1953,15 @@
 
 ---
 
-### 85. Stochastic bandits with arm-dependent delays
+### 92. Stochastic bandits with arm-dependent delays
 
 **Year**: 2020
 
-**Authors**: Manegueu, Anne Gael, Vernade, Claire, Carpentier, Alexandra, **Valko, Michal**
+**Authors**: Anne Manegueu, Claire Vernade, Alexandra Carpentier, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
+
+**arXiv**: [arXiv:2006.10459](https://arxiv.org/abs/2006.10459)
 
 **PDF**: ✅ Available at `publications/manegueu2020stochastic.pdf`
 
@@ -1770,17 +1973,19 @@
 
 ---
 
-### 86. Taylor expansion policy optimization
+### 93. Taylor expansion policy optimization
 
 **Year**: 2020
 
-**Authors**: Tang, Yunghao, **Valko, Michal**, Munos, R{\'{e}}mi
+**Authors**: Yunhao Tang, **Michal Valko**, Rémi Munos
 
 **Venue**: International Conference on Machine Learning
 
+**arXiv**: [arXiv:2003.06259](https://arxiv.org/abs/2003.06259)
+
 **PDF**: ✅ Available at `publications/tang2020taylor.pdf`
 
-**Abstract**: In this work, we investigate the application of Taylor expansions in reinforcement learning. In particular, we propose Taylor expansion policy optimization , a policy optimization formalism that generalizes prior work (e.g., TRPO) as a first-order special case. We also show that Taylor expansions intimately relate to off-policy evaluation. Finally, we show that this new formulation entails modifications which improve the performance of several state-of-the-art distributed algorithms.
+**Abstract**: In this work, we investigate the application of Taylor expansions in reinforcement learning. In particular, we propose Taylor expansion policy optimization, a policy optimization formalism that generalizes prior work (e.g., TRPO) as a first-order special case. We also show that Taylor expansions intimately relate to off-policy evaluation. Finally, we show that this new formulation entails modifications which improve the performance of several state-of-the-art distributed algorithms.
 
 **Sources**: bib_file, google_scholar
 
@@ -1788,7 +1993,7 @@
 
 ---
 
-### 87. A simple dynamic bandit algorithm for hyper-parameter tuning
+### 94. A simple dynamic bandit algorithm for hyper-parameter tuning
 
 **Year**: 2019
 
@@ -1800,19 +2005,39 @@
 
 **Abstract**: Hyper-parameter tuning is a major part of modern machine learning systems. The tuning itself can be seen as a sequential resource allocation problem. As such, methods for multi-armed bandits have been already applied. In this paper, we view hyper-parameter optimization as an instance of best-arm identification in infinitely many-armed bandits. We propose D-TTTS, a new adaptive algorithm inspired by Thompson sampling, which dynamically balances between refining the estimate of the quality of hyper-parameter configurations previously explored and adding new hyper-parameter configurations to the pool of candidates. The algorithm is easy to implement and shows competitive performance compared to state-of-the-art algorithms for hyper-parameter tuning.
 
-**Sources**: bib_file, google_scholar
+**Sources**: library.bib, google_scholar
 
 **BibTeX Key**: `shang2019simple`
 
 ---
 
-### 88. A simple parameter-free and adaptive approach to optimization under a minimal local smoothness assumption
+### 95. A simple dynamic bandit-based algorithm for hyper-parameter tuning
 
 **Year**: 2019
 
-**Authors**: Bartlett, Peter L, Gabillon, Victor, **Valko, Michal**
+**Authors**: Xuedong Shang, Émilie Kaufmann, **Michal Valko**
+
+**Venue**: International Conference on Machine Learning
+
+**PDF**: ✅ Available at `publications/shang2019simple.pdf`
+
+**Abstract**: Hyper-parameter tuning is a major part of modern machine learning systems. The tuning itself can be seen as a sequential resource allocation problem. As such, methods for multi-armed bandits have been already applied. In this paper, we view hyper-parameter optimization as an instance of best-arm identification in infinitely many-armed bandits. We propose D-TTTS, a new adaptive algorithm inspired by Thompson sampling, which dynamically balances between refining the estimate of the quality of hyper-parameter configurations previously explored and adding new hyper-parameter configurations to the pool of candidates. The algorithm is easy to implement and shows competitive performance compared to state-of-the-art algorithms for hyper-parameter tuning.
+
+**Sources**: bib_file
+
+**BibTeX Key**: `shang2019simple`
+
+---
+
+### 96. A simple parameter-free and adaptive approach to optimization under a minimal local smoothness assumption
+
+**Year**: 2019
+
+**Authors**: Peter L. Bartlett, Victor Gabillon, **Michal Valko**
 
 **Venue**: Algorithmic Learning Theory
+
+**arXiv**: [arXiv:1810.00997](https://arxiv.org/abs/1810.00997)
 
 **PDF**: ✅ Available at `publications/bartlett2019simple.pdf`
 
@@ -1824,11 +2049,11 @@
 
 ---
 
-### 89. Active multiple matrix completion with adaptive confidence sets
+### 97. Active multiple matrix completion with adaptive confidence sets
 
 **Year**: 2019
 
-**Authors**: Locatelli, Andrea, Carpentier, Alexandra, **Valko, Michal**
+**Authors**: Andrea Locatelli, Alexandra Carpentier, **Michal Valko**
 
 **Venue**: International Conference on Artificial Intelligence and Statistics
 
@@ -1842,7 +2067,7 @@
 
 ---
 
-### 90. DPPy: DPP sampling with Python
+### 98. DPPy: DPP sampling with Python
 
 **Year**: 2019
 
@@ -1856,13 +2081,15 @@
 
 ---
 
-### 91. DPPy: Sampling determinantal point processes with Python
+### 99. DPPy: Sampling determinantal point processes with Python
 
 **Year**: 2019
 
-**Authors**: Gautier, Guillaume, Bardenet, R{\'{e}}mi, **Valko, Michal**
+**Authors**: Guillaume Gautier, Guillermo Polito, Rémi Bardenet, **Michal Valko**
 
 **Venue**: Journal of Machine Learning Research
+
+**arXiv**: [arXiv:1809.07258](https://arxiv.org/abs/1809.07258)
 
 **PDF**: ✅ Available at `publications/gautier2019dppy.pdf`
 
@@ -1874,17 +2101,19 @@
 
 ---
 
-### 92. Exact sampling of determinantal point processes with sublinear time preprocessing
+### 100. Exact sampling of determinantal point processes with sublinear time preprocessing
 
 **Year**: 2019
 
-**Authors**: Michał Dereziński, Daniele Calandriello, **Michal Valko**
+**Authors**: Michał Dereziński*, Daniele Calandriello*, **Michal Valko**
 
-**Venue**: NeurIPS 2019
+**Venue**: Neural Information Processing Systems
 
 **arXiv**: [arXiv:1905.13476](https://arxiv.org/abs/1905.13476)
 
 **PDF**: ✅ Available at `publications/derezinski2019exact.pdf`
+
+**Abstract**: We study the complexity of sampling from a distribution over all index subsets of the set (1,...,n) with the probability of a subset S proportional to the determinant of the submatrix LS of some n x n p.s.d. matrix L, where LS corresponds to the entries of L indexed by S. Known as a determinantal point process, this distribution is used in machine learning to induce diversity in subset selection. In practice, we often wish to sample multiple subsets S with small expected size k = E[card(S)] that are all drawn independently from the same distribution. The standard algorithm for sampling a set uses a spectral decomposition of the matrix L, which requires a full rank update to the matrix for every sample, and thus O(n^3) preprocessing time per sample after the initial eigendecomposition. In this paper, we show that, in certain regimes, it is possible to reduce the preprocessing time to O(n^2 log^2 n) per sample, which is sublinear in the matrix size, while maintaining the exact sampling distribution. We achieve this by using a randomized algorithm that samples from a distribution that is close to the desired distribution in total variation distance, and then show how to correct for the bias efficiently. Our algorithm leverages properties of determinantal point processes and uses a novel approach to approximate the eigendecomposition of the kernel matrix.
 
 **Sources**: bib_file, google_scholar
 
@@ -1892,11 +2121,11 @@
 
 ---
 
-### 93. Exploiting structure of uncertainty for efficient matroid semi-bandits
+### 101. Exploiting structure of uncertainty for efficient matroid semi-bandits
 
 **Year**: 2019
 
-**Authors**: Perrault, Pierre, Perchet, Vianney, **Valko, Michal**
+**Authors**: Pierre Perrault, Vianney Perchet, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
@@ -1912,11 +2141,15 @@
 
 ---
 
-### 94. Finding the bandit in a graph: Sequential search-and-stop
+### 102. Finding the bandit in a graph: Sequential search-and-stop
 
 **Year**: 2019
 
-**Authors**: Perrault, Pierre, Perchet, Vianney, **Valko, Michal**
+**Authors**: Pierre Perrault, Vianney Perchet, **Michal Valko**
+
+**Venue**: International Conference on Artificial Intelligence and Statistics
+
+**arXiv**: [arXiv:1806.02282](https://arxiv.org/abs/1806.02282)
 
 **PDF**: ✅ Available at `publications/perrault2019finding.pdf`
 
@@ -1928,11 +2161,13 @@
 
 ---
 
-### 95. Gaussian process optimization with adaptive sketching: Scalable and no regret
+### 103. Gaussian process optimization with adaptive sketching: Scalable and no regret
 
 **Year**: 2019
 
-**Authors**: Calandriello, Daniele, Carratino, Luigi, Lazaric, Alessandro, **Valko, Michal**, Rosasco, Lorenzo
+**Authors**: Daniele Calandriello, Luigi Carratino, Alessandro Lazaric, **Michal Valko**, Lorenzo Rosasco
+
+**Venue**: Conference on Learning Theory
 
 **arXiv**: [arXiv:1903.05594](https://arxiv.org/abs/1903.05594)
 
@@ -1946,7 +2181,7 @@
 
 ---
 
-### 96. General parallel optimization without a metric
+### 104. General parallel optimization without a metric
 
 **Year**: 2019
 
@@ -1960,11 +2195,11 @@
 
 ---
 
-### 97. General parallel optimization without metric
+### 105. General parallel optimization without metric
 
 **Year**: 2019
 
-**Authors**: Shang, Xuedong, Kaufmann, Emilie, **Valko, Michal**
+**Authors**: Xuedong Shang, Émilie Kaufmann, **Michal Valko**
 
 **Venue**: Algorithmic Learning Theory
 
@@ -1978,7 +2213,7 @@
 
 ---
 
-### 98. Les processus ponctuels d{\'{e}terminantaux en apprentissage automatique
+### 106. Les processus ponctuels d{\'{e}terminantaux en apprentissage automatique
 
 **Year**: 2019
 
@@ -1990,37 +2225,43 @@
 
 **Abstract**: For the session ``Mathematical tools in machine learning", we propose a short survey of determinantal point processes, a popular probabilistic model and tool in machine learning, which already has promising applications in signal processing.
 
-**Sources**: bib_file
+**Sources**: library.bib
 
 **BibTeX Key**: `gautier2019processus`
 
 ---
 
-### 99. Les processus ponctuels déterminantaux en apprentissage automatique
+### 107. Les processus ponctuels déterminantaux en apprentissage automatique
 
 **Year**: 2019
 
-**Authors**: G Gautier, R Bardenet, **M Valko**
+**Authors**: Guillaume Gautier, Rémi Bardenet, **Michal Valko**
 
-**Venue**: gretsi
+**Venue**: Gretsi 2019
 
-**PDF**: ❌ Not found
+**PDF**: ✅ Available at `publications/gautier2019processus.pdf`
 
-**Sources**: google_scholar
+**Abstract**: For the session ``Mathematical tools in machine learning", we propose a short survey of determinantal point processes, a popular probabilistic model and tool in machine learning, which already has promising applications in signal processing.
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `gautier2019processus`
 
 ---
 
-### 100. Multiagent evaluation under incomplete information
+### 108. Multiagent evaluation under incomplete information
 
 **Year**: 2019
 
-**Authors**: Rowland, Mark, Omidshafiei, Shayegan, Tuyls, Karl, P{\'{e}}rolat, Julien, **Valko, Michal**, Piliouras, Georgios, Munos, R{\'{e}}mi
+**Authors**: Mark Rowland, Shayegan Omidshafiei, Karl Tuyls, Julien Pérolat, **Michal Valko**, Georgios Piliouras, Rémi Munos
 
 **Venue**: Neural Information Processing Systems
 
+**arXiv**: [arXiv:1909.09849](https://arxiv.org/abs/1909.09849)
+
 **PDF**: ✅ Available at `publications/rowland2019multiagent.pdf`
 
-**Abstract**: We investigate multiagent evaluation in the incomplete information regime, involving general-sum many-player games with noisy outcomes. We derive sample complexity guarantees required to confidently rank agents, propose adaptive algorithms for accurate ranking, and introduce a means of connecting uncertainties in noisy match outcomes to uncertainties in rankings.
+**Abstract**: This paper investigates the evaluation of learned multiagent strategies in the incomplete information setting, which plays a critical role in ranking and training of agents. Traditionally, researchers have relied on Elo ratings for this purpose, with recent works also using methods based on Nash equilibria. Unfortunately, Elo is unable to handle intransitive agent interactions, and other techniques are restricted to zero-sum, two-player settings or are limited by the fact that the Nash equilibrium is intractable to compute. Recently, a ranking method called α-Rank, relying on a new graph-based game-theoretic solution concept, was shown to tractably apply to general games. However, evaluations based on Elo or α-Rank typically assume noise-free game outcomes, despite the data often being collected from noisy simulations, making this assumption unrealistic in practice. This paper investigates multiagent evaluation in the incomplete information regime, involving general-sum many-player games with noisy outcomes. We derive sample complexity guarantees required to confidently rank agents in this setting. We propose adaptive algorithms for accurate ranking, provide correctness and sample complexity guarantees, then introduce a means of connecting uncertainties in noisy match outcomes to uncertainties in rankings. We evaluate the performance of these approaches in several domains, including Bernoulli games, a soccer meta-game, and Kuhn poker.
 
 **Sources**: bib_file, google_scholar
 
@@ -2028,11 +2269,11 @@
 
 ---
 
-### 101. On two ways to use determinantal point processes for Monte-Carlo integration
+### 109. On two ways to use determinantal point processes for Monte Carlo integration
 
 **Year**: 2019
 
-**Authors**: Gautier, Guillaume, Bardenet, R{\'{e}}mi, **Valko, Michal**
+**Authors**: Guillaume Gautier, Rémi Bardenet, **Michal Valko**
 
 **Venue**: Neural Information Processing Systems
 
@@ -2046,15 +2287,17 @@
 
 ---
 
-### 102. Optimizing human learning workshop eliciting adaptive sequences for learning (WeASeL)
+### 110. Optimizing human learning workshop eliciting adaptive sequences for learning (WeASeL)
 
 **Year**: 2019
 
-**Authors**: Popineau, Fabrice, **Valko, Michal**, Vie, Jill-Jênn
+**Authors**: Fabrice Popineau, **Michal Valko**, Jill-Jênn Vie
 
-**Venue**: CEUR Workshop Proceedings
+**Venue**: CEUR 2019
 
 **PDF**: ✅ Available at `publications/popineau2019optimizing.pdf`
+
+**Abstract**: Proceedings of the Workshop on Optimizing Human Learning, eliciting Adaptive Sequences for Learning (WeASeL), held in conjunction with ITS 2019. The workshop focused on the intersection of machine learning and human learning, exploring how adaptive sequencing algorithms can optimize educational content delivery.
 
 **Sources**: bib_file
 
@@ -2062,11 +2305,11 @@
 
 ---
 
-### 103. Planning in entropy-regularized Markov decision processes and games
+### 111. Planning in entropy-regularized Markov decision processes and games
 
 **Year**: 2019
 
-**Authors**: Grill, Jean-Bastien, Domingues, Omar Darwiche, M{\'{e}}nard, Pierre, Munos, R{\'{e}}mi, **Valko, Michal**
+**Authors**: Jean-Bastien Grill*, Omar Darwiche Domingues*, Pierre Ménard, Rémi Munos, **Michal Valko**
 
 **Venue**: Neural Information Processing Systems
 
@@ -2080,13 +2323,15 @@
 
 ---
 
-### 104. Rotting bandits are not harder than stochastic ones
+### 112. Rotting bandits are not harder than stochastic ones
 
 **Year**: 2019
 
-**Authors**: Seznec, Julien, Locatelli, Andrea, Carpentier, Alexandra, Lazaric, Alessandro, **Valko, Michal**
+**Authors**: Julien Seznec, Andrea Locatelli, Alexandra Carpentier, Alessandro Lazaric, **Michal Valko**
 
 **Venue**: International Conference on Artificial Intelligence and Statistics
+
+**arXiv**: [arXiv:1811.11043](https://arxiv.org/abs/1811.11043)
 
 **PDF**: ✅ Available at `publications/seznec2019rotting.pdf`
 
@@ -2098,7 +2343,25 @@
 
 ---
 
-### 105. Scale-free adaptive planning for deterministic dynamics and discounted rewards
+### 113. Scale-free adaptive planning for deterministic dynamics \& discounted rewards
+
+**Year**: 2019
+
+**Authors**: Peter Bartlett, Victor Gabillon, Jennifer Healey, **Michal Valko**
+
+**Venue**: International Conference on Machine Learning
+
+**PDF**: ❌ Not found
+
+**Abstract**: We address the problem of planning in an environment with deterministic dynamics and stochastic discounted rewards under a limited numerical budget where the ranges of both rewards and noise are unknown. We introduce PlaTypOOS, an adaptive, robust, and efficient alternative to the OLOP (open-loop optimistic planning) algorithm. Whereas OLOP requires a priori knowledge of the ranges of both rewards and noise, PlaTypOOS dynamically adapts its behavior to both. This allows PlaTypOOS to be immune to two vulnerabilities of OLOP: failure when given underestimated ranges of noise and rewards and inefficiency when these are overestimated. PlaTypOOS additionally adapts to the global smoothness of the value function. PlaTypOOS acts in a provably more efficient manner vs. OLOP when OLOP is given an overestimated reward and show that in the case of no noise, PlaTypOOS learns exponentially faster.
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `bartlett2019scalefree`
+
+---
+
+### 114. Scale-free adaptive planning for deterministic dynamics and discounted rewards
 
 **Year**: 2019
 
@@ -2116,29 +2379,11 @@
 
 ---
 
-### 106. Scale-free adaptive planning for deterministic dynamics {\& discounted rewards
-
-**Year**: 2019
-
-**Authors**: Bartlett, Peter L, Gabillon, Victor, Healey, Jennifer, **Valko, Michal**
-
-**Venue**: International Conference on Machine Learning
-
-**PDF**: ❌ Not found
-
-**Abstract**: We address the problem of planning in an environment with deterministic dynamics and stochastic discounted rewards under a limited numerical budget where the ranges of both rewards and noise are unknown. We introduce PlaTypOOS, an adaptive, robust, and efficient alternative to the OLOP (open-loop optimistic planning) algorithm. Whereas OLOP requires a priori knowledge of the ranges of both rewards and noise, PlaTypOOS dynamically adapts its behavior to both. This allows PlaTypOOS to be immune to two vulnerabilities of OLOP: failure when given underestimated ranges of noise and rewards and inefficiency when these are overestimated. PlaTypOOS additionally adapts to the global smoothness of the value function. PlaTypOOS acts in a provably more efficient manner vs. OLOP when OLOP is given an overestimated reward and show that in the case of no noise, PlaTypOOS learns exponentially faster.
-
-**Sources**: bib_file, google_scholar
-
-**BibTeX Key**: `bartlett2019scalefree`
-
----
-
-### 107. Adaptive black-box optimization got easier: HCT needs only local smoothness
+### 115. Adaptive black-box optimization got easier: HCT needs only local smoothness
 
 **Year**: 2018
 
-**Authors**: Shang, Xuedong, Kaufmann, Emilie, **Valko, Michal**
+**Authors**: Xuedong Shang, Émilie Kaufmann, **Michal Valko**
 
 **Venue**: European Workshop on Reinforcement Learning
 
@@ -2152,7 +2397,7 @@
 
 ---
 
-### 108. Adaptive black-box optimization got easier: HCT only needs local smoothness
+### 116. Adaptive black-box optimization got easier: HCT only needs local smoothness
 
 **Year**: 2018
 
@@ -2166,11 +2411,11 @@
 
 ---
 
-### 109. Best of both worlds: Stochastic {\& adversarial best-arm identification
+### 117. Best of both worlds: Stochastic \& adversarial best-arm identification
 
 **Year**: 2018
 
-**Authors**: Abbasi-Yadkori, Yasin, Bartlett, Peter, Gabillon, Victor, Malek, Alan, **Valko, Michal**
+**Authors**: Yasin Abbasi-Yadkori, Peter L. Bartlett, Victor Gabillon, Alan Malek, **Michal Valko**
 
 **Venue**: Conference on Learning Theory
 
@@ -2184,13 +2429,15 @@
 
 ---
 
-### 110. Compressing the input for CNNs with the first-order scattering transform
+### 118. Compressing the input for CNNs with the first-order scattering transform
 
 **Year**: 2018
 
-**Authors**: Oyallon, Edouard, Belilovsky, Eugene, Zagoruyko, Sergey, **Valko, Michal**
+**Authors**: Édouard Oyallon, Eugene Belilovsky, Sergey Zagoruyko, **Michal Valko**
 
 **Venue**: European Conference on Computer Vision
+
+**arXiv**: [arXiv:1809.10200](https://arxiv.org/abs/1809.10200)
 
 **PDF**: ✅ Available at `publications/oyallon2018compressing.pdf`
 
@@ -2202,7 +2449,7 @@
 
 ---
 
-### 111. DPPy: Sampling DPPs with python
+### 119. DPPy: Sampling DPPs with python
 
 **Year**: 2018
 
@@ -2220,11 +2467,11 @@
 
 ---
 
-### 112. Improved large-scale graph learning through ridge spectral sparsification
+### 120. Improved large-scale graph learning through ridge spectral sparsification
 
 **Year**: 2018
 
-**Authors**: Calandriello, Daniele, Koutis, Ioannis, Lazaric, Alessandro, **Valko, Michal**
+**Authors**: Daniele Calandriello, Ioannis Koutis, Alessandro Lazaric, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
 
@@ -2238,13 +2485,15 @@
 
 ---
 
-### 113. Optimistic optimization of a Brownian
+### 121. Optimistic optimization of a Brownian
 
 **Year**: 2018
 
-**Authors**: Grill, Jean-Bastien, **Valko, Michal**, Munos, R{\'{e}}mi
+**Authors**: Jean-Bastien Grill, **Michal Valko**, Rémi Munos
 
 **Venue**: Neural Information Processing Systems
+
+**arXiv**: [arXiv:1901.04884](https://arxiv.org/abs/1901.04884)
 
 **PDF**: ✅ Available at `publications/grill2018optimistic.pdf`
 
@@ -2256,7 +2505,7 @@
 
 ---
 
-### 114. Rotting bandits are no harder than stochastic ones
+### 122. Rotting bandits are no harder than stochastic ones
 
 **Year**: 2018
 
@@ -2274,13 +2523,15 @@
 
 ---
 
-### 115. Distributed adaptive sampling for kernel matrix approximation
+### 123. Distributed adaptive sampling for kernel matrix approximation
 
 **Year**: 2017
 
-**Authors**: Calandriello, Daniele, Lazaric, Alessandro, **Valko, Michal**
+**Authors**: Daniele Calandriello, Alessandro Lazaric, **Michal Valko**
 
 **Venue**: International Conference on Artificial Intelligence and Statistics
+
+**arXiv**: [arXiv:1803.10172](https://arxiv.org/abs/1803.10172)
 
 **PDF**: ✅ Available at `publications/calandriello2017distributed.pdf`
 
@@ -2292,13 +2543,15 @@
 
 ---
 
-### 116. Efficient second-order online kernel learning with adaptive embedding
+### 124. Efficient second-order online kernel learning with adaptive embedding
 
 **Year**: 2017
 
-**Authors**: Calandriello, Daniele, Lazaric, Alessandro, **Valko, Michal**
+**Authors**: Daniele Calandriello, Alessandro Lazaric, **Michal Valko**
 
 **Venue**: Neural Information Processing Systems
+
+**arXiv**: [arXiv:1706.04892](https://arxiv.org/abs/1706.04892)
 
 **PDF**: ✅ Available at `publications/calandriello2017efficient.pdf`
 
@@ -2310,13 +2563,15 @@
 
 ---
 
-### 117. Online influence maximization under independent cascade model with semi-bandit feedback
+### 125. Online influence maximization under independent cascade model with semi-bandit feedback
 
 **Year**: 2017
 
-**Authors**: Wen, Zheng, Kveton, Branislav, **Valko, Michal**, Vaswani, Sharan
+**Authors**: Zheng Wen, Branislav Kveton, **Michal Valko**, Sharan Vaswani
 
 **Venue**: Neural Information Processing Systems
+
+**arXiv**: [arXiv:1605.06593](https://arxiv.org/abs/1605.06593)
 
 **PDF**: ✅ Available at `publications/wen2017online.pdf`
 
@@ -2328,7 +2583,7 @@
 
 ---
 
-### 118. Second-order kernel online convex optimization with adaptive sketching
+### 126. Second-order kernel online convex optimization with adaptive sketching
 
 **Year**: 2017
 
@@ -2346,11 +2601,11 @@
 
 ---
 
-### 119. Trading off rewards and errors in multi-armed bandits
+### 127. Trading off rewards and errors in multi-armed bandits
 
 **Year**: 2017
 
-**Authors**: Erraqabi, Akram, Lazaric, Alessandro, **Valko, Michal**, Brunskill, Emma, Liu, Yun-en
+**Authors**: Akram Erraqabi, Alessandro Lazaric, **Michal Valko**, Emma Brunskill, Yu-En Liu
 
 **Venue**: International Conference on Artificial Intelligence and Statistics
 
@@ -2364,13 +2619,15 @@
 
 ---
 
-### 120. Zonotope hit-and-run for efficient sampling from projection DPPs
+### 128. Zonotope hit-and-run for efficient sampling from projection DPPs
 
 **Year**: 2017
 
-**Authors**: Gautier, Guillaume, Bardenet, R{\'{e}}mi, **Valko, Michal**
+**Authors**: Guillaume Gautier, Rémi Bardenet, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
+
+**arXiv**: [arXiv:1705.10498](https://arxiv.org/abs/1705.10498)
 
 **PDF**: ✅ Available at `publications/gautier2017zonotope.pdf`
 
@@ -2382,15 +2639,17 @@
 
 ---
 
-### 121. Analysis of Kelner and Levin graph sparsification algorithm for a streaming setting
+### 129. Analysis of Kelner and Levin graph sparsification algorithm for a streaming setting
 
 **Year**: 2016
 
-**Authors**: Calandriello, Daniele, Lazaric, Alessandro, **Valko, Michal**
+**Authors**: Daniele Calandriello, Alessandro Lazaric, **Michal Valko**
 
 **arXiv**: [arXiv:1609.03769](https://arxiv.org/abs/1609.03769)
 
 **PDF**: ✅ Available at `publications/calandriello2016kelner.pdf`
+
+**Abstract**: We present an improved proof that the incremental resparsification algorithm from Kelner and Levin (2013) generates a spectral sparsifier with high probability. Our key contribution involves rigorously handling dependencies between consecutive resparsifications through martingale inequalities, thereby addressing a gap in the original analysis.
 
 **Sources**: bib_file
 
@@ -2398,7 +2657,7 @@
 
 ---
 
-### 122. Analysis of Nystr{\"{o}m method with sequential ridge leverage scores
+### 130. Analysis of Nystr{\"{o}m method with sequential ridge leverage scores
 
 **Year**: 2016
 
@@ -2408,15 +2667,15 @@
 
 **PDF**: ✅ Available at `publications/calandriello2016analysis.pdf`
 
-**Abstract**: Large-scale kernel ridge regression (KRR) is limited by the need to store a large kernel matrix Kt. To avoid storing the entire matrix Kt, Nyström methods subsample a subset of columns of the kernel matrix, and efficiently find an approximate KRR solution on the reconstructed Kt . The chosen subsampling distribution in turn affects the statistical and computational tradeoffs. For KRR problems, [15, 1] show that a sampling distribution proportional to the ridge leverage scores (RLSs) provides strong reconstruction guarantees for Kt. While exact RLSs are as difficult to compute as a KRR solution, we may be able to approximate them well enough. In this paper, we study KRR problems in a sequential setting and introduce the INK-ESTIMATE algorithm, that incrementally computes the RLSs estimates. INK-ESTIMATE maintains a small sketch of Kt, that at each step is used to compute an intermediate es- timate of the RLSs. First, our sketch update does not require access to previously seen columns, and therefore a single pass over the kernel ma- trix is sufficient. Second, the algorithm requires a fixed, small space budget to run dependent only on the effective dimension of the kernel matrix. Finally, our sketch provides strong approximation guarantees on the distance ∥Kt−Kt∥2 , and on the statistical risk of the approximate KRR solution at any time, because all our guarantees hold at any intermediate step.
+**Abstract**: Large-scale kernel ridge regression (KRR) is limited by the need to store a large kernel matrix Kt. To avoid storing the entire matrix Kt, NystroĚm methods subsample a subset of columns of the kernel matrix, and efficiently find an approximate KRR solution on the reconstructed Kt . The chosen subsampling distribution in turn affects the statistical and computational tradeoffs. For KRR problems, [15, 1] show that a sampling distribution proportional to the ridge leverage scores (RLSs) provides strong reconstruction guarantees for Kt. While exact RLSs are as difficult to compute as a KRR solution, we may be able to approximate them well enough. In this paper, we study KRR problems in a sequential setting and introduce the INK-ESTIMATE algorithm, that incrementally computes the RLSs estimates. INK-ESTIMATE maintains a small sketch of Kt, that at each step is used to compute an intermediate es- timate of the RLSs. First, our sketch update does not require access to previously seen columns, and therefore a single pass over the kernel ma- trix is sufficient. Second, the algorithm requires a fixed, small space budget to run dependent only on the effective dimension of the kernel matrix. Finally, our sketch provides strong approximation guarantees on the distance âĽKtâKtâĽ2 , and on the statistical risk of the approximate KRR solution at any time, because all our guarantees hold at any intermediate step.
 
-**Sources**: bib_file
+**Sources**: library.bib
 
 **BibTeX Key**: `calandriello2016analysis`
 
 ---
 
-### 123. Analysis of Nyström method with sequential ridge leverage score sampling
+### 131. Analysis of Nyström method with sequential ridge leverage score sampling
 
 **Year**: 2016
 
@@ -2430,11 +2689,31 @@
 
 ---
 
-### 124. Bandits on graphs and structures
+### 132. Analysis of Nyström method with sequential ridge leverage scores
 
 **Year**: 2016
 
-**Authors**: **Valko**, Michal
+**Authors**: Daniele Calandriello, Alessandro Lazaric, **Michal Valko**
+
+**Venue**: Uncertainty in Artificial Intelligence
+
+**arXiv**: [arXiv:2604.20077](https://arxiv.org/abs/2604.20077)
+
+**PDF**: ✅ Available at `publications/calandriello2016analysis.pdf`
+
+**Abstract**: Large-scale kernel ridge regression (KRR) is limited by the need to store a large kernel matrix Kt. To avoid storing the entire matrix Kt, Nyström methods subsample a subset of columns of the kernel matrix, and efficiently find an approximate KRR solution on the reconstructed Kt . The chosen subsampling distribution in turn affects the statistical and computational tradeoffs. For KRR problems, [15, 1] show that a sampling distribution proportional to the ridge leverage scores (RLSs) provides strong reconstruction guarantees for Kt. While exact RLSs are as difficult to compute as a KRR solution, we may be able to approximate them well enough. In this paper, we study KRR problems in a sequential setting and introduce the INK-ESTIMATE algorithm, that incrementally computes the RLSs estimates. INK-ESTIMATE maintains a small sketch of Kt, that at each step is used to compute an intermediate es- timate of the RLSs. First, our sketch update does not require access to previously seen columns, and therefore a single pass over the kernel ma- trix is sufficient. Second, the algorithm requires a fixed, small space budget to run dependent only on the effective dimension of the kernel matrix. Finally, our sketch provides strong approximation guarantees on the distance ∥Kt−Kt∥2 , and on the statistical risk of the approximate KRR solution at any time, because all our guarantees hold at any intermediate step.
+
+**Sources**: bib_file
+
+**BibTeX Key**: `calandriello2016analysis`
+
+---
+
+### 133. Bandits on graphs and structures
+
+**Year**: 2016
+
+**Authors**: **Michal Valko**
 
 **PDF**: ✅ Available at `publications/valko2016bandits.pdf`
 
@@ -2446,11 +2725,11 @@
 
 ---
 
-### 125. Bayesian policy gradient and actor-critic algorithms
+### 134. Bayesian policy gradient and actor-critic algorithms
 
 **Year**: 2016
 
-**Authors**: Ghavamzadeh, Mohammad, Engel, Yaakov, **Valko, Michal**
+**Authors**: Mohammad Ghavamzadeh, Yaakov Engel, **Michal Valko**
 
 **Venue**: Journal of Machine Learning Research
 
@@ -2464,11 +2743,11 @@
 
 ---
 
-### 126. Blazing the trails before beating the path: Sample-efficient Monte-Carlo planning
+### 135. Blazing the trails before beating the path: Sample-efficient Monte-Carlo planning
 
 **Year**: 2016
 
-**Authors**: Grill, Jean-Bastien, **Valko, Michal**, Munos, R{\'{e}}mi
+**Authors**: Jean-Bastien Grill, **Michal Valko**, Rémi Munos
 
 **Venue**: Neural Information Processing Systems
 
@@ -2482,7 +2761,7 @@
 
 ---
 
-### 127. Influence maximization with semi-bandit feedback
+### 136. Influence maximization with semi-bandit feedback
 
 **Year**: 2016
 
@@ -2500,13 +2779,15 @@
 
 ---
 
-### 128. Learning to act greedily: Polymatroid semi-bandits
+### 137. Learning to Act Greedily: Polymatroid Semi-Bandits
 
 **Year**: 2016
 
-**Authors**: Kveton, Branislav, Wen, Zheng, Ashkan, Azin, **Valko, Michal**
+**Authors**: Branislav Kveton, Zheng Wen, Azin Ashkan, **Michal Valko**
 
 **Venue**: Journal of Machine Learning Research
+
+**arXiv**: [arXiv:1405.7752](https://arxiv.org/abs/1405.7752)
 
 **PDF**: ✅ Available at `publications/kveton2016learning.pdf`
 
@@ -2518,7 +2799,7 @@
 
 ---
 
-### 129. Online learning with Erdős-R{\'{e}nyi side-observation graphs
+### 138. Online learning with ErdĹs-R{\'{e}nyi side-observation graphs
 
 **Year**: 2016
 
@@ -2530,37 +2811,41 @@
 
 **Abstract**: We consider adversarial multi-armed bandit problems where the learner is allowed to observe losses of a number of arms beside the arm that it actually chose. We study the case where all non-chosen arms reveal their loss with an unknown probability rt, independently of each other and the action of the learner. Moreover, we allow rt to change in every round t, which rules out the possibility of estimating rt by a well-concentrated sample average. We propose an algorithm which operates under the assumption that rt is large enough to warrant at least one side observation with high probability. We show that after T rounds in a bandit problem with N arms, the expected regret of our algorithm is of order O(sqrt(sum(t=1)T (1/rt) log N )), given that rt less than log T / (2N-2) for all t. All our bounds are within logarithmic factors of the best achievable performance of any algorithm that is even allowed to know exact values of rt.
 
-**Sources**: bib_file
+**Sources**: library.bib
 
 **BibTeX Key**: `kocak2016onlinea`
 
 ---
 
-### 130. Online learning with Erdős-Rényi side-observation graphs
-
-**Year**: 2016
-
-**Authors**: T Kocák, G Neu, **M Valko**
-
-**Venue**: uncertainty in artificial intelligence
-
-**PDF**: ❌ Not found
-
-**Sources**: google_scholar
-
----
-
-### 131. Online learning with noisy side observations
+### 139. Online learning with Erdős-Rényi side-observation graphs
 
 **Year**: 2016
 
 **Authors**: Tomáš Kocák, Gergely Neu, **Michal Valko**
 
-**Venue**: AISTATS 2016
+**Venue**: Uncertainty in Artificial Intelligence
 
-**arXiv**: [arXiv:1505.04627](https://arxiv.org/abs/1505.04627)
+**PDF**: ✅ Available at `publications/kocak2016onlinea.pdf`
+
+**Abstract**: We consider adversarial multi-armed bandit problems where the learner is allowed to observe losses of a number of arms beside the arm that it actually chose. We study the case where all non-chosen arms reveal their loss with an unknown probability rt, independently of each other and the action of the learner. Moreover, we allow rt to change in every round t, which rules out the possibility of estimating rt by a well-concentrated sample average. We propose an algorithm which operates under the assumption that rt is large enough to warrant at least one side observation with high probability. We show that after T rounds in a bandit problem with N arms, the expected regret of our algorithm is of order O(sqrt(sum(t=1)T (1/rt) log N )), given that rt less than log T / (2N-2) for all t. All our bounds are within logarithmic factors of the best achievable performance of any algorithm that is even allowed to know exact values of rt.
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `kocak2016onlinea`
+
+---
+
+### 140. Online learning with noisy side observations
+
+**Year**: 2016
+
+**Authors**: Tomáš Kocák, Gergely Neu, **Michal Valko**
+
+**Venue**: International Conference on Artificial Intelligence and Statistics
 
 **PDF**: ✅ Available at `publications/kocak2016online.pdf`
+
+**Abstract**: We propose a new partial-observability model for online learning problems where the learner, besides its own loss, also observes some noisy feedback about the other actions, depending on the underlying structure of the problem. We represent this structure by a weighted directed graph, where the edge weights are related to the quality of the feedback shared by the connected nodes. Our main contribution is an efficient algorithm that guarantees a regret of O(sqrt(alpha* T)) after T rounds, where alpha* is a novel graph property that we call the effective independence number. Our algorithm is completely parameter-free and does not require knowledge (or even estimation) of alpha*. For the special case of binary edge weights, our setting reduces to the partial-observability models of Mannor \& Shamir (2011) and Alon et al. (2013) and our algorithm recovers the near-optimal regret bounds.
 
 **Sources**: bib_file, google_scholar
 
@@ -2568,13 +2853,13 @@
 
 ---
 
-### 132. Pack only the essentials: Adaptive dictionary learning for kernel ridge regression
+### 141. Pack only the essentials: Adaptive dictionary learning for kernel ridge regression
 
 **Year**: 2016
 
-**Authors**: Calandriello, Daniele, Lazaric, Alessandro, **Valko, Michal**
+**Authors**: Daniele Calandriello, Alessandro Lazaric, **Michal Valko**
 
-**Venue**: Adaptive and Scalable Nonparametric Methods in Machine Learning at Neural Information Processing Systems
+**Venue**: Neural Information Processing Systems
 
 **PDF**: ✅ Available at `publications/calandriello2016pack.pdf`
 
@@ -2586,11 +2871,11 @@
 
 ---
 
-### 133. Pliable rejection sampling
+### 142. Pliable rejection sampling
 
 **Year**: 2016
 
-**Authors**: Erraqabi, Akram, **Valko, Michal**, Carpentier, Alexandra, Maillard, Odalric-Ambrym
+**Authors**: Akram Erraqabi, **Michal Valko**, Alexandra Carpentier, Odalric-Ambrym Maillard
 
 **Venue**: International Conference on Machine Learning
 
@@ -2604,11 +2889,11 @@
 
 ---
 
-### 134. Revealing graph bandits for maximizing local influence
+### 143. Revealing graph bandits for maximizing local influence
 
 **Year**: 2016
 
-**Authors**: Carpentier, Alexandra, **Valko, Michal**
+**Authors**: Alexandra Carpentier, **Michal Valko**
 
 **Venue**: International Conference on Artificial Intelligence and Statistics
 
@@ -2622,7 +2907,7 @@
 
 ---
 
-### 135. Rewards and errors in multi-arm bandits for interactive education
+### 144. Rewards and errors in multi-arm bandits for interactive education
 
 **Year**: 2016
 
@@ -2634,17 +2919,35 @@
 
 **Abstract**: In multi-armed bandits, the most common objective is the maximization of the cumulative reward. Alternative settings include active exploration, where a learner tries to gain accurate estimates of the rewards of all arms. While these objectives are contrasting, in many scenarios it is desirable to trade off rewards and errors. For instance, in educational games the designer wants to gather generalizable knowledge about the behavior of the students and teaching strategies (small estimation errors) but, at the same time, the system needs to avoid giving a bad experience to the players, who may leave the system permanently (large reward). In this paper, we formalize this tradeoff and introduce the ForcingBalance algorithm whose performance is provably close to the best possible tradeoff strategy. Finally, we demonstrate on real-world educational data that ForcingBalance returns useful information about the arms without compromising the overall reward.
 
-**Sources**: bib_file, google_scholar
+**Sources**: library.bib, google_scholar
 
 **BibTeX Key**: `erraqabi2016rewards`
 
 ---
 
-### 136. Black-box optimization of noisy functions with unknown smoothness
+### 145. Rewards and Errors in Multi-armed Bandit for Interactive Education
+
+**Year**: 2016
+
+**Authors**: Akram Erraqabi, Alessandro Lazaric, **Michal Valko**, Emma Brunskill, Yu-En Liu
+
+**Venue**: Neural Information Processing Systems
+
+**PDF**: ✅ Available at `publications/erraqabi2016rewards.pdf`
+
+**Abstract**: In multi-armed bandits, the most common objective is the maximization of the cumulative reward. Alternative settings include active exploration, where a learner tries to gain accurate estimates of the rewards of all arms. While these objectives are contrasting, in many scenarios it is desirable to trade off rewards and errors. For instance, in educational games the designer wants to gather generalizable knowledge about the behavior of the students and teaching strategies (small estimation errors) but, at the same time, the system needs to avoid giving a bad experience to the players, who may leave the system permanently (large reward). In this paper, we formalize this tradeoff and introduce the ForcingBalance algorithm whose performance is provably close to the best possible tradeoff strategy. Finally, we demonstrate on real-world educational data that ForcingBalance returns useful information about the arms without compromising the overall reward.
+
+**Sources**: bib_file
+
+**BibTeX Key**: `erraqabi2016rewards`
+
+---
+
+### 146. Black-box optimization of noisy functions with unknown smoothness
 
 **Year**: 2015
 
-**Authors**: Grill, Jean-Bastien, **Valko, Michal**, Munos, R{\'{e}}mi
+**Authors**: Jean-Bastien Grill, **Michal Valko**, Rémi Munos
 
 **Venue**: Neural Information Processing Systems
 
@@ -2658,13 +2961,15 @@
 
 ---
 
-### 137. Cheap Bandits
+### 147. Cheap Bandits
 
 **Year**: 2015
 
-**Authors**: Hanawal, Manjesh, Saligrama, Venkatesh, **Valko, Michal**, Munos, R\'{e}mi
+**Authors**: Manjesh Hanawal, Venkatesh Saligrama, **Michal Valko**, Rémi Munos
 
 **Venue**: International Conference on Machine Learning
+
+**arXiv**: [arXiv:1506.04782](https://arxiv.org/abs/1506.04782)
 
 **PDF**: ✅ Available at `publications/hanawal2015cheap.pdf`
 
@@ -2676,13 +2981,13 @@
 
 ---
 
-### 138. Large-scale semi-supervised learning with online spectral graph sparsification
+### 148. Large-scale semi-supervised learning with online spectral graph sparsification
 
 **Year**: 2015
 
-**Authors**: Calandriello, Daniele, Lazaric, Alessandro, **Valko, Michal**
+**Authors**: Daniele Calandriello, Alessandro Lazaric, **Michal Valko**
 
-**Venue**: Resource-Efficient Machine Learning workshop at International Conference on Machine Learning
+**Venue**: International Conference on Machine Learning
 
 **PDF**: ❌ Not found
 
@@ -2694,11 +2999,11 @@
 
 ---
 
-### 139. Maximum Entropy Semi-Supervised Inverse Reinforcement Learning
+### 149. Maximum Entropy Semi-Supervised Inverse Reinforcement Learning
 
 **Year**: 2015
 
-**Authors**: Audiffren, Julien, **Valko, Michal**, Lazaric, Alessandro, Ghavamzadeh, Mohammad
+**Authors**: Julien Audiffren, **Michal Valko**, Alessandro Lazaric, Mohammad Ghavamzadeh
 
 **Venue**: International Joint Conferences on Artificial Intelligence
 
@@ -2712,7 +3017,7 @@
 
 ---
 
-### 140. MESSI: Maximum Entropy Semi-Supervised Inverse Reinforcement Learning
+### 150. MESSI: Maximum Entropy Semi-Supervised Inverse Reinforcement Learning
 
 **Year**: 2015
 
@@ -2730,13 +3035,15 @@
 
 ---
 
-### 141. Simple regret for infinitely many armed bandits
+### 151. Simple regret for infinitely many armed bandits
 
 **Year**: 2015
 
-**Authors**: Carpentier, Alexandra, **Valko, Michal**
+**Authors**: Alexandra Carpentier, **Michal Valko**
 
 **Venue**: International Conference on Machine Learning
+
+**arXiv**: [arXiv:1505.04627](https://arxiv.org/abs/1505.04627)
 
 **PDF**: ✅ Available at `publications/carpentier2015simple.pdf`
 
@@ -2748,11 +3055,11 @@
 
 ---
 
-### 142. Bandits attack function optimization
+### 152. Bandits attack function optimization
 
 **Year**: 2014
 
-**Authors**: Preux, Philippe, Munos, R\'{e}mi, **Valko, Michal**
+**Authors**: Philippe Preux, Rémi Munos, **Michal Valko**
 
 **Venue**: IEEE Congress on Evolutionary Computation
 
@@ -2766,15 +3073,19 @@
 
 ---
 
-### 143. Efficient Learning by Implicit Exploration in Bandit Problems with Side Observations
+### 153. Efficient learning by implicit exploration in bandit problems with side observations
 
 **Year**: 2014
 
 **Authors**: Tomáš Kocák, Gergely Neu, **Michal Valko**, Rémi Munos
 
-**Venue**: NeurIPS 2014
+**Venue**: Neural Information Processing Systems
+
+**arXiv**: [arXiv:2604.24555](https://arxiv.org/abs/2604.24555)
 
 **PDF**: ✅ Available at `publications/kocak2014efficient.pdf`
+
+**Abstract**: We consider online learning problems under a partial observability model capturing situations where the information conveyed to the learner is between full information and bandit feedback. In the simplest variant, we assume that in addition to its own loss, the learner also gets to observe losses of some other actions. The revealed losses depend on the learner's action and a directed observation system chosen by the environment. For this setting, we propose the first algorithm that enjoys near-optimal regret guarantees without having to know the observation system before selecting its actions. Along similar lines, we also define a new partial information setting that models online combinatorial optimization problems where the feedback received by the learner is between semi-bandit and full feedback. As the predictions of our first algorithm cannot be always computed efficiently in this setting, we propose another algorithm with similar properties and with the benefit of always being computationally efficient, at the price of a slightly more complicated tuning mechanism. Both algorithms rely on a novel exploration strategy called implicit exploration, which is shown to be more efficient both computationally and information-theoretically than previously studied exploration strategies for the problem.
 
 **Sources**: bib_file, google_scholar
 
@@ -2782,13 +3093,13 @@
 
 ---
 
-### 144. Extreme bandits
+### 154. Extreme Bandits
 
 **Year**: 2014
 
-**Authors**: Carpentier, Alexandra, **Valko, Michal**
+**Authors**: Alexandra Carpentier, **Michal Valko**
 
-**Venue**: Neural Information Processing Systems 27
+**Venue**: Neural Information Processing Systems
 
 **PDF**: ✅ Available at `publications/carpentier2014extreme.pdf`
 
@@ -2800,13 +3111,13 @@
 
 ---
 
-### 145. Online combinatorial optimization with stochastic decision sets and adversarial losses
+### 155. Online Combinatorial Optimization with Stochastic Decision Sets and Adversarial Losses
 
 **Year**: 2014
 
-**Authors**: Neu, Gergely, **Valko, Michal**
+**Authors**: Gergely Neu, **Michal Valko**
 
-**Venue**: Neural Information Processing Systems 27
+**Venue**: Neural Information Processing Systems
 
 **PDF**: ✅ Available at `publications/neu2014online.pdf`
 
@@ -2818,13 +3129,13 @@
 
 ---
 
-### 146. Spectral Bandits for Smooth Graph Functions
+### 156. Spectral Bandits for Smooth Graph Functions
 
 **Year**: 2014
 
-**Authors**: **Valko, Michal**, Munos, R\'{e}mi, Kveton, Branislav, Koc\'{a}k, Tom\'{a}\v{s}
+**Authors**: **Michal Valko**, Rémi Munos, Branislav Kveton, Tomáš Kocák
 
-**Venue**: 31th International Conference on Machine Learning
+**Venue**: International Conference on Machine Learning
 
 **PDF**: ✅ Available at `publications/valko2014spectral.pdf`
 
@@ -2836,13 +3147,13 @@
 
 ---
 
-### 147. Spectral Bandits for Smooth Graph Functions with Applications in Recommender Systems
+### 157. Spectral Bandits for Smooth Graph Functions with Applications in Recommender Systems
 
 **Year**: 2014
 
-**Authors**: Koc\'{a}k, Tom\'{a}\v{s}, **Valko, Michal**, Munos, R\'{e}mi, Kveton, Branislav, Agrawal, Shipra
+**Authors**: Tomáš Kocák, **Michal Valko**, Rémi Munos, Branislav Kveton, Shipra Agrawal
 
-**Venue**: AAAI Workshop on Sequential Decision-Making with Big Data
+**Venue**: AAAI Conference on Artificial Intelligence
 
 **PDF**: ✅ Available at `publications/kocak2014wspectral.pdf`
 
@@ -2854,13 +3165,13 @@
 
 ---
 
-### 148. Spectral Thompson Sampling
+### 158. Spectral Thompson Sampling
 
 **Year**: 2014
 
-**Authors**: Koc\'{a}k, Tom\'{a}\v{s}, **Valko, Michal**, Munos, R\'{e}mi, Agrawal, Shipra
+**Authors**: Tomáš Kocák, **Michal Valko**, Rémi Munos, Shipra Agrawal
 
-**Venue**: Proceedings of the Twenty-Eighth AAAI Conference on Artificial Intelligence
+**Venue**: AAAI Conference on Artificial Intelligence
 
 **PDF**: ✅ Available at `publications/kocak2014spectral.pdf`
 
@@ -2872,13 +3183,15 @@
 
 ---
 
-### 149. Finite-Time Analysis of Kernelised Contextual Bandits
+### 159. Finite-Time Analysis of Kernelised Contextual Bandits
 
 **Year**: 2013
 
-**Authors**: **Valko, Michal**, Korda, Nathan, Munos, R\'{e}mi, Flaounas, Ilias, Cristianini, Nelo
+**Authors**: **Michal Valko**, Nathan Korda, Rémi Munos, Ilias Flaounas, Nello Cristianini
 
 **Venue**: Uncertainty in Artificial Intelligence
+
+**arXiv**: [arXiv:1309.6869](https://arxiv.org/abs/1309.6869)
 
 **PDF**: ✅ Available at `publications/valko2013finite.pdf`
 
@@ -2890,13 +3203,13 @@
 
 ---
 
-### 150. Learning from a Single Labeled Face and a Stream of Unlabeled Data
+### 160. Learning from a Single Labeled Face and a Stream of Unlabeled Data
 
 **Year**: 2013
 
-**Authors**: Kveton, Branislav, **Valko, Michal**
+**Authors**: Branislav Kveton, **Michal Valko**
 
-**Venue**: 10th IEEE International Conference on Automatic Face and Gesture Recognition
+**Venue**: FG 2013
 
 **PDF**: ✅ Available at `publications/kveton2013learning.pdf`
 
@@ -2908,15 +3221,13 @@
 
 ---
 
-### 151. Outlier detection for patient monitoring and alerting
+### 161. Outlier detection for patient monitoring and alerting
 
 **Year**: 2013
 
-**Authors**: Hauskrecht, Milos, Batal, Iyad, **Valko, Michal**, Visweswaran, Shyam, Cooper, Gregory F, Clermont, Gilles
+**Authors**: Miloš Hauskrecht, Iyad Batal, **Michal Valko**, Shyam Visweswaran, Gregory F. Cooper, Gilles Clermont
 
-**Venue**: Journal of Biomedical Informatics
-
-**DOI**: [DOI](https://doi.org/10.1016/j.jbi.2012.08.004)
+**Venue**: JBI 2013
 
 **PDF**: ✅ Available at `publications/hauskrecht2013outlier.pdf`
 
@@ -2928,13 +3239,13 @@
 
 ---
 
-### 152. Stochastic Simultaneous Optimistic Optimization
+### 162. Stochastic Simultaneous Optimistic Optimization
 
 **Year**: 2013
 
-**Authors**: **Valko, Michal**, Carpentier, Alexandra, Munos, R\'{e}mi
+**Authors**: **Michal Valko**, Alexandra Carpentier, Rémi Munos
 
-**Venue**: 30th International Conference on Machine Learning
+**Venue**: International Conference on Machine Learning
 
 **PDF**: ✅ Available at `publications/valko2013stochastic.pdf`
 
@@ -2946,13 +3257,13 @@
 
 ---
 
-### 153. Semi-Supervised Apprenticeship Learning
+### 163. Semi-supervised apprenticeship learning
 
 **Year**: 2012
 
-**Authors**: **Valko, Michal**, Ghavamzadeh, Mohammad, Lazaric, Alessandro
+**Authors**: **Michal Valko**, Mohammad Ghavamzadeh, Alessandro Lazaric
 
-**Venue**: The 24th Journal of Machine Learning Research Proceedings of the 10th European Workshop on Reinforcement Learning
+**Venue**: European Workshop on Reinforcement Learning
 
 **PDF**: ✅ Available at `publications/valko2012semi-supervised.pdf`
 
@@ -2964,7 +3275,7 @@
 
 ---
 
-### 154. Adaptive Graph-Based Algorithms for Conditional Anomaly Detection and Semi-Supervised Learning
+### 164. Adaptive Graph-Based Algorithms for Conditional Anomaly Detection and Semi-Supervised Learning
 
 **Year**: 2011
 
@@ -2980,13 +3291,15 @@
 
 ---
 
-### 155. Conditional Anomaly Detection Using Soft Harmonic Functions: An Application to Clinical Alerting
+### 165. Conditional anomaly detection using soft harmonic functions: An application to clinical alerting
 
 **Year**: 2011
 
-**Authors**: **Michal Valko**, Hamed Valizadegan, Branislav Kveton Gregory F. Cooper, Milos Hauskrecht
+**Authors**: **Michal Valko**, Hamed Valizadegan, Branislav Kveton, Gregory F. Cooper, Miloš Hauskrecht
 
-**Venue**: The 28th International Conference on Machine Learning Workshop on Machine Learning for Global Challenges
+**Venue**: International Conference on Machine Learning
+
+**arXiv**: [arXiv:2604.21956](https://arxiv.org/abs/2604.21956)
 
 **PDF**: ✅ Available at `publications/valko2011conditional.pdf`
 
@@ -2998,13 +3311,13 @@
 
 ---
 
-### 156. Conditional Anomaly Detection with Soft Harmonic Functions
+### 166. Conditional Anomaly Detection with Soft Harmonic Functions
 
 **Year**: 2011
 
-**Authors**: **Michal Valko**, Branislav Kveton, Hamed Valizadegan, Gregory F. Cooper, Milos Hauskrecht
+**Authors**: **Michal Valko**, Branislav Kveton, Hamed Valizadegan, Gregory F. Cooper, Miloš Hauskrecht
 
-**Venue**: Proceedings of the 2011 IEEE International Conference on Data Mining
+**Venue**: IEEE International Conference on Data Mining
 
 **PDF**: ✅ Available at `publications/valko2011conditionala.pdf`
 
@@ -3016,15 +3329,13 @@
 
 ---
 
-### 157. Identification of microbial and proteomic biomarkers in early childhood caries.
+### 167. Identification of Microbial and Proteomic Biomarkers in Early Childhood Caries
 
 **Year**: 2011
 
-**Authors**: Hart, Thomas C., Corby, Patricia M., Hauskrecht, Milos, {Hee Ryu}, Ok, Pelikan, Richard, **Valko, Michal**, Oliveira, Maria B., Hoehn, Gerald T., Bretz, Walter A.
+**Authors**: Thomas C. Hart, Patricia M. Corby, Miloš Hauskrecht, Ok Hee Ryu, Richard Pelikan, **Michal Valko**, Maria B. Oliveira, Gerald T. Hoehn, Walter A. Bretz
 
-**Venue**: Int J Dent
-
-**DOI**: [DOI](https://doi.org/10.1155/2011/196721)
+**Venue**: IJD 2011
 
 **PDF**: ✅ Available at `publications/hart2011indentification.pdf`
 
@@ -3036,13 +3347,13 @@
 
 ---
 
-### 158. Conditional Outlier Detection for Clinical Alerting
+### 168. Conditional Outlier Detection for Clinical Alerting
 
 **Year**: 2010
 
-**Authors**: Hauskrecht, Milos, **Valko, Michal**, Batal, Iyad, Clermont, Gilles, Visweswaran, Shyam, Cooper, Gregory F
+**Authors**: Miloš Hauskrecht, **Michal Valko**, Shyam Visweswaran, Iyad Batal, Gilles Clermont, Gregory Cooper
 
-**Venue**: Annual American Medical Informatics Association Symposium
+**Venue**: Annual American Medical Informatics Association Conference
 
 **PDF**: ✅ Available at `publications/hauskrecht2010conditional.pdf`
 
@@ -3054,13 +3365,13 @@
 
 ---
 
-### 159. Feature importance analysis for patient management decisions
+### 169. Feature importance analysis for patient management decisions
 
 **Year**: 2010
 
-**Authors**: **Michal Valko**, Milos Hauskrecht
+**Authors**: **Michal Valko**, Miloš Hauskrecht
 
-**Venue**: 13th International Congress on Medical Informatics MEDINFO 2010
+**Venue**: MEDINFO 2010
 
 **PDF**: ✅ Available at `publications/valko2010feature.pdf`
 
@@ -3072,13 +3383,15 @@
 
 ---
 
-### 160. Online Semi-Supervised Learning on Quantized Graphs
+### 170. Online Semi-Supervised Learning on Quantized Graphs
 
 **Year**: 2010
 
 **Authors**: **Michal Valko**, Branislav Kveton, Ling Huang, Daniel Ting
 
-**Venue**: Proceedings of the 26nd Annual Conference on Uncertainty in Artificial Intelligence
+**Venue**: Uncertainty in Artificial Intelligence
+
+**arXiv**: [arXiv:1203.3522](https://arxiv.org/abs/1203.3522)
 
 **PDF**: ✅ Available at `publications/valko2010online.pdf`
 
@@ -3090,13 +3403,13 @@
 
 ---
 
-### 161. Online Semi-Supervised Perception: Real-Time Learning without Explicit Feedback
+### 171. Online Semi-Supervised Perception: Real-Time Learning without Explicit Feedback
 
 **Year**: 2010
 
 **Authors**: Branislav Kveton, **Michal Valko**, Matthai Phillipose, Ling Huang
 
-**Venue**: The Fourth IEEE Online Learning for Computer Vision Workshop in The Twenty--Third IEEE Conference on Computer Vision and Pattern Recognition
+**Venue**: IEEE Conference on Computer Vision and Pattern Recognition
 
 **PDF**: ✅ Available at `publications/kveton2010online.pdf`
 
@@ -3108,13 +3421,13 @@
 
 ---
 
-### 162. Semi--Supervised Learning with Max-Margin Graph Cuts
+### 172. Semi-Supervised Learning with Max-Margin Graph Cuts
 
 **Year**: 2010
 
 **Authors**: Branislav Kveton, **Michal Valko**, Ali Rahimi, Ling Huang
 
-**Venue**: Proceedings of The Thirteenth International Conference on Artificial Intelligence and Statistics (AISTATS)
+**Venue**: International Conference on Artificial Intelligence and Statistics
 
 **PDF**: ❌ Not found
 
@@ -3126,7 +3439,7 @@
 
 ---
 
-### 163. Graph-Based Anomaly Detection with Soft Harmonic Functions
+### 173. Graph-Based Anomaly Detection with Soft Harmonic Functions
 
 **Year**: 2009
 
@@ -3144,13 +3457,13 @@
 
 ---
 
-### 164. Conditional anomaly detection methods for patient-management alert systems
+### 174. Conditional anomaly detection methods for patient-management alert systems
 
 **Year**: 2008
 
-**Authors**: **Valko, Michal**, Cooper, Gregory F, Seybert, Amy, Visweswaran, Shyam, Saul, Melissa, Hauskrecht, Milos
+**Authors**: **Michal Valko**, Gregory Cooper, Amy Seybert, Shyam Visweswaran, Melissa Saul, Miloš Hauskrecht
 
-**Venue**: Workshop on Machine Learning in Health Care Applications in The 25th International Conference on Machine Learning
+**Venue**: International Conference on Machine Learning
 
 **PDF**: ✅ Available at `publications/valko2008conditional.pdf`
 
@@ -3162,13 +3475,13 @@
 
 ---
 
-### 165. Distance Metric Learning for Conditional Anomaly Detection
+### 175. Distance metric learning for conditional anomaly detection
 
 **Year**: 2008
 
-**Authors**: **Michal Valko**, Milos Hauskrecht
+**Authors**: **Michal Valko**, Miloš Hauskrecht
 
-**Venue**: Twenty-First International Florida Artificial Intelligence Research Society Conference
+**Venue**: Florida Artificial Intelligence Research Society Conference
 
 **PDF**: ✅ Available at `publications/valko2008distance.pdf`
 
@@ -3180,21 +3493,25 @@
 
 ---
 
-### 166. Learning predictive models for combinations of heterogeneous proteomic data sources
+### 176. Learning predictive models for combinations of heterogeneous proteomic data sources
 
 **Year**: 2008
 
-**Authors**: **M Valko**, R Pelikan, M Hauskrecht
+**Authors**: **Michal Valko**, Richard Pelikan, Miloš Hauskrecht
 
-**Venue**: amia summit on translational bioinformatics
+**Venue**: STB 2008
 
-**PDF**: ❌ Not found
+**PDF**: ✅ Available at `publications/valko2008learning.pdf`
 
-**Sources**: google_scholar
+**Abstract**: Multiple technologies that measure expression levels of protein mixtures in the human body offer a potential for detection and understanding the disease. The recent increase of these technologies prompts researchers to evaluate the individual and combined utility of data generated by the technologies. In this work, we study two data sources to measure the expression of protein mixtures in the human body: whole-sample MS profiling and multiplexed protein arrays. We investigate the individual and combined utility of these technologies by learning and testing a variety of classification models on the data from a pancreatic cancer study. We show that for the combination of these two (heterogeneous) datasets, classification models that work well on one of them individually fail on the combination of the two datasets. We study and propose a class of model fusion methods that acknowledge the differences and try to reap most of the benefits from their combination.
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `valko2008learning`
 
 ---
 
-### 167. Learning predictive models for multiple heterogeneous proteomic datasources
+### 177. Learning predictive models for multiple heterogeneous proteomic datasources
 
 **Year**: 2008
 
@@ -3206,13 +3523,13 @@
 
 **Abstract**: Multiple technologies that measure expression levels of protein mixtures in the human body offer a potential for detection and understanding the disease. The recent increase of these technologies prompts researchers to evaluate the individual and combined utility of data generated by the technologies. In this work, we study two data sources to measure the expression of protein mixtures in the human body: whole-sample MS profiling and multiplexed protein arrays. We investigate the individual and combined utility of these technologies by learning and testing a variety of classification models on the data from a pancreatic cancer study. We show that for the combination of these two (heterogeneous) datasets, classification models that work well on one of them individually fail on the combination of the two datasets. We study and propose a class of model fusion methods that acknowledge the differences and try to reap most of the benefits from their combination.
 
-**Sources**: bib_file
+**Sources**: library.bib
 
 **BibTeX Key**: `valko2008learning`
 
 ---
 
-### 168. Evidence-based anomaly detection
+### 178. Evidence-based anomaly detection
 
 **Year**: 2007
 
@@ -3224,49 +3541,41 @@
 
 **Abstract**: Anomaly detection methods can be very useful in identifying interesting or concerning events. In this work, we develop and examine new probabilistic anomaly detection methods that let us evaluate management decisions for a specific patient and identify those decisions that are highly unusual with respect to patients with the same or similar condition. The statistics used in this detection are derived from probabilistic models such as Bayesian networks that are learned from a database of past patient cases. We evaluate our methods on the problem of detection of unusual hospitalization patterns for patients with community acquired pneumonia. The results show very encouraging detection performance with 0.5 precision at 0.53 recall and give us hope that these techniques may provide the basis of intelligent monitoring systems that alert clinicians to the occurrence of unusual events or decisions.
 
-**Sources**: bib_file
+**Sources**: library.bib
 
 **BibTeX Key**: `hauskrecht2007evidence-based`
 
 ---
 
-### 169. Evidence-based anomaly detection in clinical domains
+### 179. Evidence-based Anomaly Detection in Clinical Domains
 
 **Year**: 2007
 
-**Authors**: M Hauskrecht, **M Valko**, B Kveton, S Visweswaran, GF Cooper
+**Authors**: Miloš Hauskrecht, **Michal Valko**, Branislav Kveton, Shyam Visweswaran, Gregory Cooper
 
-**Venue**: amia annual symposium proceedings 2007, 319
+**Venue**: Annual American Medical Informatics Association Conference
 
-**PDF**: ❌ Not found
+**PDF**: ✅ Available at `publications/hauskrecht2007evidence-based.pdf`
 
-**Sources**: google_scholar
+**Abstract**: Anomaly detection methods can be very useful in identifying interesting or concerning events. In this work, we develop and examine new probabilistic anomaly detection methods that let us evaluate management decisions for a specific patient and identify those decisions that are highly unusual with respect to patients with the same or similar condition. The statistics used in this detection are derived from probabilistic models such as Bayesian networks that are learned from a database of past patient cases. We evaluate our methods on the problem of detection of unusual hospitalization patterns for patients with community acquired pneumonia. The results show very encouraging detection performance with 0.5 precision at 0.53 recall and give us hope that these techniques may provide the basis of intelligent monitoring systems that alert clinicians to the occurrence of unusual events or decisions.
 
----
+**Sources**: bib_file, google_scholar
 
-### 170. Feature selection and dimensionality reduction in genomics and proteomics
-
-**Year**: 2007
-
-**Authors**: M Hauskrecht, R Pelikan, **M Valko**, J Lyons-Weiler
-
-**Venue**: fundamentals of data mining in genomics and proteomics, 149-172
-
-**PDF**: ❌ Not found
-
-**Sources**: google_scholar
+**BibTeX Key**: `hauskrecht2007evidence-based`
 
 ---
 
-### 171. A Comparison of Chief Complaints and Emergency Department Reports for Identifying Patients with Acute Lower Respiratory Syndrome
+### 180. A comparison of chief complaints and emergency department reports for identifying patients with acute lower respiratory syndrome
 
 **Year**: 2006
 
-**Authors**: Wendy W. Chapman, John N. Dowling, Gregory F. Cooper, Milos Hauskrecht, **Michal Valko**
+**Authors**: Wendy W. Chapman, John N. Dowling, Gregory F. Cooper, Miloš Hauskrecht, **Michal Valko**
+
+**Venue**: ISDS 2006
 
 **PDF**: ✅ Available at `publications/chapman2006comparison.pdf`
 
-**Abstract**: Automated syndromic surveillance systems often classify patients into syndromic categories based on free-text chief complaints. Chief complaints (CC) demonstrate low to moderate sensitivity in identify-ing syndromic cases. Emergency Department (ED) reports promise more detailed clinical information that may increase sensitivity of detection.
+**Abstract**: Automated syndromic surveillance systems often classify patients into syndromic categories based on free-text chief complaints. Chief complaints (CC) demonstrate low to moderate sensitivity in identifying syndromic cases. Emergency Department (ED) reports promise more detailed clinical information that may increase sensitivity of detection.
 
 **Sources**: bib_file, google_scholar
 
@@ -3274,7 +3583,25 @@
 
 ---
 
-### 172. Fundamentals of Data Mining in Genomics and Proteomics
+### 181. Feature Selection and Dimensionality Reduction in Genomics and Proteomics
+
+**Year**: 2006
+
+**Authors**: Miloš Hauskrecht, Richard Pelikan, **Michal Valko**, James Lyons-Weiler
+
+**Venue**: 2006
+
+**PDF**: ✅ Available at `publications/hauskrecht2006fundamentals.pdf`
+
+**Abstract**: Finding reliable, meaningful patterns in data with high numbers of attributes can be extremely difficult. Feature selection helps us to decide what attributes or combination of attributes are most important for finding these patterns. In this chapter, we study feature selection methods for building classification models from high-throughput genomic (microarray) and proteomic (mass spectrometry) data sets. Thousands of feature candidates must be analyzed, compared and combined in such data sets. We describe the basics of four different approaches used for feature selection and illustrate their effects on an MS cancer proteomic data set. The closing discussion provides assistance in performing an analysis in high-dimensional genomic and proteomic data.
+
+**Sources**: bib_file, google_scholar
+
+**BibTeX Key**: `hauskrecht2006fundamentals`
+
+---
+
+### 182. Fundamentals of Data Mining in Genomics and Proteomics
 
 **Year**: 2006
 
@@ -3284,21 +3611,21 @@
 
 **Abstract**: Finding reliable, meaningful patterns in data with high numbers of attributes can be extremely difficult. Feature selection helps us to decide what attributes or combination of attributes are most important for finding these patterns. In this chapter, we study feature selection methods for building classification models from high-throughput genomic (microarray) and proteomic (mass spectrometry) data sets. Thousands of feature candidates must be analyzed, compared and combined in such data sets. We describe the basics of four different approaches used for feature selection and illustrate their effects on an MS cancer proteomic data set. The closing discussion provides assistance in performing an analysis in high-dimensional genomic and proteomic data.
 
-**Sources**: bib_file
+**Sources**: library.bib
 
 **BibTeX Key**: `hauskrecht2006fundamentals`
 
 ---
 
-### 173. Evolutionary Feature Selection for Spiking Neural Network Pattern Classifiers
+### 183. Evolutionary Feature Selection for Spiking Neural Network Pattern Classifiers
 
 **Year**: 2005
 
-**Authors**: **Michal Valko**, Nuno Cavalheiro Marques, Marco Castelani
+**Authors**: **Michal Valko**, Nuno C. Marques, Marco Castelani
 
-**Venue**: Proceedings of 2005 Portuguese Conference on Artificial Intelligence
+**Venue**: EPIA 2005
 
-**PDF**: ❌ Not found
+**PDF**: ✅ Available at `publications/valko2005evolutionary.pdf`
 
 **Abstract**: This paper presents an application of the biologically realistic JASTAP neural network model to classification tasks. The JASTAP neural network model is presented as an alternative to the basic multi-layer perceptron model. An evolutionary procedure previously applied to the simultaneous solution of feature selection and neural network training on standard multi-layer perceptrons is extended with JASTAP model. Preliminary results on IRIS standard data set give evidence that this extension allows the use of smaller neural networks that can handle noisier data without any degradation in classification accuracy.
 
@@ -3308,36 +3635,18 @@
 
 ---
 
-### 174. Evolving Neural Networks for Statistical Decision Theory
+### 184. Evolving Neural Networks for Statistical Decision Theory
 
 **Year**: 2005
 
 **Authors**: **Michal Valko**
 
-**PDF**: ❌ Not found
+**PDF**: ✅ Available at `publications/valko2005evolving.pdf`
 
 **Abstract**: Real biological networks are able to make decisions. We will show that this behavior can be observed even in some simple architectures of biologically plausible neural models. The great interest of this thesis is also to contribute to methods of statistical decision theory by giving a lead how to evolve the neural networks to solve miscellaneous decision tasks.
 
 **Sources**: bib_file, google_scholar
 
 **BibTeX Key**: `valko2005evolving`
-
----
-
-### 175. Adaptive multi-fidelity optimization with fast learning rates
-
-**Year**: Preprint
-
-**Authors**: Fiegel, C{\^{o}}me, Gabillon, Victor, **Valko, Michal**
-
-**Venue**: International Conference on Artificial Intelligence and Statistics
-
-**PDF**: ✅ Available at `publications/fiegel2020adaptive.pdf`
-
-**Abstract**: In multi-fidelity optimization, biased approximations of varying costs of the target function are available. This paper studies the problem of optimizing a locally smooth function with a limited budget, where the learner has to make a tradeoff between the cost and the bias of these approximations. We first prove lower bounds for the simple regret under different assumptions on the fidelities, based on a cost-to-bias function. We then present the Kometo algorithm which achieves, with additional logarithmic factors, the same rates without any knowledge of the function smoothness and fidelity assumptions, and improves previously proven guarantees. We finally empirically show that our algorithm outperforms previous multi-fidelity optimization methods without the knowledge of problem-dependent parameters.
-
-**Sources**: bib_file, google_scholar
-
-**BibTeX Key**: `fiegel2020adaptive`
 
 ---

@@ -1,16 +1,54 @@
 % Combined BibTeX file for all publications by Michal Valko
-% Generated: 2026-04-12 16:04:51
-% Total entries: 156
-% From: racca2025language.bib
-@article{racca2025language,
-  abstract = {As scaling laws push the training of frontier large language models (LLMs) toward ever-growing data requirements, training pipelines are approaching a regime where much of the publicly available online text may be consumed. At the same time, widespread LLM usage increases the volume of machine-generated content on the web; together, these trends raise the likelihood of generated text re-entering future training corpora, increasing the associated risk of performance degradation often called model collapse. In practice, model developers address this concern through data cleaning, watermarking, synthetic-data policies, or, in some cases, blissful ignorance. However, the problem of model collapse in generative models has not been examined from a learning-theoretic perspective: we study it through the theoretical lens of the language generation in the limit framework, introducing a replay adversary that augments the example stream with the generator's own past outputs. Our main contribution is a fine-grained learning-theoretic characterization of when replay fundamentally limits generation: while replay is benign for the strongest notion of uniform generation, it provably creates separations for the weaker notions of non-uniform generation and generation in the limit. Interestingly, our positive results mirror heuristics widely used in practice, such as data cleaning, watermarking, and output filtering, while our separations show when these ideas can fail.},
-  author = {Giorgio Racca and Michal Valko and Amartya Sanyal},
-  title = {{Language Generation with Replay: A Learning-Theoretic View of Model Collapse}},
-  url = {https://arxiv.org/pdf/2603.11784.pdf},
+% Generated: 2026-10-16 10:24:58
+% Total entries: 160
+% From: bilal2026lorekv.bib
+@article{bilal2026lorekv,
+  abstract = {Most KV-cache eviction methods ask, in effect, which memory appeared important while reading the prompt? We instead ask which memory will matter while answering? Since decoding queries are unavailable at eviction time, prior future-aware methods rely on pseudo-responses or synthetic future-query estimates. We cast fixed-budget future-aware eviction as distributional estimation over plausible model-conditional query trajectories and introduce LORE-KV (Lookahead Output-perturbation with Reliability-weighted Ensembles for Key-Value caches), a training-free method that samples short autoregressive continuations from the frozen target model and uses their response-side query states to estimate prompt-token utility. Tokens are scored by projected leave-one-out attention-output deletion cost and aggregated across sampled futures with optional trajectory weighting. The temporary continuations are discarded before final decoding, requiring no auxiliary model or training. Ablations isolate the mechanism: at B=128, a single response-side continuation recovers about 89% of the gain over the prompt-window control, while additional futures provide smaller improvements. At B=128, LORE-KV raises the LongBench average on Qwen2.5-14B from 45.49 to 48.24 (+2.75) and the 16K RULER average on Mistral-7B from 45.20 to 51.05 (+5.85); on Llama-3.1-8B, the RULER margin over AnDPro widens to +8.13 and +11.65 points at 64K and 128K contexts. Gains diminish at larger cache budgets and coexist with task-level regressions. LORE-KV incurs 1.46-2.77x AnDPro's per-sample wall-clock time as a one-time compression overhead across six dense and hybrid-attention backbones. Project webpage: https://ahsanbilal7.github.io/train_free_kv/},
+  author = {Ahsan Bilal and Muhammad Ahmed Mohsin and Muhammad Umer and Wajih Hassan Raza and Atta Ul Asad and Young D. Kwon and Michal Valko and Dean F. Hougen},
+  title = {{Monte Carlo Estimation for KV Cache Eviction}},
+  url = {https://misovalko.github.io/publications/bilal2026lorekv.pdf},
   archivePrefix = {arXiv},
-  arxivId = {2603.11784},
-  eprint = {2603.11784},
-  year = {2025}
+  arxivId = {2610.07643},
+  eprint = {2610.07643},
+  year = {2026}
+}
+
+% From: zorba2026analysis.bib
+@inproceedings{zorba2026analysis,
+  abstract = {Soft Actor-Critic (SAC) is widely used for entropy-regularised reinforcement learning with continuous action spaces, and practical implementations perform only a few actor steps towards an evolving target. In this work, we prove convergence guarantees when the target policy arises from policy mirror descent and compare it with the classical Gibbs target. We derive sufficient conditions for the strong convexity and smoothness of the actor objective, characterised by the curvature of the $Q$-function estimate through the Legendre differential operator, and establish an $\mathcal{O}\!\left(N^{-\frac{1}{5}}\right)$ best-iterate finite-time convergence rate up to actor and critic approximation errors. Moreover, the mirror-descent step size $\lambda$ directly controls the target drift and hence actor tracking error, whereas the analogous Gibbs bound contains a non-vanishing tracking term.},
+  author = {Denis Zorba and Michal Valko},
+  booktitle = {2026},
+  title = {{An analysis of mirror-descent soft actor-critic}},
+  url = {https://misovalko.github.io/publications/zorba2026analysis.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2609.35466},
+  eprint = {2609.35466},
+  year = {2026}
+}
+
+% From: battleday2026dig.bib
+@inproceedings{battleday2026dig,
+  abstract = {Discovery, formulating novel generalizations, is a central part of the scientific process. DiG-bench is a benchmark for scientific discovery through interaction and experimentation in controlled environments with unknown objectives. It contains 70 independent text-based games, each with unknown transformation rules that agents must uncover, across seven difficulty tiers. Twenty-one games are publicly released and the remaining games are held private for secure evaluation; every game was solved by at least one human on a first attempt.},
+  author = {Ruairidh M. Battleday and Kai Sandbrink and Jimi Cullen-Drohan and Zihan Yan and Timothy Muller and Clare Maguire and Ales Kubicek and Fraser Greenlee-Scott and Sukrit Sumant and Tri Dao and Jürgen Schmidhuber and Michal Valko and Joshua Tenenbaum and Thomas L. Griffiths and Zeb Kurth-Nelson and James C.R. Whittington},
+  booktitle = {2026},
+  title = {{DiG-bench: Discovery in Games}},
+  url = {https://misovalko.github.io/publications/battleday2026dig.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2608.12593},
+  eprint = {2608.12593},
+  year = {2026}
+}
+
+% From: fiegel2026optimal.bib
+@article{fiegel2026optimal,
+  abstract = {We address the problem of minimax policy learning in zero-sum matrix games with bandit feedback. We demonstrate that employing log-barrier regularization with a dual-focused analysis achieves a convergence rate of $\tilde{O}(t^{-1/4})$ on the exploitability gap, matching the previously established lower bound. Our method extends to extensive-form games with equivalent performance guarantees.},
+  author = {Côme Fiegel and Pierre Ménard and Tadashi Kozuno and Michal Valko and Vianney Perchet},
+  title = {{Optimal last-iterate convergence in matrix games with bandit feedback using the log-barrier}},
+  url = {https://misovalko.github.io/publications/fiegel2026optimal.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.15242},
+  eprint = {2604.15242},
+  year = {2026}
 }
 
 % From: tang2025rlfinetuning.bib
@@ -42,7 +80,7 @@
   abstract = {Many important optimization problems, such as the minimum spanning tree and minimum-cost flow, can be solved optimally by a greedy method. In this work, we study a learning variant of these problems, where the model of the problem is unknown and has to be learned by interacting repeatedly with the environment in the bandit setting. We formalize our learning problem quite generally, as learning how to maximize an unknown modular function on a known polymatroid. We propose a computationally efficient algorithm for solving our problem and bound its expected cumulative regret. Our gap-dependent upper bound is tight up to a constant and our gap-free upper bound is tight up to polylogarithmic factors. Finally, we evaluate our method on three problems and demonstrate that it is practical.},
   author = {Branislav Kveton and Zheng Wen and Azin Ashkan and Michal Valko},
   journal = {Journal of Machine Learning Research},
-  title = {{Learning to Act Greedily: Polymatroid Semi-Bandits}},
+  title = {{Learning to act greedily: Polymatroid semi-bandits}},
   url = {https://misovalko.github.io/publications/kveton2016learning.pdf},
   archivePrefix = {arXiv},
   arxivId = {1405.7752},
@@ -110,13 +148,29 @@
   year = {2021}
 }
 
+% From: racca2025language.bib
+@inproceedings{racca2025language,
+  abstract = {As scaling laws push the training of frontier large language models (LLMs) toward ever-growing data requirements, training pipelines are approaching a regime where much of the publicly available online text may be consumed. At the same time, widespread LLM usage increases the volume of machine-generated content on the web; together, these trends raise the likelihood of generated text re-entering future training corpora, increasing the associated risk of performance degradation often called model collapse. In practice, model developers address this concern through data cleaning, watermarking, synthetic-data policies, or, in some cases, blissful ignorance. However, the problem of model collapse in generative models has not been examined from a learning-theoretic perspective: we study it through the theoretical lens of the language generation in the limit framework, introducing a replay adversary that augments the example stream with the generator's own past outputs. Our main contribution is a fine-grained learning-theoretic characterization of when replay fundamentally limits generation: while replay is benign for the strongest notion of uniform generation, it provably creates separations for the weaker notions of non-uniform generation and generation in the limit. Interestingly, our positive results mirror heuristics widely used in practice, such as data cleaning, watermarking, and output filtering, while our separations show when these ideas can fail.},
+  author = {Giorgio Racca and Michal Valko and Amartya Sanyal},
+  booktitle = {International Conference on Machine Learning},
+  title = {{Language generation with replay: A learning-theoretic view of model collapse}},
+  url = {https://misovalko.github.io/publications/racca2025language.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2603.11784},
+  eprint = {2603.11784},
+  year = {2026}
+}
+
 % From: fiegel2025harder.bib
 @inproceedings{fiegel2025harder,
   abstract = {We study the problem of learning in zero-sum matrix games with repeated play and bandit feedback. Specifically, we focus on developing uncoupled algorithms that guarantee, without communication between players, the convergence of the last-iterate to a Nash equilibrium. Although the non-bandit case has been studied extensively, this setting has only been explored recently, with a bound of O(T^{-1/8}) on the exploitability gap. We show that, for uncoupled algorithms, guaranteeing convergence of the policy profiles to a Nash equilibrium is detrimental to the performance, with the best attainable rate being Omega(T^{-1/4}) in contrast to the usual Omega(T^{-1/2}) rate for convergence of the average iterates. We then propose two algorithms that achieve this optimal rate up to constant and logarithmic factors. The first algorithm leverages a straightforward trade-off between exploration and exploitation, while the second employs a regularization technique based on a two-step mirror descent approach.},
   author = {Côme Fiegel and Pierre Ménard and Tadashi Kozuno and Michal Valko and Vianney Perchet},
   booktitle = {International Conference on Machine Learning},
-  title = {{The Harder Path: Last iterate convergence for uncoupled learning in zero-sum games with bandit feedback}},
+  title = {{The harder path: Last iterate convergence for uncoupled learning in zero-sum games with bandit feedback}},
   url = {https://misovalko.github.io/publications/fiegel2025harder.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.16087},
+  eprint = {2604.16087},
   year = {2025}
 }
 
@@ -125,7 +179,7 @@
   abstract = {Traditional Reinforcement Learning from Human Feedback (RLHF) often relies on reward models, frequently assuming preference structures like the Bradley-Terry model, which may not accurately capture the complexities of real human preferences (e.g., intransitivity). Nash Learning from Human Feedback (NLHF) offers a more direct alternative by framing the problem as finding a Nash equilibrium of a game defined by these preferences. While many works study the Nash learning problem directly in the policy space, we instead consider it under a more realistic policy parametrization setting. We first analyze a simple self-play policy gradient method, which is equivalent to Online IPO. We establish high-probability last-iterate convergence guarantees for this method, but our analysis also reveals a possible stability limitation of the underlying dynamics. Motivated by this, we embed the self-play updates into a proximal point framework, yielding a stabilized algorithm. For this combined method, we prove high-probability last-iterate convergence and discuss its more practical version, which we call Nash Prox. Finally, we apply this method to post-training of large language models and validate its empirical performance.},
   author = {Daniil Tiapkin and Daniele Calandriello and Denis Belomestny and Éric Moulines and Alexey Naumov and Kashif Rasul and Michal Valko and Pierre Ménard},
   booktitle = {Conference on Learning Theory},
-  title = {{Proximal Point Nash Learning from Human Feedback}},
+  title = {{Proximal point Nash learning from human feedback}},
   url = {https://misovalko.github.io/publications/tiapkin2026accelerating.pdf},
   archivePrefix = {arXiv},
   arxivId = {2505.19731},
@@ -279,7 +333,7 @@
 @article{domingues2024rlberry,
   abstract = {rlberry is a Python library for reinforcement learning (RL) designed for research and education. It provides a flexible and modular framework for implementing, evaluating, and comparing RL algorithms. The library supports various types of environments and agents, and includes tools for experiment management, reproducibility, and statistical analysis of results.},
   author = {Omar Darwiche Domingues and Yannis Flet-Berliac and Edouard Leurent and Pierre Ménard and Xuedong Shang and Michal Valko},
-  title = {{rlberry: A Reinforcement Learning Library for Research and Education}},
+  title = {{rlberry: A reinforcement learning library for research and education}},
   url = {https://misovalko.github.io/publications/domingues2024rlberry.pdf},
   year = {2024}
 }
@@ -304,6 +358,9 @@
   booktitle = {Neural Information Processing Systems},
   title = {{Middle-mile logistics through the lens of goal-conditioned reinforcement learning}},
   url = {https://misovalko.github.io/publications/eberhard2023middle-mile.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.02461},
+  eprint = {2605.02461},
   year = {2023}
 }
 
@@ -530,7 +587,7 @@
   abstract = {Meaningful and simplified representations of neural activity can yield insights into how and what information is being processed within a neural circuit. However, without labels, finding representations that reveal the link between the brain and behavior can be challenging. Here, we introduce a novel unsupervised approach for learning disentangled representations of neural activity called Swap-VAE. Our approach combines a generative modeling framework with an instance-specific alignment loss that tries to maximize the representational similarity between transformed views of the input (brain state). These transformed (or augmented) views are created by dropping out neurons and jittering samples in time, which intuitively should lead the network to a representation that maintains both temporal consistency and invariance to the specific neurons used to represent the neural state. Through evaluations on both synthetic data and neural recordings from hundreds of neurons in different primate brains, we show that it is possible to build representations that disentangle neural datasets along relevant latent dimensions linked to behavior.},
   author = {Ran Liu and Mehdi Azabou and Max Dabagia and Chi-Heng Lin and Mohammad Gheshlaghi Azar and Keith B. Hengen and Michal Valko and Eva L. Dyer},
   booktitle = {Neural Information Processing Systems},
-  title = {{Drop, Swap, and Generate: A self-supervised approach for generating neural activity}},
+  title = {{Drop, swap, and generate: A self-supervised approach for generating neural activity}},
   url = {https://misovalko.github.io/publications/liu2021drop.pdf},
   archivePrefix = {arXiv},
   arxivId = {2111.02338},
@@ -543,7 +600,7 @@
   abstract = {We study the problem of learning in the stochastic shortest path (SSP) setting, where an agent seeks to minimize the expected cost accumulated before reaching a goal state. We design a novel model-based algorithm EB-SSP that carefully skews the empirical transitions and perturbs the empirical costs with an exploration bonus to induce an optimistic SSP problem whose associated value iteration scheme is guaranteed to converge. We prove that EB-SSP achieves the minimax regret rate $\tilde{O}(B_{\star} \sqrt{S A K})$, where $K$ is the number of episodes, $S$ is the number of states, $A$ is the number of actions, and $B_{\star}$ bounds the expected cumulative cost of the optimal policy from any state, thus closing the gap with the lower bound. Interestingly, EB-SSP obtains this result while being parameter-free, i.e., it does not require any prior knowledge of $B_{\star}$, nor of $T_{\star}$, which bounds the expected time-to-goal of the optimal policy from any state. Furthermore, we illustrate various cases (e.g., positive costs, or general costs when an order-accurate estimate of $T_{\star}$ is available) where the regret only contains a logarithmic dependence on $T_{\star}$, thus yielding the first (nearly) horizon-free regret bound beyond the finite-horizon MDP setting.},
   author = {Jean Tarbouriech and Runlong Zhou and Simon S. Du and Matteo Pirotta and Michal Valko and Alessandro Lazaric},
   booktitle = {Neural Information Processing Systems},
-  title = {{Stochastic shortest path: minimax, parameter-free and towards horizon-free regret}},
+  title = {{Stochastic shortest path: Minimax, parameter-free and towards horizon-free regret}},
   url = {https://misovalko.github.io/publications/tarbouriech2021stochastic.pdf},
   archivePrefix = {arXiv},
   arxivId = {2104.11186},
@@ -608,7 +665,7 @@
   abstract = {We propose UCBMQ, Upper Confidence Bound Momentum Q-learning, a new algorithm for reinforcement learning in tabular and possibly stage-dependent, episodic Markov decision process. UCBMQ is based on Q-learning where we add a momentum term and rely on the principle of optimism in face of uncertainty to deal with exploration. Our new technical ingredient of UCBMQ is the use of momentum to correct the bias that Q-learning suffers while, at the same time, limiting the impact it has on the second-order term of the regret. For UCBMQ, we are able to guarantee a regret of at most $O(\sqrt{H^3SAT}+ H^4 S A )$ where $H$ is the length of an episode, $S$ the number of states, $A$ the number of actions, $T$ the number of episodes and ignoring terms in poly-$\log(SAHT)$. Notably, UCBMQ is the first algorithm that simultaneously matches the lower bound of $Ω(\sqrt{H^3SAT})$ for large enough $T$ and has a second-order term (with respect to the horizon $T$) that scales only linearly with the number of states $S$.},
   author = {Pierre Ménard and Omar Darwiche Domingues and Xuedong Shang and Michal Valko},
   booktitle = {International Conference on Machine Learning},
-  title = {{UCB Momentum Q-learning: Correcting the bias without forgetting}},
+  title = {{UCB momentum Q-learning: Correcting the bias without forgetting}},
   url = {https://misovalko.github.io/publications/menard2021ucb.pdf},
   archivePrefix = {arXiv},
   arxivId = {2103.01312},
@@ -673,7 +730,7 @@
   abstract = {We consider the exploration-exploitation dilemma in finite-horizon reinforcement learning problems whose state-action space is endowed with a metric. We introduce Kernel-UCBVI, a model-based optimistic algorithm that leverages the smoothness of the MDP and a non-parametric kernel estimator of the rewards and transitions to efficiently balance exploration and exploitation. For problems with K episodes and horizon H, we provide a regret bound of O(H^3 K^{2d/(2d+1)}), where d is the covering dimension of the joint state-action space. This is the first regret bound for kernel-based RL using smoothing kernels, which requires very weak assumptions on the MDP and has been previously applied to a wide range of tasks. We empirically validate our approach in continuous MDPs with sparse rewards.},
   author = {Omar Darwiche Domingues and Pierre Ménard and Matteo Pirotta and Émilie Kaufmann and Michal Valko},
   booktitle = {International Conference on Machine Learning},
-  title = {{Kernel-based reinforcement Learning: A finite-time analysis}},
+  title = {{Kernel-based reinforcement learning: A finite-time analysis}},
   url = {https://misovalko.github.io/publications/domingues2021kernel-based.pdf},
   archivePrefix = {arXiv},
   arxivId = {2004.05599},
@@ -727,6 +784,9 @@
   booktitle = {Algorithmic Learning Theory},
   title = {{Sample complexity bounds for stochastic shortest path with a generative model}},
   url = {https://misovalko.github.io/publications/tarbouriech2021sample.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.16111},
+  eprint = {2604.16111},
   year = {2021}
 }
 
@@ -916,6 +976,9 @@
   booktitle = {International Conference on Machine Learning},
   title = {{Budgeted online influence maximization}},
   url = {https://misovalko.github.io/publications/perrault2020budgeted.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.19672},
+  eprint = {2604.19672},
   year = {2020}
 }
 
@@ -978,6 +1041,9 @@
   booktitle = {Conference on Learning Theory},
   title = {{Covariance-adapting algorithm for semi-bandits with application to sparse rewards}},
   url = {https://misovalko.github.io/publications/perrault2020covariance-adapting.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.13738},
+  eprint = {2604.13738},
   year = {2020}
 }
 
@@ -1001,6 +1067,9 @@
   booktitle = {International Conference on Artificial Intelligence and Statistics},
   title = {{Adaptive multi-fidelity optimization with fast learning rates}},
   url = {https://misovalko.github.io/publications/fiegel2020adaptive.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.16239},
+  eprint = {2604.16239},
   year = {2020}
 }
 
@@ -1024,6 +1093,9 @@
   booktitle = {International Conference on Artificial Intelligence and Statistics},
   title = {{A single algorithm for both restless and rested rotting bandits}},
   url = {https://misovalko.github.io/publications/seznec2020single.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.21432},
+  eprint = {2604.21432},
   year = {2020}
 }
 
@@ -1042,8 +1114,11 @@
   abstract = {Smooth functions on graphs have wide applications in manifold and semi-supervised learning. In this work, we study a bandit problem where the payoffs of arms are smooth on a graph. This framework is suitable for solving online learning problems that involve graphs, such as content-based recommendation. In this problem, each item we can recommend is a node of an undirected graph and its expected rating is similar to the one of its neighbors. The goal is to recommend items that have high expected ratings. We aim for the algorithms where the cumulative regret with respect to the optimal policy would not scale poorly with the number of nodes. In particular, we introduce the notion of an effective dimension, which is small in real-world graphs, and propose three algorithms for solving our problem that scale linearly and sublinearly in this dimension. Our experiments on content recommendation problem show that a good estimator of user preferences for thousands of items can be learned from just tens of node evaluations.},
   author = {Tomáš Kocák and Rémi Munos and Branislav Kveton and Shipra Agrawal and Michal Valko},
   journal = {Journal of Machine Learning Research},
-  title = {{Spectral Bandits}},
+  title = {{Spectral bandits}},
   url = {https://misovalko.github.io/publications/kocak2020spectral.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.25272},
+  eprint = {2604.25272},
   year = {2020}
 }
 
@@ -1054,6 +1129,9 @@
   booktitle = {Neural Information Processing Systems},
   title = {{Planning in entropy-regularized Markov decision processes and games}},
   url = {https://misovalko.github.io/publications/grill2019planning.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.19695},
+  eprint = {2604.19695},
   year = {2019}
 }
 
@@ -1090,6 +1168,9 @@
   booktitle = {Neural Information Processing Systems},
   title = {{On two ways to use determinantal point processes for Monte Carlo integration}},
   url = {https://misovalko.github.io/publications/gautier2019two.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.19698},
+  eprint = {2604.19698},
   year = {2019}
 }
 
@@ -1113,6 +1194,9 @@
   booktitle = {International Conference on Machine Learning},
   title = {{Scale-free adaptive planning for deterministic dynamics \& discounted rewards}},
   url = {https://misovalko.github.io/publications/bartlett2019scale-free.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.18312},
+  eprint = {2604.18312},
   year = {2019}
 }
 
@@ -1172,6 +1256,9 @@
   booktitle = {International Conference on Artificial Intelligence and Statistics},
   title = {{Active multiple matrix completion with adaptive confidence sets}},
   url = {https://misovalko.github.io/publications/locatelli2019active.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.02458},
+  eprint = {2605.02458},
   year = {2019}
 }
 
@@ -1274,6 +1361,9 @@
   booktitle = {International Conference on Machine Learning},
   title = {{Improved large-scale graph learning through ridge spectral sparsification}},
   url = {https://misovalko.github.io/publications/calandriello2018improved.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.20078},
+  eprint = {2604.20078},
   year = {2018}
 }
 
@@ -1284,6 +1374,9 @@
   booktitle = {Conference on Learning Theory},
   title = {{Best of both worlds: Stochastic \& adversarial best-arm identification}},
   url = {https://misovalko.github.io/publications/abbasi-yadkori2018best.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.14860},
+  eprint = {2604.14860},
   year = {2018}
 }
 
@@ -1359,6 +1452,9 @@
   booktitle = {International Conference on Artificial Intelligence and Statistics},
   title = {{Trading off rewards and errors in multi-armed bandits}},
   url = {https://misovalko.github.io/publications/erraqabi2017trading.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.00488},
+  eprint = {2605.00488},
   year = {2017}
 }
 
@@ -1369,6 +1465,9 @@
   school = {\'{E}cole normale sup\'{e}rieure de Cachan},
   title = {{Bandits on graphs and structures}},
   url = {https://misovalko.github.io/publications/valko2016bandits.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.03493},
+  eprint = {2605.03493},
   year = {2016}
 }
 
@@ -1379,6 +1478,9 @@
   booktitle = {Neural Information Processing Systems},
   title = {{Blazing the trails before beating the path: Sample-efficient Monte-Carlo planning}},
   url = {https://misovalko.github.io/publications/grill2016blazing.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.14974},
+  eprint = {2604.14974},
   year = {2016}
 }
 
@@ -1389,6 +1491,9 @@
   booktitle = {Neural Information Processing Systems},
   title = {{Pack only the essentials: Adaptive dictionary learning for kernel ridge regression}},
   url = {https://misovalko.github.io/publications/calandriello2016pack.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.22386},
+  eprint = {2604.22386},
   year = {2016}
 }
 
@@ -1397,7 +1502,7 @@
   abstract = {In multi-armed bandits, the most common objective is the maximization of the cumulative reward. Alternative settings include active exploration, where a learner tries to gain accurate estimates of the rewards of all arms. While these objectives are contrasting, in many scenarios it is desirable to trade off rewards and errors. For instance, in educational games the designer wants to gather generalizable knowledge about the behavior of the students and teaching strategies (small estimation errors) but, at the same time, the system needs to avoid giving a bad experience to the players, who may leave the system permanently (large reward). In this paper, we formalize this tradeoff and introduce the ForcingBalance algorithm whose performance is provably close to the best possible tradeoff strategy. Finally, we demonstrate on real-world educational data that ForcingBalance returns useful information about the arms without compromising the overall reward.},
   author = {Akram Erraqabi and Alessandro Lazaric and Michal Valko and Emma Brunskill and Yu-En Liu},
   booktitle = {Neural Information Processing Systems},
-  title = {{Rewards and Errors in Multi-armed Bandit for Interactive Education}},
+  title = {{Rewards and errors in multi-armed bandit for interactive education}},
   url = {https://misovalko.github.io/publications/erraqabi2016rewards.pdf},
   year = {2016}
 }
@@ -1409,6 +1514,9 @@
   booktitle = {International Conference on Machine Learning},
   title = {{Pliable rejection sampling}},
   url = {https://misovalko.github.io/publications/erraqabi2016pliable.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.22385},
+  eprint = {2604.22385},
   year = {2016}
 }
 
@@ -1419,6 +1527,9 @@
   booktitle = {Uncertainty in Artificial Intelligence},
   title = {{Analysis of Nyström method with sequential ridge leverage scores}},
   url = {https://misovalko.github.io/publications/calandriello2016analysis.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.20077},
+  eprint = {2604.20077},
   year = {2016}
 }
 
@@ -1429,6 +1540,9 @@
   booktitle = {Uncertainty in Artificial Intelligence},
   title = {{Online learning with Erdős-Rényi side-observation graphs}},
   url = {https://misovalko.github.io/publications/kocak2016onlinea.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.25271},
+  eprint = {2604.25271},
   year = {2016}
 }
 
@@ -1439,6 +1553,9 @@
   journal = {Journal of Machine Learning Research},
   title = {{Bayesian policy gradient and actor-critic algorithms}},
   url = {https://misovalko.github.io/publications/ghavamzadeh2016bayesian.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.27563},
+  eprint = {2604.27563},
   year = {2016}
 }
 
@@ -1449,6 +1566,9 @@
   booktitle = {International Conference on Artificial Intelligence and Statistics},
   title = {{Online learning with noisy side observations}},
   url = {https://misovalko.github.io/publications/kocak2016online.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.13740},
+  eprint = {2604.13740},
   year = {2016}
 }
 
@@ -1459,6 +1579,9 @@
   booktitle = {International Conference on Artificial Intelligence and Statistics},
   title = {{Revealing graph bandits for maximizing local influence}},
   url = {https://misovalko.github.io/publications/carpentier2016revealing.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.00489},
+  eprint = {2605.00489},
   year = {2016}
 }
 
@@ -1481,6 +1604,9 @@
   booktitle = {Neural Information Processing Systems},
   title = {{Black-box optimization of noisy functions with unknown smoothness}},
   url = {https://misovalko.github.io/publications/grill2015black-box.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.02462},
+  eprint = {2605.02462},
   year = {2015}
 }
 
@@ -1502,7 +1628,7 @@
   abstract = {We consider stochastic sequential learning problems where the learner can observe the average reward of several actions. Such a setting is interesting in many applications involving monitoring and surveillance, where the set of the actions to observe represent some (geographical) area. The importance of this setting is that in these applications, it is actually cheaper to observe average reward of a group of actions rather than the reward of a single action. We show that when the reward is smooth over a given graph representing the neighboring actions, we can maximize the cumulative reward of learning while minimizing the sensing cost. In this paper we propose CheapUCB, an algorithm that matches the regret guarantees of the known algorithms for this setting and at the same time guarantees a linear cost again over them. As a by-product of our analysis, we establish a Omega($\backslash$sqrt(dT)) lower bound on the cumulative regret of spectral bandits for a class of graphs with effective dimension d.},
   author = {Manjesh Hanawal and Venkatesh Saligrama and Michal Valko and Rémi Munos},
   booktitle = {International Conference on Machine Learning},
-  title = {{Cheap Bandits}},
+  title = {{Cheap bandits}},
   url = {https://misovalko.github.io/publications/hanawal2015cheap.pdf},
   archivePrefix = {arXiv},
   arxivId = {1506.04782},
@@ -1517,6 +1643,9 @@
   booktitle = {International Conference on Machine Learning},
   title = {{Large-scale semi-supervised learning with online spectral graph sparsification}},
   url = {https://misovalko.github.io/publications/calandriello2015large-scale.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.26550},
+  eprint = {2604.26550},
   year = {2015}
 }
 
@@ -1525,8 +1654,11 @@
   abstract = {A popular approach to apprenticeship learning (AL) is to formulate it as an inverse reinforcement learning (IRL) problem. The MaxEnt-IRL algorithm successfully integrates the maximum entropy principle into IRL and unlike its predecessors, it resolves the ambiguity arising from the fact that a possibly large number of policies could match the expert's behavior. In this paper, we study an AL setting in which in addition to the expert's trajectories, a number of unsupervised trajectories is available. We introduce MESSI, a novel algorithm that combines MaxEnt-IRL with principles coming from semi-supervised learning. In particular, MESSI integrates the unsupervised data into the MaxEnt-IRL framework using a pairwise penalty on trajectories. Empirical results in a highway driving and grid-world problems indicate that MESSI is able to take advantage of the unsupervised trajectories and improve the performance of MaxEnt-IRL.},
   author = {Julien Audiffren and Michal Valko and Alessandro Lazaric and Mohammad Ghavamzadeh},
   booktitle = {International Joint Conferences on Artificial Intelligence},
-  title = {{Maximum Entropy Semi-Supervised Inverse Reinforcement Learning}},
+  title = {{Maximum entropy semi-supervised inverse reinforcement learning}},
   url = {https://misovalko.github.io/publications/audiffren2015maximum.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.20074},
+  eprint = {2604.20074},
   year = {2015}
 }
 
@@ -1535,8 +1667,11 @@
   abstract = {We consider online learning problems under a partial observability model capturing situations where the information conveyed to the learner is between full information and bandit feedback. In the simplest variant, we assume that in addition to its own loss, the learner also gets to observe losses of some other actions. The revealed losses depend on the learner's action and a directed observation system chosen by the environment. For this setting, we propose the first algorithm that enjoys near-optimal regret guarantees without having to know the observation system before selecting its actions. Along similar lines, we also define a new partial information setting that models online combinatorial optimization problems where the feedback received by the learner is between semi-bandit and full feedback. As the predictions of our first algorithm cannot be always computed efficiently in this setting, we propose another algorithm with similar properties and with the benefit of always being computationally efficient, at the price of a slightly more complicated tuning mechanism. Both algorithms rely on a novel exploration strategy called implicit exploration, which is shown to be more efficient both computationally and information-theoretically than previously studied exploration strategies for the problem.},
   author = {Tomáš Kocák and Gergely Neu and Michal Valko and Rémi Munos},
   booktitle = {Neural Information Processing Systems},
-  title = {{Efficient Learning by Implicit Exploration in Bandit Problems with Side Observations}},
+  title = {{Efficient learning by implicit exploration in bandit problems with side observations}},
   url = {https://misovalko.github.io/publications/kocak2014efficient.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.24555},
+  eprint = {2604.24555},
   year = {2014}
 }
 
@@ -1545,8 +1680,11 @@
   abstract = {In many areas of medicine, security, and life sciences, we want to allocate limited resources to different sources in order to detect extreme values. In this paper, we study an efficient way to allocate these resources sequentially under limited feedback. While sequential design of experiments is well studied in bandit theory, the most commonly optimized property is the regret with respect to the maximum mean reward. However, in other problems such as network intrusion detection, we are interested in detecting the most extreme value output by the sources. Therefore, in our work we study extreme regret which measures the efficiency of an algorithm compared to the oracle policy selecting the source with the heaviest tail. We propose the ExtremeHunter algorithm, provide its analysis, and evaluate it empirically on synthetic and real-world experiments.},
   author = {Alexandra Carpentier and Michal Valko},
   booktitle = {Neural Information Processing Systems},
-  title = {{Extreme Bandits}},
+  title = {{Extreme bandits}},
   url = {https://misovalko.github.io/publications/carpentier2014extreme.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.24545},
+  eprint = {2604.24545},
   year = {2014}
 }
 
@@ -1555,8 +1693,11 @@
   abstract = {Most work on sequential learning assumes a fixed set of actions that are available all the time. However, in practice, actions can consist of picking subsets of readings from sensors that may break from time to time, road segments that can be blocked or goods that are out of stock. In this paper we study learning algorithms that are able to deal with stochastic availability of such unreliable composite actions. We propose and analyze algorithms based on the Follow-The-Perturbed-Leader prediction method for several learning settings differing in the feedback provided to the learner. Our algorithms rely on a novel loss estimation technique that we call Counting Asleep Times. We deliver regret bounds for our algorithms for the previously studied full information and (semi-)bandit settings, as well as a natural middle point between the two that we call the restricted information setting. A special consequence of our results is a significant improvement of the best known performance guarantees achieved by an efficient algorithm for the sleeping bandit problem with stochastic availability. Finally, we evaluate our algorithms empirically and show their improvement over the known approaches.},
   author = {Gergely Neu and Michal Valko},
   booktitle = {Neural Information Processing Systems},
-  title = {{Online Combinatorial Optimization with Stochastic Decision Sets and Adversarial Losses}},
+  title = {{Online combinatorial optimization with stochastic decision sets and adversarial losses}},
   url = {https://misovalko.github.io/publications/neu2014online.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.25269},
+  eprint = {2604.25269},
   year = {2014}
 }
 
@@ -1565,8 +1706,11 @@
   abstract = {Smooth functions on graphs have wide applications in manifold and semi-supervised learning. In this paper, we study a bandit problem where the payoffs of arms are smooth on a graph. This framework is suitable for solving online learning problems that involve graphs, such as content-based recommendation. In this problem, each item we can recommend is a node and its expected rating is similar to its neighbors. The goal is to recommend items that have high expected ratings. We aim for the algorithms where the cumulative regret with respect to the optimal policy would not scale poorly with the number of nodes. In particular, we introduce the notion of an effective dimension, which is small in real-world graphs, and propose two algorithms for solving our problem that scale linearly and sublinearly in this dimension. Our experiments on real-world content recommendation problem show that a good estimator of user preferences for thousands of items can be learned from just tens of nodes evaluations.},
   author = {Michal Valko and Rémi Munos and Branislav Kveton and Tomáš Kocák},
   booktitle = {International Conference on Machine Learning},
-  title = {{Spectral Bandits for Smooth Graph Functions}},
+  title = {{Spectral bandits for smooth graph functions}},
   url = {https://misovalko.github.io/publications/valko2014spectral.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.18420},
+  eprint = {2604.18420},
   year = {2014}
 }
 
@@ -1575,8 +1719,11 @@
   abstract = {Thompson Sampling (TS) has surged a lot of interest due to its good empirical performance, in particular in the computational advertising. Though successful, the tools for its performance analysis appeared only recently. In this paper, we describe and analyze SpectralTS algorithm for a bandit problem, where the payoffs of the choices are smooth given an underlying graph. In this setting, each choice is a node of a graph and the expected payoffs of the neighboring nodes are assumed to be similar. Although the setting has application both in recommender systems and advertising, the traditional algorithms would scale poorly with the number of choices. For that purpose we consider an effective dimension d, which is small in real-world graphs. We deliver the analysis showing that the regret of SpectralTS scales as d$\backslash$sqrt(T $\backslash$ln N) with high probability, where T is the time horizon and N is the number of choices. Since a d$\backslash$sqrt(T $\backslash$ln N) regret is comparable to the known results, SpectralTS offers a computationally more efficient alternative. We also show that our algorithm is competitive on both synthetic and real-world data.},
   author = {Tomáš Kocák and Michal Valko and Rémi Munos and Shipra Agrawal},
   booktitle = {AAAI Conference on Artificial Intelligence},
-  title = {{Spectral Thompson Sampling}},
+  title = {{Spectral Thompson sampling}},
   url = {https://misovalko.github.io/publications/kocak2014spectral.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.13739},
+  eprint = {2604.13739},
   year = {2014}
 }
 
@@ -1587,6 +1734,9 @@
   booktitle = {IEEE Congress on Evolutionary Computation},
   title = {{Bandits attack function optimization}},
   url = {https://misovalko.github.io/publications/preux2014bandits.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.03496},
+  eprint = {2605.03496},
   year = {2014}
 }
 
@@ -1595,8 +1745,11 @@
   abstract = {Smooth functions on graphs have wide applications in manifold and semi-supervised learning. In this paper, we study a bandit problem where the payoffs of arms are smooth on a graph. This framework is suitable for solving online learning problems that involve graphs, such as content-based recommendation. In this problem, each recommended item is a node and its expected rating is similar to its neighbors. The goal is to recommend items that have high expected ratings. We aim for the algorithms where the cumulative regret would not scale poorly with the number of nodes. In particular, we introduce the notion of an effective dimension, which is small in real-world graphs, and propose two algorithms for solving our problem that scale linearly in this dimension. Our experiments on real-world content recommendation problem show that a good estimator of user preferences for thousands of items can be learned from just tens nodes evaluations.},
   author = {Tomáš Kocák and Michal Valko and Rémi Munos and Branislav Kveton and Shipra Agrawal},
   booktitle = {AAAI Conference on Artificial Intelligence},
-  title = {{Spectral Bandits for Smooth Graph Functions with Applications in Recommender Systems}},
+  title = {{Spectral bandits for smooth graph functions with applications in recommender systems}},
   url = {https://misovalko.github.io/publications/kocak2014wspectral.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.20552},
+  eprint = {2605.20552},
   year = {2014}
 }
 
@@ -1605,8 +1758,11 @@
   abstract = {We study the problem of global maximization of a function f given a finite number of evaluations perturbed by noise. We consider a very weak assumption on the function, namely that it is locally smooth (in some precise sense) with respect to some semi-metric, around one of its global maxima. Compared to previous works on bandits in general spaces (Kleinberg et al., 2008; Bubeck et al., 2011a) our algorithm does not require the knowledge of this semi-metric. Our algorithm, StoSOO, follows an optimistic strategy to iteratively construct upper confidence bounds over the hierarchical partitions of the function domain to decide which point to sample next. A finite-time analysis of StoSOO shows that it performs almost as well as the best specifically-tuned algorithms even though the local smoothness of the function is not known.},
   author = {Michal Valko and Alexandra Carpentier and Rémi Munos},
   booktitle = {International Conference on Machine Learning},
-  title = {{Stochastic Simultaneous Optimistic Optimization}},
+  title = {{Stochastic simultaneous optimistic optimization}},
   url = {https://misovalko.github.io/publications/valko2013stochastic.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.24537},
+  eprint = {2604.24537},
   year = {2013}
 }
 
@@ -1615,7 +1771,7 @@
   abstract = {We tackle the problem of online reward maximisation over a large finite set of actions described by their contexts. We focus on the case when the number of actions is too big to sample all of them even once. However we assume that we have access to the similarities between actions' contexts and that the expected reward is an arbitrary linear function of the contexts' images in the related reproducing kernel Hilbert space (RKHS). We propose KernelUCB, a kernelised UCB algorithm, and give a cumulative regret bound through a frequentist analysis. For contextual bandits, the related algorithm GP-UCB turns out to be a special case of our algorithm, and our finite-time analysis improves the regret bound of GP-UCB for the agnostic case, both in the terms of the kernel-dependent quantity and the RKHS norm of the reward function. Moreover, for the linear kernel, our regret bound matches the lower bound for contextual linear bandits.},
   author = {Michal Valko and Nathan Korda and Rémi Munos and Ilias Flaounas and Nello Cristianini},
   booktitle = {Uncertainty in Artificial Intelligence},
-  title = {{Finite-Time Analysis of Kernelised Contextual Bandits}},
+  title = {{Finite-time analysis of kernelised contextual bandits}},
   url = {https://misovalko.github.io/publications/valko2013finite.pdf},
   archivePrefix = {arXiv},
   arxivId = {1309.6869},
@@ -1628,8 +1784,11 @@
   abstract = {Face recognition from a single image per person is a challenging problem because the training sample is extremely small. We consider a variation of this problem. In our problem, we recognize only one person, and there are no labeled data for any other person. This setting naturally arises in authentication on personal computers and mobile devices, and poses additional challenges because it lacks negative examples. We formalize our problem as one-class classification, and propose and analyze an algorithm that learns a non-parametric model of the face from a single labeled image and a stream of unlabeled data. In many domains, for instance when a person interacts with a computer with a camera, unlabeled data are abundant and easy to utilize. This is the first paper that investigates how these data can help in learning better models in the single-image-per-person setting. Our method is evaluated on a dataset of 43 people and we show that these people can be recognized 90\% of time at nearly zero false positives. This recall is 25+\% higher than the recall of our best performing baseline. Finally, we conduct a comprehensive sensitivity analysis of our algorithm and provide a guideline for setting its parameters in practice.},
   author = {Branislav Kveton and Michal Valko},
   booktitle = {FG 2013},
-  title = {{Learning from a Single Labeled Face and a Stream of Unlabeled Data}},
+  title = {{Learning from a single labeled face and a stream of unlabeled data}},
   url = {https://misovalko.github.io/publications/kveton2013learning.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.27564},
+  eprint = {2604.27564},
   year = {2013}
 }
 
@@ -1640,6 +1799,9 @@
   booktitle = {JBI 2013},
   title = {{Outlier detection for patient monitoring and alerting}},
   url = {https://misovalko.github.io/publications/hauskrecht2013outlier.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.08955},
+  eprint = {2605.08955},
   year = {2013}
 }
 
@@ -1658,8 +1820,11 @@
   abstract = {In this paper, we consider the problem of conditional anomaly detection that aims to identify data instances with an unusual response or a class label. We develop a new non-parametric approach for conditional anomaly detection based on the soft harmonic solution, with which we estimate the confidence of the label to detect anomalous mislabeling. We further regularize the solution to avoid the detection of isolated examples and examples on the boundary of the distribution support. We demonstrate the efficacy of the proposed method on several synthetic and UCI ML datasets in detecting unusual labels when compared to several baseline approaches. We also evaluate the performance of our method on a real-world electronic health record dataset where we seek to identify unusual patient-management decisions.},
   author = {Michal Valko and Branislav Kveton and Hamed Valizadegan and Gregory F. Cooper and Miloš Hauskrecht},
   booktitle = {IEEE International Conference on Data Mining},
-  title = {{Conditional Anomaly Detection with Soft Harmonic Functions}},
+  title = {{Conditional anomaly detection with soft harmonic functions}},
   url = {https://misovalko.github.io/publications/valko2011conditionala.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.21462},
+  eprint = {2604.21462},
   year = {2011}
 }
 
@@ -1668,7 +1833,7 @@
   abstract = {The purpose of this study was to provide a univariate and multivariate analysis of genomic microbial data and salivary mass-spectrometry proteomic profiles for dental caries outcomes. In order to determine potential useful biomarkers for dental caries, a multivariate classification analysis was employed to build predictive models capable of classifying microbial and salivary sample profiles with generalization performance. We used high-throughput methodologies including multiplexed microbial arrays and SELDI-TOF-MS profiling to characterize the oral flora and salivary proteome in 204 children aged 1-8 years (n = 118 caries-free, n = 86 caries-active). The population received little dental care and was deemed at high risk for childhood caries. Findings of the study indicate that models incorporating both microbial and proteomic data are superior to models of only microbial or salivary data alone. Comparison of results for the combined and independent data suggests that the combination of proteomic and microbial sources is beneficial for the classification accuracy and that combined data lead to improved predictive models for caries-active and caries-free patients. The best predictive model had a 6\% test error, >92\% sensitivity, and >95\% specificity. These findings suggest that further characterization of the oral microflora and the salivary proteome associated with health and caries may provide clinically useful biomarkers to better predict future caries experience.},
   author = {Thomas C. Hart and Patricia M. Corby and Miloš Hauskrecht and Ok Hee Ryu and Richard Pelikan and Michal Valko and Maria B. Oliveira and Gerald T. Hoehn and Walter A. Bretz},
   booktitle = {IJD 2011},
-  title = {{Identification of Microbial and Proteomic Biomarkers in Early Childhood Caries}},
+  title = {{Identification of microbial and proteomic biomarkers in early childhood caries}},
   url = {https://misovalko.github.io/publications/hart2011indentification.pdf},
   year = {2011}
 }
@@ -1678,8 +1843,11 @@
   abstract = {We develop graph-based methods for semi-supervised learning based on label propagation on a data similarity graph. When data is abundant or arrive in a stream, the problems of computation and data storage arise for any graph-based method. We propose a fast approximate online algorithm that solves for the harmonic solution on an approximate graph. We show, both empirically and theoretically, that good behavior can be achieved by collapsing nearby points into a set of local representative points that minimize distortion. Moreover, we regularize the harmonic solution to achieve better stability properties. We also present graph-based methods for detecting conditional anomalies and apply them to the identification of unusual clinical actions in hospitals. Our hypothesis is that patient-management actions that are unusual with respect to the past patients may be due to errors and that it is worthwhile to raise an alert if such a condition is encountered. Conditional anomaly detection extends standard unconditional anomaly framework but also faces new problems known as fringe and isolated points. We devise novel nonparametric graph-based methods to tackle these problems. Our methods rely on graph connectivity analysis and soft harmonic solution. Finally, we conduct an extensive human evaluation study of our conditional anomaly methods by 15 experts in critical care.},
   author = {Michal Valko},
   school = {University of Pittsburgh},
-  title = {{Adaptive Graph-Based Algorithms for Conditional Anomaly Detection and Semi-Supervised Learning}},
+  title = {{Adaptive graph-based algorithms for conditional anomaly detection and semi-supervised learning}},
   url = {https://misovalko.github.io/publications/valko2011adaptive.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.03495},
+  eprint = {2605.03495},
   year = {2011}
 }
 
@@ -1688,8 +1856,11 @@
   abstract = {Timely detection of concerning events is an important problem in clinical practice. In this paper, we consider the problem of conditional anomaly detection that aims to identify data instances with an unusual response, such as the omission of an important lab test. We develop a new non-parametric approach for conditional anomaly detection based on the soft harmonic solution, with which we estimate the confidence of the label to detect anomalous mislabeling. We further regularize the solution to avoid the detection of isolated examples and examples on the boundary of the distribution support. We demonstrate the efficacy of the proposed method in detecting unusual labels on a real-world electronic health record dataset and compare it to several baseline approaches.},
   author = {Michal Valko and Hamed Valizadegan and Branislav Kveton and Gregory F. Cooper and Miloš Hauskrecht},
   booktitle = {International Conference on Machine Learning},
-  title = {{Conditional Anomaly Detection Using Soft Harmonic Functions: An Application to Clinical Alerting}},
+  title = {{Conditional anomaly detection using soft harmonic functions: An application to clinical alerting}},
   url = {https://misovalko.github.io/publications/valko2011conditional.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.21956},
+  eprint = {2604.21956},
   year = {2011}
 }
 
@@ -1698,7 +1869,7 @@
   abstract = {In this paper, we tackle the problem of online semi-supervised learning (SSL). When data arrive in a stream, the dual problems of computation and data storage arise for any SSL method. We propose a fast approximate online SSL algorithm that solves for the harmonic solution on an approximate graph. We show, both empirically and theoretically, that good behavior can be achieved by collapsing nearby points into a set of local "representative points" that minimize distortion. Moreover, we regularize the harmonic solution to achieve better stability properties. We apply our algorithm to face recognition and optical character recognition applications to show that we can take advantage of the manifold structure to outperform the previous methods. Unlike previous heuristic approaches, we show that our method yields provable performance bounds.},
   author = {Michal Valko and Branislav Kveton and Ling Huang and Daniel Ting},
   booktitle = {Uncertainty in Artificial Intelligence},
-  title = {{Online Semi-Supervised Learning on Quantized Graphs}},
+  title = {{Online semi-supervised learning on quantized graphs}},
   url = {https://misovalko.github.io/publications/valko2010online.pdf},
   archivePrefix = {arXiv},
   arxivId = {1203.3522},
@@ -1711,8 +1882,11 @@
   abstract = {This paper proposes a novel algorithm for semisupervised learning. This algorithm learns graph cuts that maximize the margin with respect to the labels induced by the harmonic function solution. We motivate the approach, compare it to existing work, and prove a bound on its generalization error. The quality of our solutions is evaluated on a synthetic problem and three UCI ML repository datasets. In most cases, we outperform manifold regularization of support vector machines, which is a state-of-the-art approach to semi-supervised max-margin learning.},
   author = {Branislav Kveton and Michal Valko and Ali Rahimi and Ling Huang},
   booktitle = {International Conference on Artificial Intelligence and Statistics},
-  title = {{Semi-Supervised Learning with Max-Margin Graph Cuts}},
+  title = {{Semi-supervised learning with max-margin graph cuts}},
   url = {https://misovalko.github.io/publications/kveton2010semi-supervised.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.26818},
+  eprint = {2604.26818},
   year = {2010}
 }
 
@@ -1721,8 +1895,11 @@
   abstract = {We develop and evaluate a data-driven approach for detecting unusual (anomalous) patient-management actions using past patient cases stored in an electronic health record (EHR) system. Our hypothesis is that patient-management actions that are unusual with respect to past patients may be due to a potential error and that it is worthwhile to raise an alert if such a condition is encountered. We evaluate this hypothesis using data obtained from the electronic health records of 4,486 post-cardiac surgical patients. We base the evaluation on the opinions of a panel of experts. The results support that anomaly-based alerting can have reasonably low false alert rates and that stronger anomalies are correlated with higher alert rates.},
   author = {Miloš Hauskrecht and Michal Valko and Shyam Visweswaran and Iyad Batal and Gilles Clermont and Gregory Cooper},
   booktitle = {Annual American Medical Informatics Association Conference},
-  title = {{Conditional Outlier Detection for Clinical Alerting}},
+  title = {{Conditional outlier detection for clinical alerting}},
   url = {https://misovalko.github.io/publications/hauskrecht2010conditional.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.05124},
+  eprint = {2605.05124},
   year = {2010}
 }
 
@@ -1731,8 +1908,11 @@
   abstract = {This paper proposes an algorithm for real-time learning without explicit feedback. The algorithm combines the ideas of semi-supervised learning on graphs and online learning. In particular, it iteratively builds a graphical representation of its world and updates it with observed examples. Labeled examples constitute the initial bias of the algorithm and are provided offline, and a stream of unlabeled examples is collected online to update this bias. We motivate the algorithm, discuss how to implement it efficiently, prove a regret bound on the quality of its solutions, and apply it to the problem of real-time face recognition. Our recognizer runs in real time, and achieves superior precision and recall on 3 challenging video datasets.},
   author = {Branislav Kveton and Michal Valko and Matthai Phillipose and Ling Huang},
   booktitle = {IEEE Conference on Computer Vision and Pattern Recognition},
-  title = {{Online Semi-Supervised Perception: Real-Time Learning without Explicit Feedback}},
+  title = {{Online semi-supervised perception: Real-time learning without explicit feedback}},
   url = {https://misovalko.github.io/publications/kveton2010online.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.27562},
+  eprint = {2604.27562},
   year = {2010}
 }
 
@@ -1743,6 +1923,9 @@
   booktitle = {MEDINFO 2010},
   title = {{Feature importance analysis for patient management decisions}},
   url = {https://misovalko.github.io/publications/valko2010feature.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.04666},
+  eprint = {2605.04666},
   year = {2010}
 }
 
@@ -1753,6 +1936,9 @@
   booktitle = {International Conference on Machine Learning},
   title = {{Conditional anomaly detection methods for patient-management alert systems}},
   url = {https://misovalko.github.io/publications/valko2008conditional.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.10847},
+  eprint = {2605.10847},
   year = {2008}
 }
 
@@ -1763,6 +1949,9 @@
   booktitle = {Florida Artificial Intelligence Research Society Conference},
   title = {{Distance metric learning for conditional anomaly detection}},
   url = {https://misovalko.github.io/publications/valko2008distance.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.00490},
+  eprint = {2605.00490},
   year = {2008}
 }
 
@@ -1773,6 +1962,9 @@
   booktitle = {STB 2008},
   title = {{Learning predictive models for combinations of heterogeneous proteomic data sources}},
   url = {https://misovalko.github.io/publications/valko2008learning.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.08958},
+  eprint = {2605.08958},
   year = {2008}
 }
 
@@ -1781,8 +1973,11 @@
   abstract = {Anomaly detection methods can be very useful in identifying interesting or concerning events. In this work, we develop and examine new probabilistic anomaly detection methods that let us evaluate management decisions for a specific patient and identify those decisions that are highly unusual with respect to patients with the same or similar condition. The statistics used in this detection are derived from probabilistic models such as Bayesian networks that are learned from a database of past patient cases. We evaluate our methods on the problem of detection of unusual hospitalization patterns for patients with community acquired pneumonia. The results show very encouraging detection performance with 0.5 precision at 0.53 recall and give us hope that these techniques may provide the basis of intelligent monitoring systems that alert clinicians to the occurrence of unusual events or decisions.},
   author = {Miloš Hauskrecht and Michal Valko and Branislav Kveton and Shyam Visweswaran and Gregory Cooper},
   booktitle = {Annual American Medical Informatics Association Conference},
-  title = {{Evidence-based Anomaly Detection in Clinical Domains}},
+  title = {{Evidence-based anomaly detection in clinical domains}},
   url = {https://misovalko.github.io/publications/hauskrecht2007evidence-based.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2605.04664},
+  eprint = {2605.04664},
   year = {2007}
 }
 
@@ -1791,7 +1986,7 @@
   abstract = {Automated syndromic surveillance systems often classify patients into syndromic categories based on free-text chief complaints. Chief complaints (CC) demonstrate low to moderate sensitivity in identifying syndromic cases. Emergency Department (ED) reports promise more detailed clinical information that may increase sensitivity of detection.},
   author = {Wendy W. Chapman and John N. Dowling and Gregory F. Cooper and Miloš Hauskrecht and Michal Valko},
   booktitle = {ISDS 2006},
-  title = {{A Comparison of Chief Complaints and Emergency Department Reports for Identifying Patients with Acute Lower Respiratory Syndrome}},
+  title = {{A comparison of chief complaints and emergency department reports for identifying patients with acute lower respiratory syndrome}},
   url = {https://misovalko.github.io/publications/chapman2006comparison.pdf},
   year = {2006}
 }
@@ -1801,7 +1996,7 @@
   abstract = {Finding reliable, meaningful patterns in data with high numbers of attributes can be extremely difficult. Feature selection helps us to decide what attributes or combination of attributes are most important for finding these patterns. In this chapter, we study feature selection methods for building classification models from high-throughput genomic (microarray) and proteomic (mass spectrometry) data sets. Thousands of feature candidates must be analyzed, compared and combined in such data sets. We describe the basics of four different approaches used for feature selection and illustrate their effects on an MS cancer proteomic data set. The closing discussion provides assistance in performing an analysis in high-dimensional genomic and proteomic data.},
   author = {Miloš Hauskrecht and Richard Pelikan and Michal Valko and James Lyons-Weiler},
   booktitle = {2006},
-  title = {{Feature Selection and Dimensionality Reduction in Genomics and Proteomics}},
+  title = {{Feature selection and dimensionality reduction in genomics and proteomics}},
   url = {https://www.springer.com/west/home/life+sci/bioinformatics?SGWID=4-10031-22-173695541-0},
   year = {2006}
 }
@@ -1811,8 +2006,11 @@
   abstract = {This paper presents an application of the biologically realistic JASTAP neural network model to classification tasks. The JASTAP neural network model is presented as an alternative to the basic multi-layer perceptron model. An evolutionary procedure previously applied to the simultaneous solution of feature selection and neural network training on standard multi-layer perceptrons is extended with JASTAP model. Preliminary results on IRIS standard data set give evidence that this extension allows the use of smaller neural networks that can handle noisier data without any degradation in classification accuracy.},
   author = {Michal Valko and Nuno C. Marques and Marco Castelani},
   booktitle = {EPIA 2005},
-  title = {{Evolutionary Feature Selection for Spiking Neural Network Pattern Classifiers}},
+  title = {{Evolutionary feature selection for spiking neural network pattern classifiers}},
   url = {https://misovalko.github.io/publications/valko2005evolutionary.pdf},
+  archivePrefix = {arXiv},
+  arxivId = {2604.26654},
+  eprint = {2604.26654},
   year = {2005}
 }
 
@@ -1821,19 +2019,8 @@
   abstract = {Real biological networks are able to make decisions. We will show that this behavior can be observed even in some simple architectures of biologically plausible neural models. The great interest of this thesis is also to contribute to methods of statistical decision theory by giving a lead how to evolve the neural networks to solve miscellaneous decision tasks.},
   author = {Michal Valko},
   school = {Comenius University, Bratislava},
-  title = {{Evolving Neural Networks for Statistical Decision Theory}},
+  title = {{Evolving neural networks for statistical decision theory}},
+  url = {https://misovalko.github.io/publications/valko2005evolving.pdf},
   year = {2005}
 }
 
-
-@inproceedings{zorba2026analysis,
-  abstract = {Soft Actor-Critic (SAC) is widely used for entropy-regularised reinforcement learning with continuous action spaces, and practical implementations perform only a few actor steps towards an evolving target. In this work, we prove convergence guarantees when the target policy arises from policy mirror descent and compare it with the classical Gibbs target. We derive sufficient conditions for the strong convexity and smoothness of the actor objective, characterised by the curvature of the $Q$-function estimate through the Legendre differential operator, and establish an $\mathcal{O}\!\left(N^{-\frac{1}{5}}\right)$ best-iterate finite-time convergence rate up to actor and critic approximation errors. Moreover, the mirror-descent step size $\lambda$ directly controls the target drift and hence actor tracking error, whereas the analogous Gibbs bound contains a non-vanishing tracking term.},
-  author = {Denis Zorba and Michal Valko},
-  booktitle = {2026},
-  title = {{An analysis of mirror-descent soft actor-critic}},
-  url = {https://misovalko.github.io/publications/zorba2026analysis.pdf},
-  archivePrefix = {arXiv},
-  arxivId = {2609.35466},
-  eprint = {2609.35466},
-  year = {2026}
-}
